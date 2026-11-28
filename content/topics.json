@@ -291,7 +291,8 @@
       "title": "How tall is the tallest mountain in the solar system?",
       "format": "Scale",
       "angle": "Compare worlds with their tallest peaks: Earth's Everest, Mars's Olympus Mons, Vesta's Rheasilvia; the twist is that the smallest world has one of the tallest peaks.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-11-28"
     },
     {
       "slug": "dig-to-the-mantle",

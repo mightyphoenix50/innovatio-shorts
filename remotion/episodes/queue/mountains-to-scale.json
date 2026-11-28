@@ -1,0 +1,219 @@
+{
+  "template": "Scale",
+  "title": "How tall is the tallest mountain in the solar system?",
+  "fps": 30,
+  "objects": [
+    {
+      "line": 0,
+      "name": "Vesta",
+      "value": "523 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 261.5
+    },
+    {
+      "line": 3,
+      "name": "Mars",
+      "value": "6,779 km",
+      "caption": "WIDE",
+      "kind": "mars",
+      "radiusKm": 3389.5,
+      "glow": "#E29578"
+    },
+    {
+      "line": 5,
+      "name": "Venus",
+      "value": "12,104 km",
+      "caption": "WIDE",
+      "kind": "venus",
+      "radiusKm": 6051.8,
+      "glow": "#F2D9A0"
+    },
+    {
+      "line": 6,
+      "name": "Earth",
+      "value": "12,756 km",
+      "caption": "WIDE",
+      "kind": "earth",
+      "radiusKm": 6378,
+      "glow": "#7EC8F0"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0.0,
+      "to": 3.5,
+      "heading": "Tallest?",
+      "text": "You think Everest is the tallest mountain around? Not even close."
+    },
+    {
+      "from": 3.5,
+      "to": 8.5,
+      "heading": "Vesta",
+      "text": "Meet Vesta, an asteroid only about five hundred kilometres wide.",
+      "source": "4 Vesta, Wikipedia",
+      "beats": [
+        {
+          "word": "asteroid",
+          "kind": "stamp",
+          "value": "TINY WORLD"
+        }
+      ]
+    },
+    {
+      "from": 8.5,
+      "to": 14.5,
+      "heading": "Rheasilvia",
+      "text": "Yet its giant crater, Rheasilvia, has a central peak about twenty-two kilometres high.",
+      "source": "4 Vesta, Wikipedia",
+      "beats": [
+        {
+          "word": "peak",
+          "kind": "compare",
+          "compare": {
+            "name": "Mount Everest",
+            "value": 8.8,
+            "icon": "mountain",
+            "subject": "Rheasilvia peak",
+            "subjectValue": 22,
+            "unit": "km",
+            "note": "2.5 Everests"
+          }
+        }
+      ]
+    },
+    {
+      "from": 14.5,
+      "to": 20.5,
+      "heading": "Mars",
+      "text": "Mars is about thirteen times wider. Its volcano, Olympus Mons, also stands around twenty-two kilometres tall.",
+      "source": "Olympus Mons, Wikipedia",
+      "beats": [
+        {
+          "word": "Olympus",
+          "kind": "stat",
+          "value": "21.9 km",
+          "label": "Olympus Mons"
+        }
+      ]
+    },
+    {
+      "from": 20.5,
+      "to": 25.5,
+      "heading": "A tie",
+      "text": "The two are roughly tied for the tallest mountain in the whole solar system.",
+      "source": "Olympus Mons, Wikipedia",
+      "beats": [
+        {
+          "word": "tied",
+          "kind": "stamp",
+          "value": "TIED FOR TALLEST"
+        }
+      ]
+    },
+    {
+      "from": 25.5,
+      "to": 31.5,
+      "heading": "Venus",
+      "text": "Venus is nearly Earth's size. Its highest mountains, Maxwell Montes, reach about eleven kilometres.",
+      "source": "Maxwell Montes, Wikipedia",
+      "beats": [
+        {
+          "word": "eleven",
+          "kind": "stat",
+          "value": "11 km",
+          "label": "Maxwell Montes"
+        }
+      ]
+    },
+    {
+      "from": 31.5,
+      "to": 36.5,
+      "heading": "Earth",
+      "text": "And Earth? Everest stands just under nine kilometres above sea level.",
+      "source": "Mount Everest, Wikipedia",
+      "beats": [
+        {
+          "word": "Everest",
+          "kind": "stat",
+          "value": "8,849 m",
+          "label": "Mount Everest"
+        }
+      ]
+    },
+    {
+      "from": 36.5,
+      "to": 42.0,
+      "heading": "The twist",
+      "text": "The twist? The smallest world here has one of the tallest peaks. Two and a half Everests high.",
+      "source": "4 Vesta, Wikipedia",
+      "beats": [
+        {
+          "word": "smallest",
+          "kind": "stamp",
+          "value": "SMALLEST, TALLEST"
+        }
+      ]
+    },
+    {
+      "from": 42.0,
+      "to": 46.5,
+      "heading": "Your climb",
+      "text": "Size isn't everything. Which mountain would you climb first?"
+    }
+  ],
+  "hook": {
+    "banner": "Where's the tallest mountain in space?",
+    "flash": "2.5 EVERESTS",
+    "previewLine": 7
+  },
+  "skit": {
+    "text": "Two and a half Everests? I get tired climbing a progress bar.",
+    "mood": "gasp",
+    "action": "*out of breath beep*"
+  },
+  "series": "Planet scale",
+  "youtube": {
+    "titles": [
+      "What if you climbed the tallest mountain in the solar system?",
+      "The tallest mountains in the solar system, to scale"
+    ],
+    "description": "Vesta, Mars, Venus and Earth side by side at true scale with their tallest peaks, from Rheasilvia and Olympus Mons to Everest, and the tiny world with the giant mountain.",
+    "tags": [
+      "tallest mountain",
+      "olympus mons",
+      "vesta",
+      "everest",
+      "maxwell montes",
+      "space",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Vesta's mean diameter is about 523 km; its Rheasilvia crater has a central peak about 22–23 km high",
+      "url": "https://en.wikipedia.org/wiki/4_Vesta"
+    },
+    {
+      "claim": "Olympus Mons is about 21.9 km high and roughly tied with Rheasilvia as the tallest known mountain in the Solar System",
+      "url": "https://en.wikipedia.org/wiki/Olympus_Mons"
+    },
+    {
+      "claim": "Mars has a mean radius of 3,389.5 km",
+      "url": "https://en.wikipedia.org/wiki/Mars"
+    },
+    {
+      "claim": "Maxwell Montes on Venus is 11 km high",
+      "url": "https://en.wikipedia.org/wiki/Maxwell_Montes"
+    },
+    {
+      "claim": "Venus is about 12,104 km wide, versus 12,756 km for Earth",
+      "url": "https://science.nasa.gov/venus/facts/"
+    },
+    {
+      "claim": "Mount Everest is 8,848.86 m high",
+      "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+    }
+  ],
+  "seed": "mountains-to-scale"
+}
