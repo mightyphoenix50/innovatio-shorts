@@ -13,71 +13,71 @@
       0
     ],
     [
-      3.5,
+      4.75,
       0.05
     ],
     [
-      5.5,
+      7.24,
       0.35
     ],
     [
-      9.5,
+      12.22,
       0.35
     ],
     [
-      11.5,
+      14.127,
       0.6
     ],
     [
-      15.5,
+      17.94,
       0.6
     ],
     [
-      17.5,
+      19.347,
       0.4
     ],
     [
-      21.5,
+      22.16,
       0.4
     ],
     [
-      23.5,
+      24.49,
       0.72
     ],
     [
-      27.5,
+      29.15,
       0.7
     ],
     [
-      29.5,
+      31.208,
       0.72
     ],
     [
-      33,
+      34.81,
       0.7
     ],
     [
-      35,
+      36.672,
       0.75
     ],
     [
-      39.5,
+      40.86,
       0.72
     ],
     [
-      41.5,
+      42.21,
       0.3
     ],
     [
-      45.5,
+      44.91,
       0.3
     ],
     [
-      47.5,
+      46.137,
       0.1
     ],
     [
-      52,
+      48.899,
       0.08
     ]
   ],
@@ -149,13 +149,99 @@
   "narration": [
     {
       "from": 0,
-      "to": 3.5,
+      "to": 4.75,
       "heading": "Drain it",
-      "text": "You think you know Earth? Drain the oceans, and a whole new planet appears."
+      "text": "You think you know Earth? Drain the oceans, and a whole new planet appears.",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.26,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 0.26,
+          "end": 0.45,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 0.45,
+          "end": 0.63,
+          "char": 10,
+          "len": 3
+        },
+        {
+          "start": 0.63,
+          "end": 0.79,
+          "char": 14,
+          "len": 4
+        },
+        {
+          "start": 0.79,
+          "end": 1.13,
+          "char": 19,
+          "len": 5
+        },
+        {
+          "start": 1.62,
+          "end": 1.85,
+          "char": 26,
+          "len": 5
+        },
+        {
+          "start": 1.85,
+          "end": 2.07,
+          "char": 32,
+          "len": 3
+        },
+        {
+          "start": 2.07,
+          "end": 2.29,
+          "char": 36,
+          "len": 6
+        },
+        {
+          "start": 2.75,
+          "end": 2.8,
+          "char": 44,
+          "len": 3
+        },
+        {
+          "start": 2.8,
+          "end": 2.93,
+          "char": 48,
+          "len": 1
+        },
+        {
+          "start": 2.93,
+          "end": 3.17,
+          "char": 50,
+          "len": 5
+        },
+        {
+          "start": 3.17,
+          "end": 3.45,
+          "char": 56,
+          "len": 3
+        },
+        {
+          "start": 3.62,
+          "end": 3.83,
+          "char": 60,
+          "len": 6
+        },
+        {
+          "start": 4.09,
+          "end": 4.15,
+          "char": 67,
+          "len": 7
+        }
+      ]
     },
     {
-      "from": 3.5,
-      "to": 9.5,
+      "from": 4.75,
+      "to": 12.22,
       "heading": "Hidden mountains",
       "text": "First, the longest mountain range on Earth: the mid-ocean ridge, about sixty-five thousand kilometres long.",
       "source": "NOAA Ocean Service",
@@ -165,11 +251,103 @@
           "kind": "stamp",
           "value": "LONGEST RANGE"
         }
+      ],
+      "words": [
+        {
+          "start": 4.96,
+          "end": 5.16,
+          "char": 0,
+          "len": 5
+        },
+        {
+          "start": 5.48,
+          "end": 5.6,
+          "char": 7,
+          "len": 3
+        },
+        {
+          "start": 5.6,
+          "end": 6.04,
+          "char": 11,
+          "len": 7
+        },
+        {
+          "start": 6.2,
+          "end": 6.36,
+          "char": 19,
+          "len": 8
+        },
+        {
+          "start": 6.36,
+          "end": 6.78,
+          "char": 28,
+          "len": 5
+        },
+        {
+          "start": 6.78,
+          "end": 7.0,
+          "char": 34,
+          "len": 2
+        },
+        {
+          "start": 7.15,
+          "end": 7.32,
+          "char": 37,
+          "len": 5
+        },
+        {
+          "start": 7.7,
+          "end": 7.78,
+          "char": 44,
+          "len": 3
+        },
+        {
+          "start": 8.24,
+          "end": 8.48,
+          "char": 48,
+          "len": 9
+        },
+        {
+          "start": 8.48,
+          "end": 8.8,
+          "char": 58,
+          "len": 5
+        },
+        {
+          "start": 9.27,
+          "end": 9.42,
+          "char": 65,
+          "len": 5
+        },
+        {
+          "start": 9.77,
+          "end": 10.3,
+          "char": 71,
+          "len": 10
+        },
+        {
+          "start": 10.51,
+          "end": 10.84,
+          "char": 82,
+          "len": 8
+        },
+        {
+          "start": 10.84,
+          "end": 11.08,
+          "char": 91,
+          "len": 10
+        },
+        {
+          "start": 11.08,
+          "end": 11.62,
+          "char": 102,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 9.5,
-      "to": 15.5,
+      "from": 12.22,
+      "to": 17.94,
       "heading": "Under the waves",
       "text": "About ninety percent of it is underwater. Iceland is one place where it rises above the sea.",
       "source": "NOAA Ocean Service",
@@ -180,11 +358,115 @@
           "value": "90%",
           "label": "of the ridge is underwater"
         }
+      ],
+      "words": [
+        {
+          "start": 12.43,
+          "end": 12.54,
+          "char": 0,
+          "len": 5
+        },
+        {
+          "start": 12.54,
+          "end": 12.9,
+          "char": 6,
+          "len": 6
+        },
+        {
+          "start": 13.12,
+          "end": 13.34,
+          "char": 13,
+          "len": 7
+        },
+        {
+          "start": 13.34,
+          "end": 13.56,
+          "char": 21,
+          "len": 2
+        },
+        {
+          "start": 13.56,
+          "end": 13.66,
+          "char": 24,
+          "len": 2
+        },
+        {
+          "start": 13.72,
+          "end": 13.86,
+          "char": 27,
+          "len": 2
+        },
+        {
+          "start": 13.97,
+          "end": 14.14,
+          "char": 30,
+          "len": 10
+        },
+        {
+          "start": 15.08,
+          "end": 15.22,
+          "char": 42,
+          "len": 7
+        },
+        {
+          "start": 15.22,
+          "end": 15.62,
+          "char": 50,
+          "len": 2
+        },
+        {
+          "start": 15.62,
+          "end": 15.8,
+          "char": 53,
+          "len": 3
+        },
+        {
+          "start": 15.8,
+          "end": 16.06,
+          "char": 57,
+          "len": 5
+        },
+        {
+          "start": 16.06,
+          "end": 16.32,
+          "char": 63,
+          "len": 5
+        },
+        {
+          "start": 16.32,
+          "end": 16.42,
+          "char": 69,
+          "len": 2
+        },
+        {
+          "start": 16.42,
+          "end": 16.74,
+          "char": 72,
+          "len": 5
+        },
+        {
+          "start": 16.74,
+          "end": 17.0,
+          "char": 78,
+          "len": 5
+        },
+        {
+          "start": 17.0,
+          "end": 17.18,
+          "char": 84,
+          "len": 3
+        },
+        {
+          "start": 17.18,
+          "end": 17.34,
+          "char": 88,
+          "len": 3
+        }
       ]
     },
     {
-      "from": 15.5,
-      "to": 21.5,
+      "from": 17.94,
+      "to": 22.16,
       "heading": "Deep floors",
       "text": "On average, the ocean was over three and a half kilometres deep.",
       "source": "NOAA Ocean Service",
@@ -194,11 +476,85 @@
           "kind": "warning",
           "value": "3.7 KM OF WATER"
         }
+      ],
+      "words": [
+        {
+          "start": 18.15,
+          "end": 18.24,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 18.24,
+          "end": 18.52,
+          "char": 3,
+          "len": 7
+        },
+        {
+          "start": 18.95,
+          "end": 19.02,
+          "char": 12,
+          "len": 3
+        },
+        {
+          "start": 19.12,
+          "end": 19.28,
+          "char": 16,
+          "len": 5
+        },
+        {
+          "start": 19.28,
+          "end": 19.56,
+          "char": 22,
+          "len": 3
+        },
+        {
+          "start": 19.56,
+          "end": 19.8,
+          "char": 26,
+          "len": 4
+        },
+        {
+          "start": 20.03,
+          "end": 20.16,
+          "char": 31,
+          "len": 5
+        },
+        {
+          "start": 20.16,
+          "end": 20.38,
+          "char": 37,
+          "len": 3
+        },
+        {
+          "start": 20.38,
+          "end": 20.5,
+          "char": 41,
+          "len": 1
+        },
+        {
+          "start": 20.5,
+          "end": 20.8,
+          "char": 43,
+          "len": 4
+        },
+        {
+          "start": 20.93,
+          "end": 21.12,
+          "char": 48,
+          "len": 10
+        },
+        {
+          "start": 21.12,
+          "end": 21.56,
+          "char": 59,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 21.5,
-      "to": 27.5,
+      "from": 22.16,
+      "to": 29.15,
       "heading": "Challenger Deep",
       "text": "The deepest point, Challenger Deep, is nearly eleven kilometres down. Everest would vanish inside it.",
       "source": "NOAA Ocean Service",
@@ -216,11 +572,103 @@
             "note": "Everest would vanish"
           }
         }
+      ],
+      "words": [
+        {
+          "start": 22.37,
+          "end": 22.45,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 22.59,
+          "end": 22.71,
+          "char": 4,
+          "len": 7
+        },
+        {
+          "start": 22.75,
+          "end": 23.09,
+          "char": 12,
+          "len": 5
+        },
+        {
+          "start": 23.45,
+          "end": 23.73,
+          "char": 19,
+          "len": 10
+        },
+        {
+          "start": 23.73,
+          "end": 24.05,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 24.39,
+          "end": 24.49,
+          "char": 36,
+          "len": 2
+        },
+        {
+          "start": 24.49,
+          "end": 24.69,
+          "char": 39,
+          "len": 6
+        },
+        {
+          "start": 24.69,
+          "end": 25.31,
+          "char": 46,
+          "len": 6
+        },
+        {
+          "start": 25.31,
+          "end": 25.67,
+          "char": 53,
+          "len": 10
+        },
+        {
+          "start": 26.13,
+          "end": 26.21,
+          "char": 64,
+          "len": 4
+        },
+        {
+          "start": 27.23,
+          "end": 27.28,
+          "char": 70,
+          "len": 7
+        },
+        {
+          "start": 27.38,
+          "end": 27.51,
+          "char": 78,
+          "len": 5
+        },
+        {
+          "start": 27.51,
+          "end": 27.81,
+          "char": 84,
+          "len": 6
+        },
+        {
+          "start": 27.81,
+          "end": 28.33,
+          "char": 91,
+          "len": 6
+        },
+        {
+          "start": 28.33,
+          "end": 28.55,
+          "char": 98,
+          "len": 2
+        }
       ]
     },
     {
-      "from": 27.5,
-      "to": 33,
+      "from": 29.15,
+      "to": 34.81,
       "heading": "Mauna Kea",
       "text": "Now look at Hawaii. Mauna Kea rises about four thousand two hundred metres above the sea.",
       "source": "Mauna Kea, Wikipedia",
@@ -230,11 +678,109 @@
           "kind": "stamp",
           "value": "HAWAII"
         }
+      ],
+      "words": [
+        {
+          "start": 29.36,
+          "end": 29.55,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 29.55,
+          "end": 29.75,
+          "char": 4,
+          "len": 4
+        },
+        {
+          "start": 29.79,
+          "end": 30.17,
+          "char": 9,
+          "len": 2
+        },
+        {
+          "start": 30.17,
+          "end": 30.689,
+          "char": 12,
+          "len": 6
+        },
+        {
+          "start": 30.789,
+          "end": 31.134,
+          "char": 20,
+          "len": 5
+        },
+        {
+          "start": 31.164,
+          "end": 31.43,
+          "char": 26,
+          "len": 3
+        },
+        {
+          "start": 31.43,
+          "end": 31.69,
+          "char": 30,
+          "len": 5
+        },
+        {
+          "start": 31.69,
+          "end": 32.01,
+          "char": 36,
+          "len": 5
+        },
+        {
+          "start": 32.01,
+          "end": 32.246,
+          "char": 42,
+          "len": 4
+        },
+        {
+          "start": 32.266,
+          "end": 32.672,
+          "char": 47,
+          "len": 8
+        },
+        {
+          "start": 32.672,
+          "end": 32.861,
+          "char": 56,
+          "len": 3
+        },
+        {
+          "start": 32.951,
+          "end": 33.239,
+          "char": 60,
+          "len": 7
+        },
+        {
+          "start": 33.239,
+          "end": 33.57,
+          "char": 68,
+          "len": 6
+        },
+        {
+          "start": 33.57,
+          "end": 33.87,
+          "char": 75,
+          "len": 5
+        },
+        {
+          "start": 33.87,
+          "end": 34.05,
+          "char": 81,
+          "len": 3
+        },
+        {
+          "start": 34.05,
+          "end": 34.21,
+          "char": 85,
+          "len": 3
+        }
       ]
     },
     {
-      "from": 33,
-      "to": 39.5,
+      "from": 34.81,
+      "to": 40.86,
       "heading": "The twist",
       "text": "The twist? From its base on the sea floor, it's over nine thousand metres. Taller than Everest.",
       "source": "Mauna Kea, Wikipedia",
@@ -252,11 +798,115 @@
             "note": "Taller than Everest"
           }
         }
+      ],
+      "words": [
+        {
+          "start": 35.02,
+          "end": 35.12,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 35.2,
+          "end": 35.3,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 35.88,
+          "end": 35.96,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 35.96,
+          "end": 36.1,
+          "char": 16,
+          "len": 3
+        },
+        {
+          "start": 36.1,
+          "end": 36.34,
+          "char": 20,
+          "len": 4
+        },
+        {
+          "start": 36.34,
+          "end": 36.54,
+          "char": 25,
+          "len": 2
+        },
+        {
+          "start": 36.54,
+          "end": 36.64,
+          "char": 28,
+          "len": 3
+        },
+        {
+          "start": 36.64,
+          "end": 36.944,
+          "char": 32,
+          "len": 3
+        },
+        {
+          "start": 36.944,
+          "end": 37.4,
+          "char": 36,
+          "len": 5
+        },
+        {
+          "start": 37.42,
+          "end": 37.54,
+          "char": 43,
+          "len": 4
+        },
+        {
+          "start": 37.54,
+          "end": 37.7,
+          "char": 48,
+          "len": 4
+        },
+        {
+          "start": 37.7,
+          "end": 38.119,
+          "char": 53,
+          "len": 4
+        },
+        {
+          "start": 38.419,
+          "end": 38.873,
+          "char": 58,
+          "len": 8
+        },
+        {
+          "start": 38.873,
+          "end": 39.46,
+          "char": 67,
+          "len": 6
+        },
+        {
+          "start": 39.57,
+          "end": 39.72,
+          "char": 75,
+          "len": 6
+        },
+        {
+          "start": 39.72,
+          "end": 40.04,
+          "char": 82,
+          "len": 4
+        },
+        {
+          "start": 40.04,
+          "end": 40.26,
+          "char": 87,
+          "len": 7
+        }
       ]
     },
     {
-      "from": 39.5,
-      "to": 45.5,
+      "from": 40.86,
+      "to": 44.91,
       "heading": "Unmapped",
       "text": "And we've only mapped about twenty-nine percent of the sea floor in high detail.",
       "source": "NOAA Ocean Exploration",
@@ -267,49 +917,339 @@
           "value": "28.7%",
           "label": "mapped in detail"
         }
+      ],
+      "words": [
+        {
+          "start": 41.07,
+          "end": 41.15,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 41.15,
+          "end": 41.37,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 41.37,
+          "end": 41.51,
+          "char": 10,
+          "len": 4
+        },
+        {
+          "start": 41.51,
+          "end": 41.77,
+          "char": 15,
+          "len": 6
+        },
+        {
+          "start": 41.89,
+          "end": 42.01,
+          "char": 22,
+          "len": 5
+        },
+        {
+          "start": 42.18,
+          "end": 42.538,
+          "char": 28,
+          "len": 11
+        },
+        {
+          "start": 42.538,
+          "end": 42.89,
+          "char": 40,
+          "len": 7
+        },
+        {
+          "start": 42.89,
+          "end": 43.11,
+          "char": 48,
+          "len": 2
+        },
+        {
+          "start": 43.11,
+          "end": 43.17,
+          "char": 51,
+          "len": 3
+        },
+        {
+          "start": 43.17,
+          "end": 43.362,
+          "char": 55,
+          "len": 3
+        },
+        {
+          "start": 43.362,
+          "end": 43.65,
+          "char": 59,
+          "len": 5
+        },
+        {
+          "start": 43.65,
+          "end": 43.79,
+          "char": 65,
+          "len": 2
+        },
+        {
+          "start": 43.79,
+          "end": 43.95,
+          "char": 68,
+          "len": 4
+        },
+        {
+          "start": 43.95,
+          "end": 44.31,
+          "char": 73,
+          "len": 6
+        }
       ]
     },
     {
-      "from": 45.5,
-      "to": 52,
+      "from": 44.91,
+      "to": 51.66,
       "heading": "Unseen",
       "text": "Explorers have seen less than a thousandth of a percent of the deep sea floor. What do you think is down there?",
-      "source": "NOAA Ocean Exploration"
+      "source": "NOAA Ocean Exploration",
+      "words": [
+        {
+          "start": 45.12,
+          "end": 45.38,
+          "char": 0,
+          "len": 9
+        },
+        {
+          "start": 45.38,
+          "end": 45.54,
+          "char": 10,
+          "len": 4
+        },
+        {
+          "start": 45.54,
+          "end": 45.7,
+          "char": 15,
+          "len": 4
+        },
+        {
+          "start": 45.7,
+          "end": 45.94,
+          "char": 20,
+          "len": 4
+        },
+        {
+          "start": 46.08,
+          "end": 46.14,
+          "char": 25,
+          "len": 4
+        },
+        {
+          "start": 46.14,
+          "end": 46.251,
+          "char": 30,
+          "len": 1
+        },
+        {
+          "start": 46.441,
+          "end": 46.86,
+          "char": 32,
+          "len": 10
+        },
+        {
+          "start": 46.86,
+          "end": 46.94,
+          "char": 43,
+          "len": 2
+        },
+        {
+          "start": 46.94,
+          "end": 47.02,
+          "char": 46,
+          "len": 1
+        },
+        {
+          "start": 47.08,
+          "end": 47.3,
+          "char": 48,
+          "len": 7
+        },
+        {
+          "start": 47.52,
+          "end": 47.6,
+          "char": 56,
+          "len": 2
+        },
+        {
+          "start": 47.6,
+          "end": 47.7,
+          "char": 59,
+          "len": 3
+        },
+        {
+          "start": 47.7,
+          "end": 47.84,
+          "char": 63,
+          "len": 4
+        },
+        {
+          "start": 47.84,
+          "end": 48.256,
+          "char": 68,
+          "len": 3
+        },
+        {
+          "start": 48.256,
+          "end": 48.88,
+          "char": 72,
+          "len": 5
+        },
+        {
+          "start": 48.89,
+          "end": 48.96,
+          "char": 79,
+          "len": 4
+        },
+        {
+          "start": 48.96,
+          "end": 49.04,
+          "char": 84,
+          "len": 2
+        },
+        {
+          "start": 49.04,
+          "end": 49.14,
+          "char": 87,
+          "len": 3
+        },
+        {
+          "start": 49.14,
+          "end": 49.34,
+          "char": 91,
+          "len": 5
+        },
+        {
+          "start": 49.34,
+          "end": 49.48,
+          "char": 97,
+          "len": 2
+        },
+        {
+          "start": 49.48,
+          "end": 49.66,
+          "char": 100,
+          "len": 4
+        },
+        {
+          "start": 49.66,
+          "end": 49.86,
+          "char": 105,
+          "len": 5
+        }
+      ]
     }
   ],
   "sfx": [
     {
       "need": "station_beep",
-      "at": 0.4
+      "at": 0.543
     },
     {
       "need": "whoosh",
-      "at": 3.6,
+      "at": 4.875,
       "align": "peak"
     },
     {
       "need": "sonar_ping",
-      "at": 16
+      "at": 18.292
     },
     {
       "need": "sonar_ping",
-      "at": 22.5
+      "at": 23.325
     },
     {
       "need": "whoosh",
-      "at": 27.7,
+      "at": 29.356,
       "align": "peak"
     },
     {
       "need": "whoosh",
-      "at": 45.7,
+      "at": 45.033,
       "align": "peak"
     }
   ],
   "skit": {
     "text": "Drain the oceans? Great. Finally somewhere to put my spare cables.",
     "mood": "smug",
-    "action": "*tidy beep*"
+    "action": "*tidy beep*",
+    "from": 51.66,
+    "to": 57.89,
+    "words": [
+      {
+        "start": 52.22,
+        "end": 52.52,
+        "char": 0,
+        "len": 5
+      },
+      {
+        "start": 52.52,
+        "end": 52.76,
+        "char": 6,
+        "len": 3
+      },
+      {
+        "start": 52.76,
+        "end": 53.1,
+        "char": 10,
+        "len": 6
+      },
+      {
+        "start": 53.66,
+        "end": 53.82,
+        "char": 18,
+        "len": 5
+      },
+      {
+        "start": 54.25,
+        "end": 54.46,
+        "char": 25,
+        "len": 7
+      },
+      {
+        "start": 54.46,
+        "end": 54.88,
+        "char": 33,
+        "len": 9
+      },
+      {
+        "start": 55.2,
+        "end": 55.26,
+        "char": 43,
+        "len": 2
+      },
+      {
+        "start": 55.35,
+        "end": 55.44,
+        "char": 46,
+        "len": 3
+      },
+      {
+        "start": 55.55,
+        "end": 55.62,
+        "char": 50,
+        "len": 2
+      },
+      {
+        "start": 55.83,
+        "end": 55.92,
+        "char": 53,
+        "len": 5
+      },
+      {
+        "start": 56.15,
+        "end": 56.34,
+        "char": 59,
+        "len": 6
+      }
+    ]
   },
   "series": "Planet scale",
   "youtube": {
@@ -334,7 +1274,7 @@
       "url": "https://oceanservice.noaa.gov/facts/midoceanridge.html"
     },
     {
-      "claim": "The Mid-Atlantic Ridge is part of the longest mountain range in the world and rises above sea level in Iceland; Saint Peter and Paul Rocks lie at 00°55′N 29°20′W",
+      "claim": "The Mid-Atlantic Ridge is part of the longest mountain range in the world and rises above sea level in Iceland; Saint Peter and Paul Rocks lie at 00\u00b055\u2032N 29\u00b020\u2032W",
       "url": "https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge"
     },
     {
@@ -342,11 +1282,11 @@
       "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
     },
     {
-      "claim": "Challenger Deep is at 11°22.4′N 142°35.5′E",
+      "claim": "Challenger Deep is at 11\u00b022.4\u2032N 142\u00b035.5\u2032E",
       "url": "https://en.wikipedia.org/wiki/Challenger_Deep"
     },
     {
-      "claim": "Mauna Kea's peak is 4,207.3 m above sea level; its dry prominence of 9,330 m from the ocean floor is taller than Everest's 8,848.86 m; it is at 19°49′N 155°28′W",
+      "claim": "Mauna Kea's peak is 4,207.3 m above sea level; its dry prominence of 9,330 m from the ocean floor is taller than Everest's 8,848.86 m; it is at 19\u00b049\u2032N 155\u00b028\u2032W",
       "url": "https://en.wikipedia.org/wiki/Mauna_Kea"
     },
     {
@@ -354,5 +1294,7 @@
       "url": "https://oceanexplorer.noaa.gov/facts/explored.html"
     }
   ],
-  "seed": "earth-without-oceans"
+  "seed": "earth-without-oceans",
+  "voiceover": "audio/earth-without-oceans.mp3",
+  "music": "audio/earth-without-oceans_bed.mp3"
 }
