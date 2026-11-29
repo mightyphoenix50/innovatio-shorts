@@ -156,12 +156,28 @@ def validate(ep: dict, filename: str = "") -> list[str]:
     # Story's scoreboard and chain take the beats' place on screen, so their lines count as having beats.
     device_lines = {s.get("line") for s in ep.get("scenes") or [] if s.get("score") or s.get("chain")} if story else set()
     with_beats = 0
+    shows = []
     for i, n in enumerate(lines):
         bs = n.get("beats") or []
-        if bs or i in device_lines:
+        sh = n.get("show")
+        if bs or i in device_lines or sh:
             with_beats += 1
         if bs and i in device_lines:
             p.append(f"narration[{i}] has a scoreboard or chain; leave its beats out (they share the same spot)")
+        if sh is not None:
+            # The real photo of the subject (shared/Edit.tsx ShowCard), fetched by scripts/fetch_images.py.
+            shows.append(i)
+            if not str(sh.get("file", "")).startswith("File:"):
+                p.append(f"narration[{i}].show.file must be a Wikimedia Commons file title starting with 'File:'")
+            cap = str(sh.get("caption", ""))
+            if not cap or len(cap) > 40:
+                p.append(f"narration[{i}].show.caption must be 1–40 characters")
+            if bs:
+                p.append(f"narration[{i}] shows an image; leave its beats out (the picture takes their place)")
+            if i in device_lines:
+                p.append(f"narration[{i}] has a scoreboard or chain; show the image on another line")
+            if i == 0:
+                p.append("narration[0] is the hook; show images from line 1 on")
         if len(bs) > 3:
             p.append(f"narration[{i}] has {len(bs)} beats; 3 at most")
         norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
@@ -183,6 +199,10 @@ def validate(ep: dict, filename: str = "") -> list[str]:
                     p.append(f"narration[{i}] compare beat needs {', '.join(need)}")
                 elif c["icon"] not in COMPARE_ICONS:
                     p.append(f"narration[{i}] compare icon must be one of {', '.join(sorted(COMPARE_ICONS))}")
+    if queued and len(shows) < 2:
+        p.append(f"new episodes must show the real subject: give at least 2 lines a 'show' image (has {len(shows)})")
+    elif queued and shows[0] > 2:
+        p.append("show the subject early: the first 'show' image should be on line 1 or 2")
     if queued and lines and with_beats < max(1, round(0.6 * (len(lines) - 1))):
         p.append(f"only {with_beats} lines have beats; give at least 60% of the lines after the hook one or two")
 

@@ -19,3 +19,6 @@ tools/earshot/
 assets/ue5_vault/
 assets/stock/
 assets/audio/
+
+# Downloaded subject images (scripts/fetch_images.py fetches them again when needed)
+remotion/public/images/

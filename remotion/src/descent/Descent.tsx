@@ -1,5 +1,5 @@
 import { loadFont } from "@remotion/fonts";
-import { Beats, HookLayer, PopCaptions, bannerIn, cameraStyle, visualTime } from "../shared/Edit";
+import { Beats, HookLayer, PopCaptions, ShowCard, bannerIn, cameraStyle, visualTime } from "../shared/Edit";
 import { Skit, skitDuck } from "../shared/Skit";
 import { Audio } from "@remotion/media";
 import { useLayoutEffect, useRef } from "react";
@@ -136,6 +136,7 @@ export const Descent: React.FC<Episode> = (ep) => {
       <Gauge ep={ep} depth={depth} opacity={hudOpacity} />
 
       <Beats ep={ep} t={t} font={EDIT_FONT} />
+      <ShowCard ep={ep} t={t} font={EDIT_FONT} />
       <PopCaptions ep={ep} t={t} font={EDIT_FONT} bottom={SAFE_BOTTOM} />
       <HookLayer ep={ep} t={t} font={EDIT_FONT} />
 

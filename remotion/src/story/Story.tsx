@@ -2,7 +2,7 @@ import { loadFont } from "@remotion/fonts";
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Easing, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { PAL, UI_FONT } from "../fall/drawFall";
-import { Beats, HookLayer, PopCaptions, bannerIn, cameraStyle, visualTime } from "../shared/Edit";
+import { Beats, HookLayer, PopCaptions, ShowCard, bannerIn, cameraStyle, visualTime } from "../shared/Edit";
 import { Skit, skitDuck, skitIn } from "../shared/Skit";
 import { Figure, blendPose, handAt, type PoseShape } from "./Hero";
 import { GROUND, PlaceArt } from "./Places";
@@ -382,6 +382,7 @@ export const Story: React.FC<StoryEpisode> = (props) => {
       <Devices p={p} t={vt} fade={hudFade} />
       <EffectChip p={p} t={vt} fade={hudFade} />
       <Beats ep={ep} t={t} font={UI_FONT} top={300} />
+      <ShowCard ep={ep} t={t} font={UI_FONT} />
       <PopCaptions ep={ep} t={t} font={UI_FONT} bottom={400} />
       <HookLayer ep={ep} t={t} font={UI_FONT} />
 
