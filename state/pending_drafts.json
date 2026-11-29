@@ -1114,7 +1114,12 @@
     ],
     "contains_synthetic_media": false,
     "caption": "🎬 <b>New Short ready for review</b>\n<i>What if… · hear-like-an-elephant · 52s</i>\n\n<b>A:</b> What if you could hear through your feet, like an elephant?\n<b>B:</b> Elephants can hear with their feet\n\n✅ QC passed\n📅 Approving schedules it for <b>Mon 30 Nov, 18:00</b>\nScript, sources and credits are in the reply below.",
-    "status": "PENDING",
-    "created_at": 1795983444.5406783
+    "status": "PUBLISHED",
+    "created_at": 1795983444.5406783,
+    "updated_at": 1795983613.1883085,
+    "title_used": "What if you could hear through your feet, like an elephant?",
+    "video_id": "2OKjcWnmxJ0",
+    "youtube_url": "https://youtube.com/shorts/2OKjcWnmxJ0",
+    "scheduled_at": null
   }
 }
