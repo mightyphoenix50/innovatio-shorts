@@ -42,13 +42,81 @@
   "narration": [
     {
       "from": 0.0,
-      "to": 3.5,
+      "to": 4.28,
       "heading": "Tallest?",
-      "text": "You think Everest is the tallest mountain around? Not even close."
+      "text": "You think Everest is the tallest mountain around? Not even close.",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.3,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 0.3,
+          "end": 0.52,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 0.69,
+          "end": 0.86,
+          "char": 10,
+          "len": 7
+        },
+        {
+          "start": 0.86,
+          "end": 1.2,
+          "char": 18,
+          "len": 2
+        },
+        {
+          "start": 1.2,
+          "end": 1.36,
+          "char": 21,
+          "len": 3
+        },
+        {
+          "start": 1.42,
+          "end": 1.52,
+          "char": 25,
+          "len": 7
+        },
+        {
+          "start": 1.52,
+          "end": 1.96,
+          "char": 33,
+          "len": 8
+        },
+        {
+          "start": 1.96,
+          "end": 2.34,
+          "char": 42,
+          "len": 6
+        },
+        {
+          "start": 3.14,
+          "end": 3.19,
+          "char": 50,
+          "len": 3
+        },
+        {
+          "start": 3.19,
+          "end": 3.36,
+          "char": 54,
+          "len": 4
+        },
+        {
+          "start": 3.5,
+          "end": 3.68,
+          "char": 59,
+          "len": 5
+        }
+      ]
     },
     {
-      "from": 3.5,
-      "to": 8.5,
+      "from": 4.28,
+      "to": 8.67,
       "heading": "Vesta",
       "text": "Meet Vesta, an asteroid only about five hundred kilometres wide.",
       "source": "4 Vesta, Wikipedia",
@@ -58,11 +126,73 @@
           "kind": "stamp",
           "value": "TINY WORLD"
         }
+      ],
+      "words": [
+        {
+          "start": 4.49,
+          "end": 4.54,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 4.6,
+          "end": 5.07,
+          "char": 5,
+          "len": 5
+        },
+        {
+          "start": 5.45,
+          "end": 5.51,
+          "char": 12,
+          "len": 2
+        },
+        {
+          "start": 5.51,
+          "end": 5.91,
+          "char": 15,
+          "len": 8
+        },
+        {
+          "start": 6.21,
+          "end": 6.41,
+          "char": 24,
+          "len": 4
+        },
+        {
+          "start": 6.41,
+          "end": 6.61,
+          "char": 29,
+          "len": 5
+        },
+        {
+          "start": 6.61,
+          "end": 7.05,
+          "char": 35,
+          "len": 4
+        },
+        {
+          "start": 7.05,
+          "end": 7.33,
+          "char": 40,
+          "len": 7
+        },
+        {
+          "start": 7.43,
+          "end": 7.51,
+          "char": 48,
+          "len": 10
+        },
+        {
+          "start": 7.51,
+          "end": 8.07,
+          "char": 59,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 8.5,
-      "to": 14.5,
+      "from": 8.67,
+      "to": 14.64,
       "heading": "Rheasilvia",
       "text": "Yet its giant crater, Rheasilvia, has a central peak about twenty-two kilometres high.",
       "source": "4 Vesta, Wikipedia",
@@ -80,11 +210,91 @@
             "note": "2.5 Everests"
           }
         }
+      ],
+      "words": [
+        {
+          "start": 8.88,
+          "end": 8.93,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 9.0,
+          "end": 9.1,
+          "char": 4,
+          "len": 3
+        },
+        {
+          "start": 9.11,
+          "end": 9.46,
+          "char": 8,
+          "len": 5
+        },
+        {
+          "start": 9.68,
+          "end": 9.8,
+          "char": 14,
+          "len": 6
+        },
+        {
+          "start": 10.3,
+          "end": 10.78,
+          "char": 22,
+          "len": 10
+        },
+        {
+          "start": 11.19,
+          "end": 11.26,
+          "char": 34,
+          "len": 3
+        },
+        {
+          "start": 11.26,
+          "end": 11.38,
+          "char": 38,
+          "len": 1
+        },
+        {
+          "start": 11.38,
+          "end": 11.7,
+          "char": 40,
+          "len": 7
+        },
+        {
+          "start": 11.89,
+          "end": 11.96,
+          "char": 48,
+          "len": 4
+        },
+        {
+          "start": 12.2,
+          "end": 12.38,
+          "char": 53,
+          "len": 5
+        },
+        {
+          "start": 12.54,
+          "end": 13.14,
+          "char": 59,
+          "len": 10
+        },
+        {
+          "start": 13.14,
+          "end": 13.6,
+          "char": 70,
+          "len": 10
+        },
+        {
+          "start": 13.6,
+          "end": 14.04,
+          "char": 81,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 14.5,
-      "to": 20.5,
+      "from": 14.64,
+      "to": 21.11,
       "heading": "Mars",
       "text": "Mars is about thirteen times wider. Its volcano, Olympus Mons, also stands around twenty-two kilometres tall.",
       "source": "Olympus Mons, Wikipedia",
@@ -95,11 +305,109 @@
           "value": "21.9 km",
           "label": "Olympus Mons"
         }
+      ],
+      "words": [
+        {
+          "start": 14.85,
+          "end": 14.9,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 14.9,
+          "end": 15.09,
+          "char": 5,
+          "len": 2
+        },
+        {
+          "start": 15.09,
+          "end": 15.29,
+          "char": 8,
+          "len": 5
+        },
+        {
+          "start": 15.45,
+          "end": 15.63,
+          "char": 14,
+          "len": 8
+        },
+        {
+          "start": 15.72,
+          "end": 16.09,
+          "char": 23,
+          "len": 5
+        },
+        {
+          "start": 16.09,
+          "end": 16.33,
+          "char": 29,
+          "len": 5
+        },
+        {
+          "start": 16.95,
+          "end": 17.0,
+          "char": 36,
+          "len": 3
+        },
+        {
+          "start": 17.0,
+          "end": 17.27,
+          "char": 40,
+          "len": 7
+        },
+        {
+          "start": 17.58,
+          "end": 17.73,
+          "char": 49,
+          "len": 7
+        },
+        {
+          "start": 17.73,
+          "end": 18.03,
+          "char": 57,
+          "len": 4
+        },
+        {
+          "start": 18.45,
+          "end": 18.67,
+          "char": 63,
+          "len": 4
+        },
+        {
+          "start": 18.67,
+          "end": 19.11,
+          "char": 68,
+          "len": 6
+        },
+        {
+          "start": 19.11,
+          "end": 19.37,
+          "char": 75,
+          "len": 6
+        },
+        {
+          "start": 19.51,
+          "end": 19.91,
+          "char": 82,
+          "len": 10
+        },
+        {
+          "start": 19.91,
+          "end": 20.17,
+          "char": 93,
+          "len": 10
+        },
+        {
+          "start": 20.17,
+          "end": 20.51,
+          "char": 104,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 20.5,
-      "to": 25.5,
+      "from": 21.11,
+      "to": 25.82,
       "heading": "A tie",
       "text": "The two are roughly tied for the tallest mountain in the whole solar system.",
       "source": "Olympus Mons, Wikipedia",
@@ -109,11 +417,97 @@
           "kind": "stamp",
           "value": "TIED FOR TALLEST"
         }
+      ],
+      "words": [
+        {
+          "start": 21.32,
+          "end": 21.37,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 21.44,
+          "end": 21.56,
+          "char": 4,
+          "len": 3
+        },
+        {
+          "start": 21.56,
+          "end": 21.86,
+          "char": 8,
+          "len": 3
+        },
+        {
+          "start": 21.86,
+          "end": 22.26,
+          "char": 12,
+          "len": 7
+        },
+        {
+          "start": 22.42,
+          "end": 22.58,
+          "char": 20,
+          "len": 4
+        },
+        {
+          "start": 22.58,
+          "end": 22.8,
+          "char": 25,
+          "len": 3
+        },
+        {
+          "start": 22.8,
+          "end": 22.9,
+          "char": 29,
+          "len": 3
+        },
+        {
+          "start": 22.99,
+          "end": 23.28,
+          "char": 33,
+          "len": 7
+        },
+        {
+          "start": 23.28,
+          "end": 23.6,
+          "char": 41,
+          "len": 8
+        },
+        {
+          "start": 23.6,
+          "end": 23.96,
+          "char": 50,
+          "len": 2
+        },
+        {
+          "start": 23.96,
+          "end": 24.1,
+          "char": 53,
+          "len": 3
+        },
+        {
+          "start": 24.1,
+          "end": 24.32,
+          "char": 57,
+          "len": 5
+        },
+        {
+          "start": 24.32,
+          "end": 24.74,
+          "char": 63,
+          "len": 5
+        },
+        {
+          "start": 24.74,
+          "end": 25.22,
+          "char": 69,
+          "len": 6
+        }
       ]
     },
     {
-      "from": 25.5,
-      "to": 31.5,
+      "from": 25.82,
+      "to": 30.53,
       "heading": "Venus",
       "text": "Venus is nearly Earth's size. Its highest mountains, Maxwell Montes, reach about eleven kilometres.",
       "source": "Maxwell Montes, Wikipedia",
@@ -124,11 +518,97 @@
           "value": "11 km",
           "label": "Maxwell Montes"
         }
+      ],
+      "words": [
+        {
+          "start": 26.03,
+          "end": 26.08,
+          "char": 0,
+          "len": 5
+        },
+        {
+          "start": 26.08,
+          "end": 26.37,
+          "char": 6,
+          "len": 2
+        },
+        {
+          "start": 26.37,
+          "end": 26.61,
+          "char": 9,
+          "len": 6
+        },
+        {
+          "start": 26.61,
+          "end": 27.05,
+          "char": 16,
+          "len": 7
+        },
+        {
+          "start": 27.05,
+          "end": 27.23,
+          "char": 24,
+          "len": 4
+        },
+        {
+          "start": 27.73,
+          "end": 27.79,
+          "char": 30,
+          "len": 3
+        },
+        {
+          "start": 27.81,
+          "end": 28.03,
+          "char": 34,
+          "len": 7
+        },
+        {
+          "start": 28.03,
+          "end": 28.41,
+          "char": 42,
+          "len": 9
+        },
+        {
+          "start": 28.81,
+          "end": 29.07,
+          "char": 53,
+          "len": 7
+        },
+        {
+          "start": 29.07,
+          "end": 29.49,
+          "char": 61,
+          "len": 6
+        },
+        {
+          "start": 29.73,
+          "end": 29.78,
+          "char": 69,
+          "len": 5
+        },
+        {
+          "start": 29.78,
+          "end": 29.83,
+          "char": 75,
+          "len": 5
+        },
+        {
+          "start": 29.83,
+          "end": 29.88,
+          "char": 81,
+          "len": 6
+        },
+        {
+          "start": 29.88,
+          "end": 29.93,
+          "char": 88,
+          "len": 10
+        }
       ]
     },
     {
-      "from": 31.5,
-      "to": 36.5,
+      "from": 30.53,
+      "to": 34.98,
       "heading": "Earth",
       "text": "And Earth? Everest stands just under nine kilometres above sea level.",
       "source": "Mount Everest, Wikipedia",
@@ -139,11 +619,79 @@
           "value": "8,849 m",
           "label": "Mount Everest"
         }
+      ],
+      "words": [
+        {
+          "start": 30.74,
+          "end": 30.79,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 30.84,
+          "end": 31.0,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 31.78,
+          "end": 31.83,
+          "char": 11,
+          "len": 7
+        },
+        {
+          "start": 31.83,
+          "end": 32.08,
+          "char": 19,
+          "len": 6
+        },
+        {
+          "start": 32.08,
+          "end": 32.48,
+          "char": 26,
+          "len": 4
+        },
+        {
+          "start": 32.65,
+          "end": 32.8,
+          "char": 31,
+          "len": 5
+        },
+        {
+          "start": 32.8,
+          "end": 33.18,
+          "char": 37,
+          "len": 4
+        },
+        {
+          "start": 33.18,
+          "end": 33.46,
+          "char": 42,
+          "len": 10
+        },
+        {
+          "start": 33.46,
+          "end": 33.96,
+          "char": 53,
+          "len": 5
+        },
+        {
+          "start": 33.96,
+          "end": 34.14,
+          "char": 59,
+          "len": 3
+        },
+        {
+          "start": 34.14,
+          "end": 34.38,
+          "char": 63,
+          "len": 5
+        }
       ]
     },
     {
-      "from": 36.5,
-      "to": 42.0,
+      "from": 34.98,
+      "to": 41.59,
       "heading": "The twist",
       "text": "The twist? The smallest world here has one of the tallest peaks. Two and a half Everests high.",
       "source": "4 Vesta, Wikipedia",
@@ -153,13 +701,179 @@
           "kind": "stamp",
           "value": "SMALLEST, TALLEST"
         }
+      ],
+      "words": [
+        {
+          "start": 35.19,
+          "end": 35.29,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 35.29,
+          "end": 35.47,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 36.13,
+          "end": 36.18,
+          "char": 11,
+          "len": 3
+        },
+        {
+          "start": 36.18,
+          "end": 36.53,
+          "char": 15,
+          "len": 8
+        },
+        {
+          "start": 36.53,
+          "end": 36.97,
+          "char": 24,
+          "len": 5
+        },
+        {
+          "start": 36.97,
+          "end": 37.25,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 37.41,
+          "end": 37.65,
+          "char": 35,
+          "len": 3
+        },
+        {
+          "start": 37.65,
+          "end": 37.85,
+          "char": 39,
+          "len": 3
+        },
+        {
+          "start": 37.85,
+          "end": 37.93,
+          "char": 43,
+          "len": 2
+        },
+        {
+          "start": 37.93,
+          "end": 38.01,
+          "char": 46,
+          "len": 3
+        },
+        {
+          "start": 38.11,
+          "end": 38.39,
+          "char": 50,
+          "len": 7
+        },
+        {
+          "start": 38.65,
+          "end": 38.73,
+          "char": 58,
+          "len": 5
+        },
+        {
+          "start": 39.34,
+          "end": 39.47,
+          "char": 65,
+          "len": 3
+        },
+        {
+          "start": 39.47,
+          "end": 39.71,
+          "char": 69,
+          "len": 3
+        },
+        {
+          "start": 39.71,
+          "end": 39.83,
+          "char": 73,
+          "len": 1
+        },
+        {
+          "start": 39.83,
+          "end": 40.13,
+          "char": 75,
+          "len": 4
+        },
+        {
+          "start": 40.39,
+          "end": 40.67,
+          "char": 80,
+          "len": 8
+        },
+        {
+          "start": 40.67,
+          "end": 40.99,
+          "char": 89,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 42.0,
-      "to": 46.5,
+      "from": 41.59,
+      "to": 45.78,
       "heading": "Your climb",
-      "text": "Size isn't everything. Which mountain would you climb first?"
+      "text": "Size isn't everything. Which mountain would you climb first?",
+      "words": [
+        {
+          "start": 41.8,
+          "end": 41.9,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 41.9,
+          "end": 42.26,
+          "char": 5,
+          "len": 5
+        },
+        {
+          "start": 42.26,
+          "end": 42.46,
+          "char": 11,
+          "len": 10
+        },
+        {
+          "start": 43.04,
+          "end": 43.1,
+          "char": 23,
+          "len": 5
+        },
+        {
+          "start": 43.1,
+          "end": 43.28,
+          "char": 29,
+          "len": 8
+        },
+        {
+          "start": 43.28,
+          "end": 43.5,
+          "char": 38,
+          "len": 5
+        },
+        {
+          "start": 43.5,
+          "end": 43.62,
+          "char": 44,
+          "len": 3
+        },
+        {
+          "start": 43.62,
+          "end": 43.8,
+          "char": 48,
+          "len": 5
+        },
+        {
+          "start": 43.8,
+          "end": 43.98,
+          "char": 54,
+          "len": 5
+        }
+      ]
     }
   ],
   "hook": {
@@ -170,7 +884,83 @@
   "skit": {
     "text": "Two and a half Everests? I get tired climbing a progress bar.",
     "mood": "gasp",
-    "action": "*out of breath beep*"
+    "action": "*out of breath beep*",
+    "from": 45.78,
+    "to": 52.09,
+    "words": [
+      {
+        "start": 46.34,
+        "end": 46.5,
+        "char": 0,
+        "len": 3
+      },
+      {
+        "start": 46.69,
+        "end": 46.78,
+        "char": 4,
+        "len": 3
+      },
+      {
+        "start": 46.78,
+        "end": 46.88,
+        "char": 8,
+        "len": 1
+      },
+      {
+        "start": 46.88,
+        "end": 47.16,
+        "char": 10,
+        "len": 4
+      },
+      {
+        "start": 47.44,
+        "end": 48.14,
+        "char": 15,
+        "len": 8
+      },
+      {
+        "start": 48.6,
+        "end": 48.65,
+        "char": 25,
+        "len": 1
+      },
+      {
+        "start": 48.65,
+        "end": 48.8,
+        "char": 27,
+        "len": 3
+      },
+      {
+        "start": 48.92,
+        "end": 49.1,
+        "char": 31,
+        "len": 5
+      },
+      {
+        "start": 49.3,
+        "end": 49.5,
+        "char": 37,
+        "len": 8
+      },
+      {
+        "start": 49.5,
+        "end": 49.82,
+        "char": 46,
+        "len": 1
+      },
+      {
+        "start": 49.94,
+        "end": 50.1,
+        "char": 48,
+        "len": 8
+      },
+      {
+        "start": 50.41,
+        "end": 50.54,
+        "char": 57,
+        "len": 3
+      }
+    ]
   },
   "series": "Planet scale",
   "youtube": {
@@ -191,7 +981,7 @@
   },
   "sources": [
     {
-      "claim": "Vesta's mean diameter is about 523 km; its Rheasilvia crater has a central peak about 22–23 km high",
+      "claim": "Vesta's mean diameter is about 523 km; its Rheasilvia crater has a central peak about 22\u201323 km high",
       "url": "https://en.wikipedia.org/wiki/4_Vesta"
     },
     {
@@ -215,5 +1005,7 @@
       "url": "https://en.wikipedia.org/wiki/Mount_Everest"
     }
   ],
-  "seed": "mountains-to-scale"
+  "seed": "mountains-to-scale",
+  "voiceover": "audio/mountains-to-scale.mp3",
+  "music": "audio/mountains-to-scale_bed.mp3"
 }

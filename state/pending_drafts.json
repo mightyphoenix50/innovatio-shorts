@@ -1147,5 +1147,31 @@
     "video_id": "uvkYP0KUvBM",
     "youtube_url": "https://youtube.com/shorts/uvkYP0KUvBM",
     "updated_at": 1795985157.2692153
+  },
+  "auto-mountains-to-scale-1795985900": {
+    "episode": "mountains-to-scale",
+    "video_path": "output/drafts/mountains-to-scale.mp4",
+    "titles": [
+      "What if you climbed the tallest mountain in the solar system?",
+      "The tallest mountains in the solar system, to scale"
+    ],
+    "description": "Vesta, Mars, Venus and Earth side by side at true scale with their tallest peaks, from Rheasilvia and Olympus Mons to Everest, and the tiny world with the giant mountain.\n\nSources:\n- Vesta's mean diameter is about 523 km; its Rheasilvia crater has a central peak about 22–23 km high: https://en.wikipedia.org/wiki/4_Vesta\n- Olympus Mons is about 21.9 km high and roughly tied with Rheasilvia as the tallest known mountain in the Solar System: https://en.wikipedia.org/wiki/Olympus_Mons\n- Mars has a mean radius of 3,389.5 km: https://en.wikipedia.org/wiki/Mars\n- Maxwell Montes on Venus is 11 km high: https://en.wikipedia.org/wiki/Maxwell_Montes\n- Venus is about 12,104 km wide, versus 12,756 km for Earth: https://science.nasa.gov/venus/facts/\n- Mount Everest is 8,848.86 m high: https://en.wikipedia.org/wiki/Mount_Everest\n\nSound effects:\nMusic: original, made for this channel.\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "tallest mountain",
+      "olympus mons",
+      "vesta",
+      "everest",
+      "maxwell montes",
+      "space",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "PUBLISHED",
+    "scheduled_at": null,
+    "created_at": 1795985900.0817297,
+    "title_used": "What if you climbed the tallest mountain in the solar system?",
+    "video_id": "bPNp8D1-H_c",
+    "youtube_url": "https://youtube.com/shorts/bPNp8D1-H_c",
+    "updated_at": 1795985902.6679442
   }
 }
