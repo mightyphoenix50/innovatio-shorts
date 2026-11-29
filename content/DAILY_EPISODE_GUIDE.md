@@ -9,7 +9,7 @@ The project is the private GitHub repo `mightyphoenix50/innovatio-shorts`. Clone
 1. **Pick the topic.** Open `content/topics.json` and take the first entry with `"status": "next"`. Skip it if `remotion/episodes/<slug>.json` or `remotion/episodes/queue/<slug>.json` already exists. If fewer than 3 topics are left, add new ones (see "Finding new topics").
 2. **Research.** Look up every number and claim the script will use, on the web, before writing. Open each source page and check it says what the script says. Prefer Wikipedia, NASA, NOAA, USGS, Guinness World Records, university and museum pages, and major science outlets. Don't use content farms, AI-written fact sites or forums.
 3. **Write the episode** as JSON, using the matching example file as the pattern (below).
-4. **Save it** to `remotion/episodes/queue/<slug>.json` and **check it**: `python3 scripts/validate_episode.py remotion/episodes/queue/<slug>.json` must print ✓. Fix every problem it lists.
+4. **Save it** to `remotion/episodes/queue/<slug>.json` and **check it**: `python3 scripts/validate_episode.py remotion/episodes/queue/<slug>.json` must print ✓, and `python3 scripts/fetch_images.py --check remotion/episodes/queue/<slug>.json` must show ✓ for every image (see "Show the real subject"). Fix every problem they list.
    It must include a `skit` (the checker fails new episodes without one).
 5. **Update `content/topics.json`**: set the topic's `status` to `"queued"` and add `"queued_on": "<YYYY-MM-DD>"`.
 6. **Commit and push** both files to `main` in one commit, `Queue episode: <title>` (pull with rebase first if the push is rejected). The push starts the "Produce episodes" GitHub workflow, which voices, renders and checks the episode and schedules it on YouTube automatically (no approval step).
@@ -97,7 +97,23 @@ Breakout Shorts change something on screen every 1–2 seconds. Give at least 60
 - **`stamp`**: a slammed phrase with a camera punch, for the big moments: `{"word": "frozen", "kind": "stamp", "value": "FROZEN SOLID"}`. ≤ 18 characters, capitals. One or two per video.
 - **`warning`**: a red warning pill: `{"word": "drink", "kind": "warning", "value": "UNDRINKABLE"}`. ≤ 18 characters.
 
-At most 3 beats per line; vary the kinds through the video. Captions are big word-by-word pops; nothing to set.
+At most 3 beats per line; vary the kinds through the video. Lines with a `show` image get none. Captions are big word-by-word pops; nothing to set.
+
+## Show the real subject (every episode)
+
+Viewers have to **see** what the video is about, not just hear about it. Whenever a line names a real thing (an animal, a place, a planet, a spacecraft, a person, an object), show a real photo or render of it on that line with `show`:
+
+```json
+{"text": "This is Olympus Mons, roughly tied for the tallest mountain in the solar system.",
+ "show": {"file": "File:Olympus Mons alt.jpg", "caption": "Olympus Mons, from orbit"}}
+```
+
+- **At least 2 lines** per episode get a `show`, and the first one is on **line 1 or 2**, where the subject is introduced. Show every key subject the script names: the animal itself, the spacecraft, the real place, the painting. 3–4 is typical.
+- **`file`**: a Wikimedia Commons file title, `File:…` exactly as on its Commons page. Prefer NASA, ESA, NOAA, USGS and other public-domain images, then CC BY / CC BY-SA photos. Never NC/ND or "fair use" files; GFDL-only files are refused too. The picture must clearly show the named thing: a whole elephant for "elephants", the real caldera for "the summit craters". No diagrams of something else, no artist's impressions presented as photos (an impression is fine if the caption says so, e.g. "Artist's impression").
+- **Finding files:** search Commons with the API, one request every few seconds (Commons rate-limits): `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=<words>&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=extmetadata|size&format=json` (send a User-Agent header naming the channel). Pick files at least 1000 px wide and check `LicenseShortName`.
+- **`caption`** ≤ 40 characters: what it is, e.g. "African bush elephants", "Galileo probe, before launch", "Artist's impression".
+- A line with a `show` gets **no beats** (the picture takes their place) and counts as a line with beats; not on line 0 (the hook), and not on a Story line with a scoreboard or chain.
+- Run `python3 scripts/fetch_images.py --check <file>` before pushing: it confirms each file exists and its licence allows reuse. The production step downloads the images, puts them on screen and credits each one in the YouTube description automatically. Don't add `src`, `credit` or `page` yourself.
 
 ## The end skit (every episode)
 

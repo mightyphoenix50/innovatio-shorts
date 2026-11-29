@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { beatSchema, hookSchema } from "../shared/Edit";
+import { beatSchema, hookSchema, showSchema } from "../shared/Edit";
 import { skitSchema } from "../shared/Skit";
 
 export const landmarkKinds = ["mine", "borehole", "boundary", "center", "mountain", "plane", "balloon", "station"] as const;
@@ -49,6 +49,7 @@ export const fallSchema = z.object({
         .optional(),
       /** Micro-beats that land on spoken words (see shared/Edit.tsx). */
       beats: z.array(beatSchema).optional(),
+      show: showSchema.optional(),
     }),
   ),
   /** The closing diagram: Earth cross-section with the fall back and forth. */

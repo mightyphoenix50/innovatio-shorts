@@ -1,4 +1,4 @@
-import { interpolate, spring, useVideoConfig } from "remotion";
+import { Img, interpolate, spring, staticFile, useVideoConfig } from "remotion";
 import { z } from "zod";
 
 /**
@@ -56,10 +56,27 @@ export const hookSchema = z
   })
   .optional();
 
+/**
+ * show: a real photo or render of what the line is talking about (narration[i].show), so the viewer sees the
+ * subject itself. `file` is a Wikimedia Commons file title; scripts/fetch_images.py checks its licence,
+ * downloads it into public/ and fills in `src` and `credit`. Without `src` (not fetched, or refused) nothing shows.
+ */
+export const showSchema = z.object({
+  /** Wikimedia Commons file title, e.g. "File:Olympus Mons alt.jpg". */
+  file: z.string(),
+  /** Short label under the picture, e.g. "Olympus Mons, seen by Viking 1". ≤ 40 characters. */
+  caption: z.string(),
+  /** Written by fetch_images.py: the downloaded image under public/, its credit line and its Commons page. */
+  src: z.string().optional(),
+  credit: z.string().optional(),
+  page: z.string().optional(),
+});
+
+export type Show = z.infer<typeof showSchema>;
 export type Beat = z.infer<typeof beatSchema>;
 export type Hook = NonNullable<z.infer<typeof hookSchema>>;
 type Words = z.infer<typeof wordTiming>[];
-export type EditLine = { from: number; to: number; heading: string; text: string; source?: string; words?: Words; beats?: Beat[] };
+export type EditLine = { from: number; to: number; heading: string; text: string; source?: string; words?: Words; beats?: Beat[]; show?: Show };
 export type EditEpisode = { narration: EditLine[]; hook?: Hook };
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -458,6 +475,87 @@ export const Beats: React.FC<{ ep: EditEpisode; t: number; font: string; top?: n
         }
         return null;
       })}
+    </>
+  );
+};
+
+// ---- Show: the real subject -------------------------------------------------------------------------------------
+
+/**
+ * The line's real photo or render, framed and captioned, over a dimmed picture. It pops in just after the line
+ * starts, drifts in slowly while the line plays, and leaves just before the next one. Sits above the captions.
+ */
+export const ShowCard: React.FC<{ ep: EditEpisode; t: number; font: string; top?: number }> = ({ ep, t, font, top = 400 }) => {
+  const { fps, width } = useVideoConfig();
+  const line = ep.narration.find((n) => t >= n.from && t < n.to);
+  const show = line?.show;
+  if (!line || !show?.src) return null;
+  const start = line.from + 0.25;
+  const end = line.to - 0.15;
+  if (t < start - 0.05) return null;
+  const s = spring({ frame: Math.round((t - start) * fps), fps, config: { damping: 13, mass: 0.7 } });
+  const out = interpolate(t, [end - 0.2, end], [1, 0], clamp);
+  const o = Math.min(1, s * 1.5) * out;
+  const zoom = interpolate(t, [start, end], [1.0, 1.08], clamp);
+  const w = width - 180;
+  const h = 600;
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, background: "rgba(6,4,20,0.45)", opacity: o }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", flexDirection: "column", alignItems: "center", opacity: o }}>
+        <div
+          style={{
+            position: "relative",
+            width: w,
+            height: h,
+            borderRadius: 30,
+            overflow: "hidden",
+            border: "8px solid #F4F4F6",
+            boxShadow: "0 24px 70px rgba(0,0,0,0.6)",
+            transform: `rotate(-1.5deg) scale(${interpolate(s, [0, 1], [0.75, 1])})`,
+            background: "#111014",
+          }}
+        >
+          <Img src={staticFile(show.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
+          {show.credit ? (
+            <div
+              style={{
+                position: "absolute",
+                right: 14,
+                bottom: 10,
+                maxWidth: w - 40,
+                fontFamily: font,
+                fontSize: 18,
+                fontWeight: 500,
+                color: "rgba(255,255,255,0.85)",
+                textShadow: "0 1px 4px rgba(0,0,0,0.9)",
+                whiteSpace: "nowrap",
+                overflow: "hidden",
+                textOverflow: "ellipsis",
+              }}
+            >
+              {show.credit}
+            </div>
+          ) : null}
+        </div>
+        <div
+          style={{
+            marginTop: -26,
+            fontFamily: font,
+            fontSize: 40,
+            fontWeight: 800,
+            color: C.ink,
+            background: C.gold,
+            padding: "8px 28px 12px",
+            borderRadius: 999,
+            boxShadow: "0 10px 30px rgba(0,0,0,0.45)",
+            transform: `scale(${Math.max(0, s)})`,
+            whiteSpace: "nowrap",
+          }}
+        >
+          {show.caption}
+        </div>
+      </div>
     </>
   );
 };

@@ -1,5 +1,5 @@
 import { loadFont } from "@remotion/fonts";
-import { Beats, HookLayer, PopCaptions, bannerIn, cameraStyle, visualTime } from "../shared/Edit";
+import { Beats, HookLayer, PopCaptions, ShowCard, bannerIn, cameraStyle, visualTime } from "../shared/Edit";
 import { Skit, skitDuck, skitIn } from "../shared/Skit";
 import { Audio } from "@remotion/media";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -127,6 +127,7 @@ export const Fall: React.FC<FallEpisode> = (ep) => {
       </div>
 
       <Beats ep={ep} t={t} font={UI_FONT} top={560} fade={1 - diagramAlpha * 0.4} />
+      <ShowCard ep={ep} t={t} font={UI_FONT} />
       <PopCaptions ep={ep} t={t} font={UI_FONT} bottom={SAFE_BOTTOM} />
       <HookLayer ep={ep} t={t} font={UI_FONT} />
 

@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { bodyKinds } from "../orbit/types";
-import { beatSchema, hookSchema } from "../shared/Edit";
+import { beatSchema, hookSchema, showSchema } from "../shared/Edit";
 import { skitSchema } from "../shared/Skit";
 
 /** What Scale can draw: Orbit's worlds plus glowing stars. */
@@ -47,6 +47,7 @@ export const scaleSchema = z.object({
       source: z.string().optional(),
       words: z.array(z.object({ start: z.number(), end: z.number(), char: z.number(), len: z.number() })).optional(),
       beats: z.array(beatSchema).optional(),
+      show: showSchema.optional(),
     }),
   ),
   voiceover: z.string().optional(),

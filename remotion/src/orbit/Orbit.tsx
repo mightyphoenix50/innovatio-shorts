@@ -1,5 +1,5 @@
 import { loadFont } from "@remotion/fonts";
-import { Beats, HookLayer, PopCaptions, bannerIn, cameraStyle, coldOpenLength, visualTime } from "../shared/Edit";
+import { Beats, HookLayer, PopCaptions, ShowCard, bannerIn, cameraStyle, coldOpenLength, visualTime } from "../shared/Edit";
 import { Skit, skitDuck, skitIn } from "../shared/Skit";
 import { Audio } from "@remotion/media";
 import { useThree } from "@react-three/fiber";
@@ -252,6 +252,7 @@ export const Orbit: React.FC<OrbitEpisode> = (props) => {
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, transparent 60%, rgba(8,2,30,0.5) 100%)", pointerEvents: "none" }} />
 
       <Beats ep={ep} t={t} font={UI_FONT} />
+      <ShowCard ep={ep} t={t} font={UI_FONT} />
       <PopCaptions ep={ep} t={t} font={UI_FONT} bottom={SAFE_BOTTOM} />
       <HookLayer ep={ep} t={t} font={UI_FONT} />
 

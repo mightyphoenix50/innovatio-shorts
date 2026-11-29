@@ -8,7 +8,7 @@ import * as THREE from "three";
 import { PAL, UI_FONT } from "../fall/drawFall";
 import { ringTexture, surfaceTexture, toonRamp, cloudTexture } from "../orbit/textures";
 import type { OrbitEpisode } from "../orbit/types";
-import { Beats, HookLayer, PopCaptions, bannerIn, cameraStyle, coldOpenLength, visualTime } from "../shared/Edit";
+import { Beats, HookLayer, PopCaptions, ShowCard, bannerIn, cameraStyle, coldOpenLength, visualTime } from "../shared/Edit";
 import { Skit, skitDuck, skitIn } from "../shared/Skit";
 import { scaleSchema, type ScaleEpisode, type ScaleObject } from "./types";
 
@@ -298,6 +298,7 @@ export const Scale: React.FC<ScaleEpisode> = (props) => {
 
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, transparent 60%, rgba(8,2,30,0.5) 100%)", pointerEvents: "none" }} />
       <Beats ep={ep} t={t} font={UI_FONT} />
+      <ShowCard ep={ep} t={t} font={UI_FONT} />
       <PopCaptions ep={ep} t={t} font={UI_FONT} bottom={400} />
       <HookLayer ep={ep} t={t} font={UI_FONT} />
 

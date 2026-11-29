@@ -109,6 +109,9 @@ def description(ep: dict, credits: str) -> str:
         parts.append("Sources:\n" + "\n".join(f"- {s['claim']}: {s['url']}" for s in ep["sources"]))
     if credits:
         parts.append(credits.strip())
+    from scripts.fetch_images import image_credits
+    if image_credits(ep):
+        parts.append(image_credits(ep))
     parts.append("Made with code-driven animation and a synthetic narrator voice. #shorts #science")
     return "\n\n".join(p for p in parts if p)
 
@@ -176,14 +179,17 @@ def main():
     step(3, "Music and sound-effects bed")
     run([py, os.path.join("scripts", "sound_design.py"), episode_path])
 
-    step(4, "Render")
+    step(4, "Images of the subject (Wikimedia Commons)")
+    run([py, os.path.join("scripts", "fetch_images.py"), episode_path])
+
+    step(5, "Render")
     out_rel = os.path.join("output", "drafts", f"{name}.mp4")
     out = os.path.join(ROOT, out_rel)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     ep = load(episode_path)
     run(render_cmd(episode_path, out, ep.get("template", "Descent")), cwd=REMOTION)
 
-    step(5, "Quality checks")
+    step(6, "Quality checks")
     ep = load(episode_path)  # the voice step may have retimed it
     result = qc(ep, out)
     m = result["measurements"]
@@ -212,7 +218,7 @@ def main():
     with open(os.path.join(ROOT, "output", "drafts", f"{name}.meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2, ensure_ascii=False)
 
-    step(6, "Publish to YouTube")
+    step(7, "Publish to YouTube")
     if a.no_publish:
         print("   skipped (--no-publish)")
     elif not result["passed"] and not a.publish_anyway:

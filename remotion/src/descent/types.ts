@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { beatSchema, hookSchema } from "../shared/Edit";
+import { beatSchema, hookSchema, showSchema } from "../shared/Edit";
 import { skitSchema } from "../shared/Skit";
 
 export const creatureKinds = [
@@ -48,6 +48,7 @@ export const episodeSchema = z.object({
         .optional(),
       /** Micro-beats that land on spoken words (see shared/Edit.tsx). */
       beats: z.array(beatSchema).optional(),
+      show: showSchema.optional(),
     }),
   ),
   /** Optional comparison marker on the gauge, measured up from maxDepth. */

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { beatSchema, hookSchema } from "../shared/Edit";
+import { beatSchema, hookSchema, showSchema } from "../shared/Edit";
 import { skitSchema } from "../shared/Skit";
 
 /** Worlds the Orbit template can draw. earth uses a real map (Natural Earth); the rest are drawn from the seed. */
@@ -58,6 +58,7 @@ export const orbitSchema = z.object({
       words: z.array(z.object({ start: z.number(), end: z.number(), char: z.number(), len: z.number() })).optional(),
       /** Micro-beats that land on spoken words (see shared/Edit.tsx). */
       beats: z.array(beatSchema).optional(),
+      show: showSchema.optional(),
     }),
   ),
   voiceover: z.string().optional(),

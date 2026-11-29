@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { beatSchema, hookSchema } from "../shared/Edit";
+import { beatSchema, hookSchema, showSchema } from "../shared/Edit";
 import { skitSchema } from "../shared/Skit";
 
 /** What Story can draw. Each list is mirrored in scripts/validate_episode.py. */
@@ -63,6 +63,7 @@ export const storySchema = z.object({
       source: z.string().optional(),
       words: z.array(z.object({ start: z.number(), end: z.number(), char: z.number(), len: z.number() })).optional(),
       beats: z.array(beatSchema).optional(),
+      show: showSchema.optional(),
     }),
   ),
   voiceover: z.string().optional(),
