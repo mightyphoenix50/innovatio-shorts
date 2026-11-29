@@ -1094,5 +1094,27 @@
     "caption": "🎬 <b>New Short ready for review</b>\n<i>What if… · fall-into-jupiter · 64s</i>\n\n<b>A:</b> What if you fell into Jupiter?\n<b>B:</b> There's nothing to land on inside Jupiter\n\n✅ QC passed\n📅 Approving schedules it for <b>Thu 26 Nov, 18:00</b>\nScript, sources and credits are in the reply below.",
     "status": "PENDING",
     "created_at": 1795628586.0988123
+  },
+  "108": {
+    "episode": "hear-like-an-elephant",
+    "video_path": "output/drafts/hear-like-an-elephant.mp4",
+    "titles": [
+      "What if you could hear through your feet, like an elephant?",
+      "Elephants can hear with their feet"
+    ],
+    "description": "How elephants send deep rumbles through the ground and feel them through their feet and trunks, and how far those vibrations can travel.\n\nSources:\n- Asian elephant rumbles are 14–24 Hz; African elephant calls range 15–35 Hz and can be as loud as 117 dB; the vibrations are detected by the skin of the feet and trunk; listening elephants lean forward or lift a foreleg; foot pads contain cartilaginous nodes; rumble waveforms travel about 16 km and locomotion signals up to 32 km: https://en.wikipedia.org/wiki/Seismic_communication\n- Human hearing is commonly given as 20 to 20,000 Hz; elephants can hear sounds at 16 Hz–12 kHz: https://en.wikipedia.org/wiki/Hearing_range\n- Elephant seismic signals from rumbles travel about 16 km and from stomping or mock charging up to 32 km: https://en.wikipedia.org/wiki/Elephant\n\nSound effects:\nMusic: original, made for this channel.\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "elephants",
+      "seismic communication",
+      "infrasound",
+      "animal senses",
+      "hearing",
+      "biology",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "caption": "🎬 <b>New Short ready for review</b>\n<i>What if… · hear-like-an-elephant · 52s</i>\n\n<b>A:</b> What if you could hear through your feet, like an elephant?\n<b>B:</b> Elephants can hear with their feet\n\n✅ QC passed\n📅 Approving schedules it for <b>Mon 30 Nov, 18:00</b>\nScript, sources and credits are in the reply below.",
+    "status": "PENDING",
+    "created_at": 1795983444.5406783
   }
 }

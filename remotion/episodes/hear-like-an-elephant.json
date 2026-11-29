@@ -101,13 +101,105 @@
   "narration": [
     {
       "from": 0.0,
-      "to": 4.0,
+      "to": 5.67,
       "heading": "The ground hums",
-      "text": "You're standing barefoot, and the ground starts to hum. Someone far away is calling you."
+      "text": "You're standing barefoot, and the ground starts to hum. Someone far away is calling you.",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.37,
+          "char": 0,
+          "len": 6
+        },
+        {
+          "start": 0.37,
+          "end": 0.63,
+          "char": 7,
+          "len": 8
+        },
+        {
+          "start": 0.92,
+          "end": 1.25,
+          "char": 16,
+          "len": 8
+        },
+        {
+          "start": 1.47,
+          "end": 1.53,
+          "char": 26,
+          "len": 3
+        },
+        {
+          "start": 1.53,
+          "end": 1.63,
+          "char": 30,
+          "len": 3
+        },
+        {
+          "start": 1.63,
+          "end": 1.93,
+          "char": 34,
+          "len": 6
+        },
+        {
+          "start": 1.93,
+          "end": 2.29,
+          "char": 41,
+          "len": 6
+        },
+        {
+          "start": 2.47,
+          "end": 2.53,
+          "char": 48,
+          "len": 2
+        },
+        {
+          "start": 2.53,
+          "end": 2.75,
+          "char": 51,
+          "len": 3
+        },
+        {
+          "start": 3.59,
+          "end": 3.64,
+          "char": 56,
+          "len": 7
+        },
+        {
+          "start": 3.64,
+          "end": 3.85,
+          "char": 64,
+          "len": 3
+        },
+        {
+          "start": 3.85,
+          "end": 4.15,
+          "char": 68,
+          "len": 4
+        },
+        {
+          "start": 4.42,
+          "end": 4.51,
+          "char": 73,
+          "len": 2
+        },
+        {
+          "start": 4.51,
+          "end": 4.81,
+          "char": 76,
+          "len": 7
+        },
+        {
+          "start": 4.81,
+          "end": 5.07,
+          "char": 84,
+          "len": 3
+        }
+      ]
     },
     {
-      "from": 4.0,
-      "to": 10.0,
+      "from": 5.67,
+      "to": 11.88,
       "heading": "Deep rumbles",
       "text": "Elephants talk in deep rumbles, as low as fourteen hertz. That's below what your ears can hear.",
       "source": "Wikipedia: Seismic communication",
@@ -118,11 +210,115 @@
           "value": "14 Hz",
           "label": "lowest elephant rumbles"
         }
+      ],
+      "words": [
+        {
+          "start": 5.88,
+          "end": 6.26,
+          "char": 0,
+          "len": 9
+        },
+        {
+          "start": 6.26,
+          "end": 6.44,
+          "char": 10,
+          "len": 4
+        },
+        {
+          "start": 6.44,
+          "end": 6.68,
+          "char": 15,
+          "len": 2
+        },
+        {
+          "start": 6.88,
+          "end": 7.0,
+          "char": 18,
+          "len": 4
+        },
+        {
+          "start": 7.1,
+          "end": 7.36,
+          "char": 23,
+          "len": 7
+        },
+        {
+          "start": 7.85,
+          "end": 7.92,
+          "char": 32,
+          "len": 2
+        },
+        {
+          "start": 7.92,
+          "end": 8.14,
+          "char": 35,
+          "len": 3
+        },
+        {
+          "start": 8.14,
+          "end": 8.36,
+          "char": 39,
+          "len": 2
+        },
+        {
+          "start": 8.36,
+          "end": 8.72,
+          "char": 42,
+          "len": 8
+        },
+        {
+          "start": 8.78,
+          "end": 9.3,
+          "char": 51,
+          "len": 5
+        },
+        {
+          "start": 9.72,
+          "end": 9.9,
+          "char": 58,
+          "len": 6
+        },
+        {
+          "start": 10.0,
+          "end": 10.18,
+          "char": 65,
+          "len": 5
+        },
+        {
+          "start": 10.18,
+          "end": 10.48,
+          "char": 71,
+          "len": 4
+        },
+        {
+          "start": 10.48,
+          "end": 10.62,
+          "char": 76,
+          "len": 4
+        },
+        {
+          "start": 10.72,
+          "end": 10.86,
+          "char": 81,
+          "len": 4
+        },
+        {
+          "start": 10.86,
+          "end": 11.1,
+          "char": 86,
+          "len": 3
+        },
+        {
+          "start": 11.1,
+          "end": 11.28,
+          "char": 90,
+          "len": 4
+        }
       ]
     },
     {
-      "from": 10.0,
-      "to": 15.0,
+      "from": 11.88,
+      "to": 15.49,
       "heading": "Loud",
       "text": "Some African elephant rumbles hit a hundred and seventeen decibels.",
       "source": "Wikipedia: Seismic communication",
@@ -132,18 +328,172 @@
           "kind": "warning",
           "value": "117 dB"
         }
+      ],
+      "words": [
+        {
+          "start": 12.09,
+          "end": 12.27,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 12.27,
+          "end": 12.35,
+          "char": 5,
+          "len": 7
+        },
+        {
+          "start": 12.35,
+          "end": 12.53,
+          "char": 13,
+          "len": 8
+        },
+        {
+          "start": 12.53,
+          "end": 12.91,
+          "char": 22,
+          "len": 7
+        },
+        {
+          "start": 12.91,
+          "end": 13.21,
+          "char": 30,
+          "len": 3
+        },
+        {
+          "start": 13.21,
+          "end": 13.35,
+          "char": 34,
+          "len": 1
+        },
+        {
+          "start": 13.35,
+          "end": 13.59,
+          "char": 36,
+          "len": 7
+        },
+        {
+          "start": 13.59,
+          "end": 13.81,
+          "char": 44,
+          "len": 3
+        },
+        {
+          "start": 13.81,
+          "end": 14.31,
+          "char": 48,
+          "len": 9
+        },
+        {
+          "start": 14.31,
+          "end": 14.89,
+          "char": 58,
+          "len": 8
+        }
       ]
     },
     {
-      "from": 15.0,
-      "to": 21.0,
+      "from": 15.49,
+      "to": 20.36,
       "heading": "How it works",
       "text": "Here's the trick. The rumble shakes the ground, and the vibration travels through the earth.",
-      "source": "Wikipedia: Seismic communication"
+      "source": "Wikipedia: Seismic communication",
+      "words": [
+        {
+          "start": 15.7,
+          "end": 15.9,
+          "char": 0,
+          "len": 6
+        },
+        {
+          "start": 15.9,
+          "end": 16.02,
+          "char": 7,
+          "len": 3
+        },
+        {
+          "start": 16.06,
+          "end": 16.18,
+          "char": 11,
+          "len": 5
+        },
+        {
+          "start": 16.74,
+          "end": 16.79,
+          "char": 18,
+          "len": 3
+        },
+        {
+          "start": 16.79,
+          "end": 17.06,
+          "char": 22,
+          "len": 6
+        },
+        {
+          "start": 17.06,
+          "end": 17.32,
+          "char": 29,
+          "len": 6
+        },
+        {
+          "start": 17.42,
+          "end": 17.56,
+          "char": 36,
+          "len": 3
+        },
+        {
+          "start": 17.56,
+          "end": 17.76,
+          "char": 40,
+          "len": 6
+        },
+        {
+          "start": 18.04,
+          "end": 18.16,
+          "char": 48,
+          "len": 3
+        },
+        {
+          "start": 18.16,
+          "end": 18.26,
+          "char": 52,
+          "len": 3
+        },
+        {
+          "start": 18.26,
+          "end": 18.6,
+          "char": 56,
+          "len": 9
+        },
+        {
+          "start": 18.6,
+          "end": 19.08,
+          "char": 66,
+          "len": 7
+        },
+        {
+          "start": 19.36,
+          "end": 19.44,
+          "char": 74,
+          "len": 7
+        },
+        {
+          "start": 19.44,
+          "end": 19.58,
+          "char": 82,
+          "len": 3
+        },
+        {
+          "start": 19.58,
+          "end": 19.76,
+          "char": 86,
+          "len": 5
+        }
+      ]
     },
     {
-      "from": 21.0,
-      "to": 26.0,
+      "from": 20.36,
+      "to": 23.33,
       "heading": "Feet that hear",
       "text": "Elephants feel it through the skin of their feet and trunk.",
       "source": "Wikipedia: Seismic communication",
@@ -153,11 +503,79 @@
           "kind": "stamp",
           "value": "FEET THAT HEAR"
         }
+      ],
+      "words": [
+        {
+          "start": 20.57,
+          "end": 20.93,
+          "char": 0,
+          "len": 9
+        },
+        {
+          "start": 20.93,
+          "end": 21.09,
+          "char": 10,
+          "len": 4
+        },
+        {
+          "start": 21.09,
+          "end": 21.21,
+          "char": 15,
+          "len": 2
+        },
+        {
+          "start": 21.21,
+          "end": 21.37,
+          "char": 18,
+          "len": 7
+        },
+        {
+          "start": 21.37,
+          "end": 21.49,
+          "char": 26,
+          "len": 3
+        },
+        {
+          "start": 21.49,
+          "end": 21.73,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 21.73,
+          "end": 21.95,
+          "char": 35,
+          "len": 2
+        },
+        {
+          "start": 21.95,
+          "end": 22.07,
+          "char": 38,
+          "len": 5
+        },
+        {
+          "start": 22.07,
+          "end": 22.31,
+          "char": 44,
+          "len": 4
+        },
+        {
+          "start": 22.48,
+          "end": 22.55,
+          "char": 49,
+          "len": 3
+        },
+        {
+          "start": 22.55,
+          "end": 22.73,
+          "char": 53,
+          "len": 5
+        }
       ]
     },
     {
-      "from": 26.0,
-      "to": 32.0,
+      "from": 23.33,
+      "to": 28.76,
       "heading": "Listening pose",
       "text": "To listen, they lean forward onto their front feet, or lift one foreleg off the ground.",
       "source": "Wikipedia: Seismic communication",
@@ -167,11 +585,109 @@
           "kind": "stamp",
           "value": "LISTENING POSE"
         }
+      ],
+      "words": [
+        {
+          "start": 23.54,
+          "end": 24.06,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 24.06,
+          "end": 24.18,
+          "char": 3,
+          "len": 6
+        },
+        {
+          "start": 24.52,
+          "end": 24.64,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 24.64,
+          "end": 24.82,
+          "char": 16,
+          "len": 4
+        },
+        {
+          "start": 24.82,
+          "end": 25.28,
+          "char": 21,
+          "len": 7
+        },
+        {
+          "start": 25.45,
+          "end": 25.56,
+          "char": 29,
+          "len": 4
+        },
+        {
+          "start": 25.56,
+          "end": 25.78,
+          "char": 34,
+          "len": 5
+        },
+        {
+          "start": 25.78,
+          "end": 25.98,
+          "char": 40,
+          "len": 5
+        },
+        {
+          "start": 25.98,
+          "end": 26.16,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 26.5,
+          "end": 26.55,
+          "char": 52,
+          "len": 2
+        },
+        {
+          "start": 26.55,
+          "end": 26.72,
+          "char": 55,
+          "len": 4
+        },
+        {
+          "start": 26.72,
+          "end": 27.08,
+          "char": 60,
+          "len": 3
+        },
+        {
+          "start": 27.08,
+          "end": 27.56,
+          "char": 64,
+          "len": 7
+        },
+        {
+          "start": 27.56,
+          "end": 27.8,
+          "char": 72,
+          "len": 3
+        },
+        {
+          "start": 27.8,
+          "end": 27.96,
+          "char": 76,
+          "len": 3
+        },
+        {
+          "start": 27.96,
+          "end": 28.16,
+          "char": 80,
+          "len": 6
+        }
       ]
     },
     {
-      "from": 32.0,
-      "to": 37.0,
+      "from": 28.76,
+      "to": 32.64,
       "heading": "Built-in sensors",
       "text": "The cushion pads of their feet even contain little nodes of cartilage.",
       "source": "Wikipedia: Seismic communication",
@@ -181,11 +697,85 @@
           "kind": "stamp",
           "value": "BUILT-IN SENSORS"
         }
+      ],
+      "words": [
+        {
+          "start": 28.97,
+          "end": 29.04,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 29.1,
+          "end": 29.26,
+          "char": 4,
+          "len": 7
+        },
+        {
+          "start": 29.26,
+          "end": 29.48,
+          "char": 12,
+          "len": 4
+        },
+        {
+          "start": 29.48,
+          "end": 29.7,
+          "char": 17,
+          "len": 2
+        },
+        {
+          "start": 29.7,
+          "end": 29.82,
+          "char": 20,
+          "len": 5
+        },
+        {
+          "start": 29.82,
+          "end": 30.04,
+          "char": 26,
+          "len": 4
+        },
+        {
+          "start": 30.24,
+          "end": 30.42,
+          "char": 31,
+          "len": 4
+        },
+        {
+          "start": 30.42,
+          "end": 30.78,
+          "char": 36,
+          "len": 7
+        },
+        {
+          "start": 30.78,
+          "end": 31.12,
+          "char": 44,
+          "len": 6
+        },
+        {
+          "start": 31.12,
+          "end": 31.4,
+          "char": 51,
+          "len": 5
+        },
+        {
+          "start": 31.4,
+          "end": 31.68,
+          "char": 57,
+          "len": 2
+        },
+        {
+          "start": 31.68,
+          "end": 32.04,
+          "char": 60,
+          "len": 9
+        }
       ]
     },
     {
-      "from": 37.0,
-      "to": 43.5,
+      "from": 32.64,
+      "to": 39.29,
       "heading": "The twist",
       "text": "The twist? Rumble vibrations may carry about sixteen kilometres through the ground. Stomping may reach even farther.",
       "source": "Wikipedia: Seismic communication",
@@ -196,13 +786,227 @@
           "value": "16 km",
           "label": "rumbles through the ground"
         }
+      ],
+      "words": [
+        {
+          "start": 32.85,
+          "end": 33.33,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 33.33,
+          "end": 33.49,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 34.17,
+          "end": 34.22,
+          "char": 11,
+          "len": 6
+        },
+        {
+          "start": 34.22,
+          "end": 34.43,
+          "char": 18,
+          "len": 10
+        },
+        {
+          "start": 34.43,
+          "end": 34.87,
+          "char": 29,
+          "len": 3
+        },
+        {
+          "start": 34.87,
+          "end": 35.15,
+          "char": 33,
+          "len": 5
+        },
+        {
+          "start": 35.15,
+          "end": 35.41,
+          "char": 39,
+          "len": 5
+        },
+        {
+          "start": 35.41,
+          "end": 35.772,
+          "char": 45,
+          "len": 7
+        },
+        {
+          "start": 35.772,
+          "end": 36.27,
+          "char": 53,
+          "len": 10
+        },
+        {
+          "start": 36.27,
+          "end": 36.63,
+          "char": 64,
+          "len": 7
+        },
+        {
+          "start": 36.63,
+          "end": 36.71,
+          "char": 72,
+          "len": 3
+        },
+        {
+          "start": 36.71,
+          "end": 36.91,
+          "char": 76,
+          "len": 6
+        },
+        {
+          "start": 37.61,
+          "end": 37.71,
+          "char": 84,
+          "len": 8
+        },
+        {
+          "start": 37.71,
+          "end": 37.93,
+          "char": 93,
+          "len": 3
+        },
+        {
+          "start": 37.93,
+          "end": 38.19,
+          "char": 97,
+          "len": 5
+        },
+        {
+          "start": 38.19,
+          "end": 38.49,
+          "char": 103,
+          "len": 4
+        },
+        {
+          "start": 38.49,
+          "end": 38.69,
+          "char": 108,
+          "len": 7
+        }
       ]
     },
     {
-      "from": 43.5,
-      "to": 49.0,
+      "from": 39.29,
+      "to": 45.46,
       "heading": "Your call",
-      "text": "With elephant feet, you could feel a friend calling from far away. Would you take your shoes off?"
+      "text": "With elephant feet, you could feel a friend calling from far away. Would you take your shoes off?",
+      "words": [
+        {
+          "start": 39.5,
+          "end": 39.58,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 39.58,
+          "end": 39.74,
+          "char": 5,
+          "len": 8
+        },
+        {
+          "start": 39.74,
+          "end": 40.06,
+          "char": 14,
+          "len": 4
+        },
+        {
+          "start": 40.33,
+          "end": 40.44,
+          "char": 20,
+          "len": 3
+        },
+        {
+          "start": 40.44,
+          "end": 40.54,
+          "char": 24,
+          "len": 5
+        },
+        {
+          "start": 40.54,
+          "end": 40.74,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 40.74,
+          "end": 40.82,
+          "char": 35,
+          "len": 1
+        },
+        {
+          "start": 40.82,
+          "end": 41.1,
+          "char": 37,
+          "len": 6
+        },
+        {
+          "start": 41.26,
+          "end": 41.42,
+          "char": 44,
+          "len": 7
+        },
+        {
+          "start": 41.42,
+          "end": 41.72,
+          "char": 52,
+          "len": 4
+        },
+        {
+          "start": 41.72,
+          "end": 41.92,
+          "char": 57,
+          "len": 3
+        },
+        {
+          "start": 41.92,
+          "end": 42.22,
+          "char": 61,
+          "len": 4
+        },
+        {
+          "start": 42.72,
+          "end": 42.77,
+          "char": 67,
+          "len": 5
+        },
+        {
+          "start": 42.77,
+          "end": 42.9,
+          "char": 73,
+          "len": 3
+        },
+        {
+          "start": 42.9,
+          "end": 43.12,
+          "char": 77,
+          "len": 4
+        },
+        {
+          "start": 43.12,
+          "end": 43.28,
+          "char": 82,
+          "len": 4
+        },
+        {
+          "start": 43.28,
+          "end": 43.5,
+          "char": 87,
+          "len": 5
+        },
+        {
+          "start": 43.5,
+          "end": 43.66,
+          "char": 93,
+          "len": 3
+        }
+      ]
     }
   ],
   "hook": {
@@ -213,9 +1017,85 @@
   "skit": {
     "text": "Hearing through my feet? I don't have feet. Just very sensitive wheels.",
     "mood": "shrug",
-    "action": "*wheels squeak*"
+    "action": "*wheels squeak*",
+    "from": 45.46,
+    "to": 51.77,
+    "words": [
+      {
+        "start": 46.02,
+        "end": 46.22,
+        "char": 0,
+        "len": 7
+      },
+      {
+        "start": 46.22,
+        "end": 46.5,
+        "char": 8,
+        "len": 7
+      },
+      {
+        "start": 46.5,
+        "end": 46.68,
+        "char": 16,
+        "len": 2
+      },
+      {
+        "start": 46.68,
+        "end": 46.96,
+        "char": 19,
+        "len": 4
+      },
+      {
+        "start": 47.52,
+        "end": 47.6,
+        "char": 25,
+        "len": 1
+      },
+      {
+        "start": 47.6,
+        "end": 47.88,
+        "char": 27,
+        "len": 5
+      },
+      {
+        "start": 47.88,
+        "end": 48.02,
+        "char": 33,
+        "len": 4
+      },
+      {
+        "start": 48.02,
+        "end": 48.24,
+        "char": 38,
+        "len": 4
+      },
+      {
+        "start": 48.8,
+        "end": 48.88,
+        "char": 44,
+        "len": 4
+      },
+      {
+        "start": 48.88,
+        "end": 49.12,
+        "char": 49,
+        "len": 4
+      },
+      {
+        "start": 49.12,
+        "end": 49.78,
+        "char": 54,
+        "len": 9
+      },
+      {
+        "start": 49.78,
+        "end": 50.22,
+        "char": 64,
+        "len": 6
+      }
+    ]
   },
-  "series": "What if…",
+  "series": "What if\u2026",
   "youtube": {
     "titles": [
       "What if you could hear through your feet, like an elephant?",
@@ -234,11 +1114,11 @@
   },
   "sources": [
     {
-      "claim": "Asian elephant rumbles are 14–24 Hz; African elephant calls range 15–35 Hz and can be as loud as 117 dB; the vibrations are detected by the skin of the feet and trunk; listening elephants lean forward or lift a foreleg; foot pads contain cartilaginous nodes; rumble waveforms travel about 16 km and locomotion signals up to 32 km",
+      "claim": "Asian elephant rumbles are 14\u201324 Hz; African elephant calls range 15\u201335 Hz and can be as loud as 117 dB; the vibrations are detected by the skin of the feet and trunk; listening elephants lean forward or lift a foreleg; foot pads contain cartilaginous nodes; rumble waveforms travel about 16 km and locomotion signals up to 32 km",
       "url": "https://en.wikipedia.org/wiki/Seismic_communication"
     },
     {
-      "claim": "Human hearing is commonly given as 20 to 20,000 Hz; elephants can hear sounds at 16 Hz–12 kHz",
+      "claim": "Human hearing is commonly given as 20 to 20,000 Hz; elephants can hear sounds at 16 Hz\u201312 kHz",
       "url": "https://en.wikipedia.org/wiki/Hearing_range"
     },
     {
@@ -246,5 +1126,7 @@
       "url": "https://en.wikipedia.org/wiki/Elephant"
     }
   ],
-  "seed": "hear-like-an-elephant"
+  "seed": "hear-like-an-elephant",
+  "voiceover": "audio/hear-like-an-elephant.mp3",
+  "music": "audio/hear-like-an-elephant_bed.mp3"
 }
