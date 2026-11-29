@@ -1121,5 +1121,31 @@
     "video_id": "2OKjcWnmxJ0",
     "youtube_url": "https://youtube.com/shorts/2OKjcWnmxJ0",
     "scheduled_at": null
+  },
+  "auto-earth-without-oceans-1795985153": {
+    "episode": "earth-without-oceans",
+    "video_path": "output/drafts/earth-without-oceans.mp4",
+    "titles": [
+      "What if Earth's oceans drained away?",
+      "The mountains hiding under Earth's oceans"
+    ],
+    "description": "A spin around Earth with the oceans pulled away: the longest mountain range on the planet, Challenger Deep, and Mauna Kea, taller than Everest from its base.\n\nSources:\n- The mid-ocean ridge is the longest mountain range on Earth, spanning 40,389 miles (about 65,000 km); about 90% of it is under the ocean: https://oceanservice.noaa.gov/facts/midoceanridge.html\n- The Mid-Atlantic Ridge is part of the longest mountain range in the world and rises above sea level in Iceland; Saint Peter and Paul Rocks lie at 00°55′N 29°20′W: https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge\n- The average ocean depth is 3,682 m; Challenger Deep is about 10,935 m deep: https://oceanservice.noaa.gov/facts/oceandepth.html\n- Challenger Deep is at 11°22.4′N 142°35.5′E: https://en.wikipedia.org/wiki/Challenger_Deep\n- Mauna Kea's peak is 4,207.3 m above sea level; its dry prominence of 9,330 m from the ocean floor is taller than Everest's 8,848.86 m; it is at 19°49′N 155°28′W: https://en.wikipedia.org/wiki/Mauna_Kea\n- As of April 2026, 28.7% of the global seafloor had been mapped with modern high-resolution technology; explorers have seen less than 0.001% of the deep ocean seafloor: https://oceanexplorer.noaa.gov/facts/explored.html\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "ocean floor",
+      "mid-ocean ridge",
+      "mauna kea",
+      "challenger deep",
+      "earth",
+      "earth science",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "PUBLISHED",
+    "scheduled_at": null,
+    "created_at": 1795985153.5188227,
+    "title_used": "What if Earth's oceans drained away?",
+    "video_id": "uvkYP0KUvBM",
+    "youtube_url": "https://youtube.com/shorts/uvkYP0KUvBM",
+    "updated_at": 1795985157.2692153
   }
 }
