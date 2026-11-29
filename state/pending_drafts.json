@@ -1173,5 +1173,31 @@
     "video_id": "bPNp8D1-H_c",
     "youtube_url": "https://youtube.com/shorts/bPNp8D1-H_c",
     "updated_at": 1795985902.6679442
+  },
+  "auto-dig-to-the-mantle-1795986179": {
+    "episode": "dig-to-the-mantle",
+    "video_path": "output/drafts/dig-to-the-mantle.mp4",
+    "titles": [
+      "What if you drilled through the ocean floor to the mantle?",
+      "The place where Earth's mantle almost reaches the sea floor"
+    ],
+    "description": "Sink into the Atlantic to the Atlantis Massif, past the story of Project Mohole and the drill ship Chikyū, to a sea floor made of rock normally found in Earth's mantle.\n\nSources:\n- The Moho is 5–10 km below the ocean floor and 20–90 km beneath typical continental crust, averaging 35 km; it was first identified in 1909 by Croatian seismologist Andrija Mohorovičić: https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity\n- Most oceanic crust is about 7 ± 1 km thick, thinner than continental crust: https://en.wikipedia.org/wiki/Oceanic_crust\n- Project Mohole tried to drill through the crust to the Moho; in March–April 1961 off Guadalupe Island, Mexico, the deepest hole reached 183 m below the sea floor in 3,600 m of water; Congress discontinued it in 1966: https://en.wikipedia.org/wiki/Project_Mohole\n- The drilling ship Chikyū is designed to drill 7 km beneath the seabed into the mantle: https://en.wikipedia.org/wiki/Chikyu\n- The Atlantis Massif, near the Mid-Atlantic Ridge at about 30°8′N 42°8′W, has its summit about 700 m below the surface and is made of green peridotite, usually found in the mantle: https://en.wikipedia.org/wiki/Atlantis_Massif\n\nSound effects:\nMusic: original, made for this channel.\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "earth's mantle",
+      "ocean crust",
+      "project mohole",
+      "atlantis massif",
+      "moho",
+      "earth science",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "PUBLISHED",
+    "scheduled_at": null,
+    "created_at": 1795986179.1408255,
+    "title_used": "What if you drilled through the ocean floor to the mantle?",
+    "video_id": "I32hZFYkDCY",
+    "youtube_url": "https://youtube.com/shorts/I32hZFYkDCY",
+    "updated_at": 1795986181.2938917
   }
 }
