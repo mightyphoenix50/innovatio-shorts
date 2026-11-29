@@ -299,7 +299,8 @@
       "title": "What if you drilled through the ocean floor to the mantle?",
       "format": "Descent",
       "angle": "Sink to the thinnest crust on Earth, under the ocean, where drill ships try to reach the mantle; the twist is that the mantle is closer under the sea than under your feet.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-11-29"
     },
     {
       "slug": "moon-far-side",
@@ -313,6 +314,41 @@
       "title": "What if you climbed Everest in one minute?",
       "format": "Fall-up",
       "angle": "Rise from sea level to the summit as the air thins and temperatures drop; the twist is how little oxygen is left at the top.",
+      "status": "next"
+    },
+    {
+      "slug": "magnetic-sense",
+      "title": "What if you could feel Earth's magnetic field?",
+      "format": "Story",
+      "angle": "Turtles and birds navigate by Earth's magnetic field; the twist is how far some animals travel using it.",
+      "status": "next"
+    },
+    {
+      "slug": "biggest-moons-of-saturn",
+      "title": "How big are Saturn's moons?",
+      "format": "Scale",
+      "angle": "From tiny Enceladus to Rhea and Titan; the twist is that little Enceladus sprays water into space.",
+      "status": "next"
+    },
+    {
+      "slug": "sink-to-challenger-deep",
+      "title": "What if you sank to the bottom of the ocean in a submarine?",
+      "format": "Descent",
+      "angle": "Follow the 1960 Trieste dive to Challenger Deep; the twist is how long it took and how little they could see.",
+      "status": "next"
+    },
+    {
+      "slug": "titan-lakes",
+      "title": "What if you went for a swim on Titan?",
+      "format": "Orbit",
+      "angle": "Tour Saturn's moon Titan, from its methane seas to the Huygens landing site; the twist is that you could fly there by flapping wings.",
+      "status": "next"
+    },
+    {
+      "slug": "fly-a-plane-to-the-edge",
+      "title": "How high can a plane fly?",
+      "format": "Fall-up",
+      "angle": "Rise past airliners and the Concorde to the highest jet-powered flights; the twist is that air gets too thin for engines to breathe.",
       "status": "next"
     }
   ]

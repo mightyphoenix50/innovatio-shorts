@@ -1,0 +1,365 @@
+{
+  "title": "What if you drilled through the ocean floor to the mantle?",
+  "fps": 30,
+  "hook": {
+    "banner": "Where is Earth's mantle closest?",
+    "flash": "MANTLE ROCK",
+    "previewLine": 7
+  },
+  "keyframes": [
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      5,
+      30
+    ],
+    [
+      9,
+      60
+    ],
+    [
+      11,
+      120
+    ],
+    [
+      15,
+      150
+    ],
+    [
+      17,
+      250
+    ],
+    [
+      21,
+      280
+    ],
+    [
+      23,
+      400
+    ],
+    [
+      27,
+      430
+    ],
+    [
+      29,
+      520
+    ],
+    [
+      33,
+      550
+    ],
+    [
+      35,
+      620
+    ],
+    [
+      39,
+      650
+    ],
+    [
+      41,
+      700
+    ],
+    [
+      52,
+      700
+    ]
+  ],
+  "maxDepth": 700,
+  "colours": [
+    [
+      0,
+      [
+        42,
+        143,
+        189
+      ]
+    ],
+    [
+      200,
+      [
+        14,
+        74,
+        120
+      ]
+    ],
+    [
+      500,
+      [
+        6,
+        40,
+        70
+      ]
+    ],
+    [
+      700,
+      [
+        3,
+        26,
+        48
+      ]
+    ]
+  ],
+  "zones": [
+    {
+      "from": 0,
+      "to": 200,
+      "name": "Sunlight zone",
+      "colour": "#8fd8f0"
+    },
+    {
+      "from": 200,
+      "to": 700,
+      "name": "Twilight zone",
+      "colour": "#3f8fb8"
+    }
+  ],
+  "temperature": [
+    [
+      0,
+      22
+    ],
+    [
+      200,
+      15
+    ],
+    [
+      700,
+      8
+    ]
+  ],
+  "creatures": [
+    {
+      "depth": 30,
+      "x": 0.3,
+      "kind": "fish"
+    },
+    {
+      "depth": 100,
+      "x": 0.7,
+      "kind": "turtle"
+    },
+    {
+      "depth": 180,
+      "x": 0.35,
+      "kind": "jelly"
+    },
+    {
+      "depth": 320,
+      "x": 0.65,
+      "kind": "lantern"
+    },
+    {
+      "depth": 480,
+      "x": 0.3,
+      "kind": "squid"
+    },
+    {
+      "depth": 600,
+      "x": 0.7,
+      "kind": "fish"
+    },
+    {
+      "depth": 690,
+      "x": 0.3,
+      "kind": "cuc"
+    },
+    {
+      "depth": 695,
+      "x": 0.72,
+      "kind": "snail"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0,
+      "to": 3,
+      "heading": "Almost the mantle",
+      "text": "You're sinking toward a spot where Earth's mantle almost touches the sea floor."
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "heading": "Thin crust",
+      "text": "Under land, Earth's crust averages thirty-five kilometres thick. Under the ocean, it's just five to ten.",
+      "source": "Mohorovičić discontinuity, Wikipedia",
+      "beats": [
+        {
+          "word": "ocean",
+          "kind": "compare",
+          "compare": {
+            "name": "Under land",
+            "value": 35,
+            "icon": "land",
+            "subject": "Under the ocean",
+            "subjectValue": 7,
+            "unit": "km of crust",
+            "note": "Much thinner"
+          }
+        }
+      ]
+    },
+    {
+      "from": 9,
+      "to": 15,
+      "heading": "The Moho",
+      "text": "The bottom of the crust, the Moho, was found in 1909 by Croatian scientist Andrija Mohorovičić.",
+      "source": "Mohorovičić discontinuity, Wikipedia",
+      "beats": [
+        {
+          "word": "1909",
+          "kind": "stat",
+          "value": "1909",
+          "label": "Moho discovered"
+        }
+      ]
+    },
+    {
+      "from": 15,
+      "to": 21,
+      "heading": "Project Mohole",
+      "text": "In 1961, Project Mohole tried drilling toward it, through three thousand six hundred metres of water off Mexico.",
+      "source": "Project Mohole, Wikipedia",
+      "beats": [
+        {
+          "word": "Mohole",
+          "kind": "stamp",
+          "value": "PROJECT MOHOLE"
+        }
+      ]
+    },
+    {
+      "from": 21,
+      "to": 27,
+      "heading": "Cancelled",
+      "text": "It got just a hundred and eighty-three metres into the sea floor. Congress cancelled it in 1966.",
+      "source": "Project Mohole, Wikipedia",
+      "beats": [
+        {
+          "word": "cancelled",
+          "kind": "warning",
+          "value": "CANCELLED 1966"
+        }
+      ]
+    },
+    {
+      "from": 27,
+      "to": 33,
+      "heading": "Chikyū",
+      "text": "Today, Japan's drill ship Chikyū is designed to drill seven kilometres below the seabed, into the mantle.",
+      "source": "Chikyū, Wikipedia",
+      "beats": [
+        {
+          "word": "seven",
+          "kind": "stat",
+          "value": "7 km",
+          "label": "designed drill depth"
+        }
+      ]
+    },
+    {
+      "from": 33,
+      "to": 39,
+      "heading": "A shortcut",
+      "text": "But we're taking a shortcut: the Atlantis Massif, an undersea mountain beside the Mid-Atlantic Ridge.",
+      "source": "Atlantis Massif, Wikipedia",
+      "beats": [
+        {
+          "word": "shortcut",
+          "kind": "stamp",
+          "value": "ATLANTIS MASSIF"
+        }
+      ]
+    },
+    {
+      "from": 39,
+      "to": 46,
+      "heading": "The twist",
+      "text": "The twist? Just seven hundred metres down, the rock here is green peridotite, the kind usually found in the mantle.",
+      "source": "Atlantis Massif, Wikipedia",
+      "beats": [
+        {
+          "word": "peridotite",
+          "kind": "stamp",
+          "value": "MANTLE ROCK"
+        }
+      ]
+    },
+    {
+      "from": 46,
+      "to": 52,
+      "heading": "Touch the mantle",
+      "text": "Mantle rock you could almost reach on one dive. Would you go down to see it?"
+    }
+  ],
+  "sfx": [
+    {
+      "need": "dive_splash",
+      "at": 2.6
+    },
+    {
+      "need": "sonar_ping",
+      "at": "depth:200"
+    },
+    {
+      "need": "hull_creak",
+      "at": 28
+    },
+    {
+      "need": "seabed_thud",
+      "at": "depth:700"
+    }
+  ],
+  "skit": {
+    "text": "The mantle, seven hundred metres down? That's closer than my nearest charger.",
+    "mood": "wink",
+    "action": "*low battery beep*"
+  },
+  "seed": "dig-to-the-mantle",
+  "series": "Journeys",
+  "youtube": {
+    "titles": [
+      "What if you drilled through the ocean floor to the mantle?",
+      "The place where Earth's mantle almost reaches the sea floor"
+    ],
+    "description": "Sink into the Atlantic to the Atlantis Massif, past the story of Project Mohole and the drill ship Chikyū, to a sea floor made of rock normally found in Earth's mantle.",
+    "tags": [
+      "earth's mantle",
+      "ocean crust",
+      "project mohole",
+      "atlantis massif",
+      "moho",
+      "earth science",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "The Moho is 5–10 km below the ocean floor and 20–90 km beneath typical continental crust, averaging 35 km; it was first identified in 1909 by Croatian seismologist Andrija Mohorovičić",
+      "url": "https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity"
+    },
+    {
+      "claim": "Most oceanic crust is about 7 ± 1 km thick, thinner than continental crust",
+      "url": "https://en.wikipedia.org/wiki/Oceanic_crust"
+    },
+    {
+      "claim": "Project Mohole tried to drill through the crust to the Moho; in March–April 1961 off Guadalupe Island, Mexico, the deepest hole reached 183 m below the sea floor in 3,600 m of water; Congress discontinued it in 1966",
+      "url": "https://en.wikipedia.org/wiki/Project_Mohole"
+    },
+    {
+      "claim": "The drilling ship Chikyū is designed to drill 7 km beneath the seabed into the mantle",
+      "url": "https://en.wikipedia.org/wiki/Chikyu"
+    },
+    {
+      "claim": "The Atlantis Massif, near the Mid-Atlantic Ridge at about 30°8′N 42°8′W, has its summit about 700 m below the surface and is made of green peridotite, usually found in the mantle",
+      "url": "https://en.wikipedia.org/wiki/Atlantis_Massif"
+    }
+  ]
+}
