@@ -34,8 +34,9 @@ def already_uploaded(episode: str) -> dict | None:
     return None
 
 
-def publish(meta: dict) -> dict:
-    """meta comes from produce.py. Returns the registry entry. Raises if the upload fails."""
+def publish(meta: dict, now: bool = False) -> dict:
+    """meta comes from produce.py. With now=True it goes public straight away instead of at the next slot.
+    Returns the registry entry. Raises if the upload fails."""
     load_dotenv()
     cfg = settings()
     episode = meta["episode"]
@@ -51,7 +52,7 @@ def publish(meta: dict) -> dict:
             state.update_draft(key, status="SUPERSEDED")
 
     title = (meta.get("titles") or [episode])[0]
-    publish_at = state.next_publish_slot(cfg)
+    publish_at = None if now else state.next_publish_slot(cfg)
     key = f"auto-{episode}-{int(time.time())}"
     state.put_draft(key, {
         **{k: meta[k] for k in ("episode", "video_path", "titles", "description", "tags") if k in meta},
@@ -59,7 +60,7 @@ def publish(meta: dict) -> dict:
         "status": "UPLOADING", "scheduled_at": publish_at, "created_at": time.time(),
     })
     video = meta["video_path"] if os.path.isabs(meta["video_path"]) else os.path.join(ROOT, meta["video_path"])
-    when = state.fmt_local(publish_at, cfg)
+    when = state.fmt_local(publish_at, cfg) if publish_at else "now"
     print(f"   uploading {os.path.basename(video)} as {title!r}, public {when}")
     try:
         from scripts.youtube_publisher import YouTubePublisher
@@ -74,10 +75,11 @@ def publish(meta: dict) -> dict:
         state.update_draft(key, status="FAILED", error=str(e)[:500], scheduled_at=None)
         notify.telegram(f"⚠️ Upload to YouTube failed for '{episode}': {str(e)[:500]}")
         raise
-    entry = state.update_draft(key, status="SCHEDULED", title_used=title, video_id=res["video_id"],
-                               youtube_url=res["url"], scheduled_at=publish_at)
-    print(f"   scheduled: {res['url']} goes public {when}")
+    entry = state.update_draft(key, status="SCHEDULED" if publish_at else "PUBLISHED", title_used=title,
+                               video_id=res["video_id"], youtube_url=res["url"], scheduled_at=publish_at)
+    print(f"   {'scheduled' if publish_at else 'published'}: {res['url']} goes public {when}")
     note = f"\n⚠️ {html.escape(res['warning'])}" if res.get("warning") else ""
-    notify.telegram(f"📅 <b>Scheduled on YouTube</b>\n{html.escape(title)}\nGoes public {html.escape(when)}\n"
+    head = "📅 <b>Scheduled on YouTube</b>" if publish_at else "🚀 <b>Published on YouTube</b>"
+    notify.telegram(f"{head}\n{html.escape(title)}\nGoes public {html.escape(when)}\n"
                     f"{res['url']}\nStudio: {res['studio_url']}{note}", html=True)
     return entry

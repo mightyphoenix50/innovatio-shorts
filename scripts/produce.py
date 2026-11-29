@@ -9,7 +9,8 @@ Steps (each is skipped when its output already exists, unless you ask for it aga
   3. bed      lobby music + the sound effects                                        (always)
   4. render   Remotion -> output/drafts/<episode>.mp4                                (always)
   5. QC       size, length, loudness, peak, frozen frames, sources present           (always)
-  6. publish  upload to YouTube with title A, scheduled for the next free daily slot    (skip with --no-publish)
+  6. publish  upload to YouTube with title A, scheduled for the next free daily slot    (skip with --no-publish;
+              --publish-now makes it public straight away)
               (scripts/auto_publish.py; Telegram only gets a notice saying when it goes live)
 """
 import argparse
@@ -144,6 +145,8 @@ def main():
                    help="stop after QC, don't upload to YouTube")
     p.add_argument("--publish-anyway", "--send-anyway", dest="publish_anyway", action="store_true",
                    help="upload even if QC finds problems")
+    p.add_argument("--publish-now", action="store_true",
+                   help="make it public straight away instead of at the next free slot")
     a = p.parse_args()
 
     episode_path = os.path.abspath(a.episode)
@@ -219,7 +222,7 @@ def main():
         sys.exit(1)
     else:
         from scripts.auto_publish import publish
-        publish(meta)
+        publish(meta, now=a.publish_now)
     print(f"\nDone in {time.time() - started:.0f}s: {out_rel}")
 
 
