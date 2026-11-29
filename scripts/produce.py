@@ -3,7 +3,8 @@
     python scripts/produce.py remotion/episodes/mariana.json
 
 Steps (each is skipped when its output already exists, unless you ask for it again):
-  1. voice    Azure voiceover + word timings, and the timeline fitted to the voice   (--revoice)
+  1. voice    voiceover + word timings, and the timeline fitted to the voice          (--revoice)
+              Gemini (scripts/gemini_voice.py) by default; VOICE_ENGINE=azure uses scripts/azure_voice.py
   2. sfx      real recordings from Freesound, picked by earshot                      (--resource)
   3. bed      lobby music + the sound effects                                        (always)
   4. render   Remotion -> output/drafts/<episode>.mp4                                (always)
@@ -23,7 +24,7 @@ import time
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
-from scripts.env_config import ROOT
+from scripts.env_config import ROOT, load_dotenv
 
 if sys.stdout is not None and sys.stdout.encoding != "utf-8":
     sys.stdout.reconfigure(encoding="utf-8")
@@ -41,6 +42,17 @@ def step(n: int, text: str) -> None:
 def run(cmd: list, cwd: str = ROOT) -> None:
     print("   $ " + " ".join(f'"{c}"' if " " in c else c for c in cmd), flush=True)
     subprocess.run(cmd, cwd=cwd, check=True)
+
+
+def voice_script() -> str:
+    """Which voice engine to use: VOICE_ENGINE=gemini or azure. Unset: Gemini if its key is there, else Azure."""
+    load_dotenv()
+    engine = os.environ.get("VOICE_ENGINE", "").strip().lower()
+    if not engine:
+        engine = "gemini" if os.environ.get("GEMINI_API_KEY", "").strip() else "azure"
+    if engine not in ("gemini", "azure"):
+        raise SystemExit(f"VOICE_ENGINE must be gemini or azure, not {engine!r}")
+    return f"{engine}_voice.py"
 
 
 def load(path: str) -> dict:
@@ -130,7 +142,7 @@ def render_cmd(episode_path: str, out: str, composition: str = "Descent") -> lis
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("episode", help="remotion/episodes/<episode>.json")
-    p.add_argument("--revoice", action="store_true", help="regenerate the Azure voiceover")
+    p.add_argument("--revoice", action="store_true", help="regenerate the voiceover")
     p.add_argument("--resource", action="store_true", help="re-pick the real sound effects")
     p.add_argument("--no-send", action="store_true", help="stop after QC, don't send to Telegram")
     p.add_argument("--send-anyway", action="store_true", help="send to Telegram even if QC finds problems")
@@ -145,7 +157,7 @@ def main():
     voice_file = os.path.join(REMOTION, "public", ep["voiceover"]) if ep.get("voiceover") else None
     step(1, "Voiceover")
     if a.revoice or not voice_file or not os.path.exists(voice_file):
-        run([py, os.path.join("scripts", "azure_voice.py"), episode_path])
+        run([py, os.path.join("scripts", voice_script()), episode_path])
     else:
         print("   using the existing voiceover (--revoice to redo it)")
 

@@ -1,6 +1,7 @@
 # Python packages for the pipeline (the Remotion side is in remotion/package.json).
 requests>=2.31
 azure-cognitiveservices-speech>=1.40
+faster-whisper>=1.1      # word timings for the Gemini voice (scripts/gemini_voice.py)
 google-api-python-client>=2.100
 google-auth>=2.23
 google-auth-oauthlib>=1.1

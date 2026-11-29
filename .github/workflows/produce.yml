@@ -35,6 +35,8 @@ jobs:
       DRAFTS_REGISTRY: state/pending_drafts.json
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      VOICE_ENGINE: gemini   # gemini or azure (scripts/gemini_voice.py / scripts/azure_voice.py)
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
@@ -64,11 +66,11 @@ jobs:
 
       # earshot listens to candidate sound effects and picks the best take. It's only needed for
       # episodes whose effects haven't been picked yet; if it can't install, the code-made effects are used.
-      - name: Cache earshot models
+      - name: Cache earshot and faster-whisper models
         uses: actions/cache@v4
         with:
           path: .cache/huggingface
-          key: earshot-models-v1
+          key: hf-models-v2
       - name: earshot
         continue-on-error: true
         run: |

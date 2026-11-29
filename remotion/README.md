@@ -30,8 +30,10 @@ pip install azure-cognitiveservices-speech requests
 Then for each episode:
 
 ```powershell
-python scripts\azure_voice.py remotion\episodes\mariana.json
+python scripts\gemini_voice.py remotion\episodes\mariana.json
 ```
+
+(`scripts\azure_voice.py` does the same with Azure; `produce.py` picks the engine from `VOICE_ENGINE`.)
 
 This does four things:
 
@@ -40,7 +42,7 @@ This does four things:
 - Builds an original music and sound-effects bed, `mariana_bed.mp3`, with `scripts\sound_design.py`: an ambient pad and drone that darken with depth, water texture, a sonar ping at each new zone, hull creaks in the deep, a thud on landing and a whoosh into the plates scene. It's all synthesised, so there's nothing to license.
 - The template lowers the music under the voice automatically.
 
-Change the voice with `AZURE_VOICE=` and the speaking speed with `AZURE_RATE=` (percent, default 5) in `.env`. To rebuild only the sound bed: `python scripts\sound_design.py remotion\episodes\mariana.json`.
+With Gemini, change the narrator with `GEMINI_VOICE=` (default Charon), the mascot with `GEMINI_SKIT_VOICE=` (default Puck) and the target speed with `GEMINI_WPM=` (default 155) in `.env`; word timings come from faster-whisper. With Azure, use `AZURE_VOICE=` and `AZURE_RATE=` (percent, default 5). To rebuild only the sound bed: `python scripts\sound_design.py remotion\episodes\mariana.json`.
 
 ## Render
 

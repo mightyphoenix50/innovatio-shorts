@@ -32,4 +32,4 @@ Send `/status` to the bot to see what's waiting and what's scheduled.
 
 ## Secrets
 
-Kept in Settings → Secrets and variables → Actions, never in files: `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `FREESOUND_API_KEY`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`. For local runs the same names go in `.env` (see `.env.example`).
+Kept in Settings → Secrets and variables → Actions, never in files: `GEMINI_API_KEY` (the narrator voice), `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION` (only if `VOICE_ENGINE=azure`), `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `FREESOUND_API_KEY`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`. For local runs the same names go in `.env` (see `.env.example`).
