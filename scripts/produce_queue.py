@@ -1,7 +1,7 @@
 """Produces every episode waiting in remotion/episodes/queue/, one after another.
 
-The daily scheduled task writes a new episode there each morning; tools/install_producer.ps1 runs this
-script on a schedule (and at log-on), so each one is voiced, rendered, checked and sent to Telegram.
+The daily scheduled task writes a new episode there each evening; the "Produce episodes" GitHub workflow runs
+this script on that push, so each one is voiced, rendered, checked and scheduled on YouTube.
 
 For each queued file:
   1. checks it with validate_episode.py;
@@ -45,12 +45,9 @@ def log(msg: str) -> None:
 
 
 def notify(text: str) -> None:
-    try:
-        from scripts.telegram_desk import TelegramApprovalDesk
-        desk = TelegramApprovalDesk()
-        desk._post("sendMessage", json={"chat_id": desk.chat_id, "text": text[:3900]})
-    except Exception as e:  # noqa: BLE001 - a failed notice must not hide the real problem
-        log(f"could not send Telegram notice: {e}")
+    from scripts import notify as notices
+    if not notices.telegram(text):
+        log("could not send Telegram notice")
 
 
 def console_python() -> str:

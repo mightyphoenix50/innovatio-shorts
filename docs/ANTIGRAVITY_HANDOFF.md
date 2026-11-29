@@ -8,8 +8,8 @@ Everything an agent (e.g. Google Antigravity) needs to work on this project safe
 ## 1. What it is
 
 The fully automated pipeline behind the **Innovatio** YouTube channel (science / space / tech Shorts, "what if
-you…" journey style). Each day: research → episode JSON → voice → sound → Remotion render → QC → Telegram
-approval → YouTube upload. Nothing runs on a personal computer; it all runs on GitHub Actions plus one
+you…" journey style). Each day: research → episode JSON → voice → sound → Remotion render → QC → YouTube upload,
+scheduled automatically (no approval step). Nothing runs on a personal computer; it all runs on GitHub Actions plus one
 Claude scheduled task.
 
 - **Repo:** `https://github.com/mightyphoenix50/innovatio-shorts` (public, default branch `main`)
@@ -21,11 +21,9 @@ Claude scheduled task.
 | # | When / trigger | What runs | Output |
 |---|---|---|---|
 | 1 | **19:36 SAST daily** (Claude scheduled task "Innovatio daily episode", cron `CRON_TZ=Africa/Johannesburg 36 19 * * *`) | A Claude session follows `content/DAILY_EPISODE_GUIDE.md`: takes the first `"status": "next"` topic in `content/topics.json`, researches it, writes `remotion/episodes/queue/<slug>.json`, validates with `scripts/validate_episode.py`, marks topic `queued` | One commit `Queue episode: <title>` pushed straight to `main` |
-| 2 | Push touching `remotion/episodes/queue/*.json` | Workflow **Produce episodes** (`.github/workflows/produce.yml`) → `scripts/produce_queue.py` → `scripts/produce.py` per episode | MP4 on the GitHub release `drafts`; voice/timings/state committed back as `Produce: update drafts and episode files [skip ci]`; draft sent to Telegram |
-| 3 | Owner taps a button in Telegram | — | Schedule (title A or B) / Publish now / Reject |
-| 4 | Always on | Workflow **Telegram approvals** (`.github/workflows/approvals.yml`) runs `scripts/telegram_daemon.py --listen 330` (~5½ h), then re-dispatches itself; hourly cron at :17 is a fallback | Uploads to YouTube (scheduled ones go up private and publish at the next free slot); state committed as `Approvals: update drafts [skip ci]` |
+| 2 | Push touching `remotion/episodes/queue/*.json` | Workflow **Produce episodes** (`.github/workflows/produce.yml`) → `scripts/produce_queue.py` → `scripts/produce.py` per episode | MP4 on the GitHub release `drafts`; voice/timings/state committed back as `Produce: update drafts and episode files [skip ci]`; uploaded to YouTube by `scripts/auto_publish.py` (title A, private, public at the next free daily slot); one-way Telegram notice |
 
-Bot command: `/status` shows drafts waiting and scheduled.
+The Telegram approval step (workflow *Telegram approvals*, `telegram_daemon.py`, `telegram_desk.py`) was removed on 29 Nov 2026; the bot now only sends notices.
 
 ### produce.py steps (`python scripts/produce.py remotion/episodes/<slug>.json [flags]`)
 1. **Voice:** `scripts/azure_voice.py`. Azure Speech, voice `en-US-AndrewNeural` (+5% rate), skit voice `en-US-AnaNeural`. Writes `remotion/public/audio/<slug>.mp3` (−14 LUFS), writes per-word timings `{start,end,char,len}` into the episode JSON (captions depend on them), and refits the timeline to the voice (`scripts/episode_timing.py`). Re-run with `--revoice`.
@@ -33,7 +31,7 @@ Bot command: `/status` shows drafts waiting and scheduled.
 3. **Bed:** lobby music + effects (`scripts/sound_design.py`; `SOUND_STYLE=lobby|ambient`).
 4. **Render:** Remotion → `output/drafts/<slug>.mp4` (1080×1920, 30 fps).
 5. **QC:** size, length, loudness, true peak, frozen frames, sources present. `--send-anyway` overrides.
-6. **Send** to Telegram (skip with `--no-send`).
+6. **Publish**: upload to YouTube, scheduled for the next free slot (skip with `--no-publish`; `--publish-anyway` ignores QC problems).
 
 ### Templates (Remotion compositions in `remotion/src/`)
 `Descent` (ocean dive), `Fall` (down through layers / up through sky), `Scale` (3D size ladder), `Orbit`
@@ -45,7 +43,7 @@ enforced by `scripts/validate_episode.py` (which mirrors `remotion/src/*/types.t
 
 | Path | What |
 |---|---|
-| `scripts/` | Pipeline steps (see above), plus `youtube_publisher.py`, `telegram_desk.py`, `telegram_daemon.py`, `pipeline_state.py`, `merge_state.py`, `auth_youtube.py`, `env_config.py`, `voice_ab.py` |
+| `scripts/` | Pipeline steps (see above), plus `youtube_publisher.py`, `auto_publish.py`, `notify.py`, `gemini_voice.py`, `pipeline_state.py`, `merge_state.py`, `auth_youtube.py`, `env_config.py`, `voice_ab.py` |
 | `remotion/` | Templates (`src/`), episodes (`episodes/*.json`, `episodes/queue/`, `queue/failed/`), generated audio in `public/audio/` |
 | `content/` | `topics.json` (backlog) and `DAILY_EPISODE_GUIDE.md` (how episodes are written) |
 | `state/` | `pending_drafts.json`, `telegram_offset.json`. Written by both workflows, merged by `scripts/merge_state.py` (custom git merge driver) |
@@ -65,11 +63,11 @@ For local runs, copy `.env.example` to `.env` (git-ignored) with the same names.
 | `AZURE_SPEECH_REGION` | produce, voice-ab | That resource's region. If blank, `azure_voice.py` probes regions |
 | `AZURE_HD_SPEECH_KEY` / `AZURE_HD_SPEECH_REGION` | voice-ab only (optional) | Speech resource in a region offering Dragon HD voices |
 | `GEMINI_API_KEY` | voice-ab only | Google AI Studio API key (aistudio.google.com → API keys). Billing must be linked for paid-tier use; owner has Google AI Pro (monthly Cloud credits via Google Developer Program) |
-| `TELEGRAM_BOT_TOKEN` | produce, approvals, voice-ab | From @BotFather |
-| `TELEGRAM_CHAT_ID` | produce, approvals, voice-ab | Owner's chat; the bot only accepts taps from this chat |
+| `TELEGRAM_BOT_TOKEN` | produce (notices), voice-ab | From @BotFather |
+| `TELEGRAM_CHAT_ID` | produce (notices), voice-ab | Owner's chat, where notices go |
 | `FREESOUND_API_KEY` | produce | freesound.org/apiv2/apply |
-| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | approvals | OAuth client (Desktop app) in the Google Cloud project with YouTube Data API v3 enabled |
-| `YOUTUBE_REFRESH_TOKEN` | approvals | Channel login, scope `youtube.upload`. Regenerate: run `python scripts/auth_youtube.py` locally (writes `config/youtube_token.pickle`), then `python tools/github_secrets.py` extracts the refresh token and sets the secret via `gh` |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | produce | OAuth client (Desktop app) in the Google Cloud project with YouTube Data API v3 enabled |
+| `YOUTUBE_REFRESH_TOKEN` | produce | Channel login, scope `youtube.upload`. Regenerate: run `python scripts/auth_youtube.py` locally (writes `config/youtube_token.pickle`), then `python tools/github_secrets.py` extracts the refresh token and sets the secret via `gh` |
 | `GH_TOKEN` | both workflows | Automatic `github.token`, not a stored secret |
 | Local-only optional | — | `GOOGLE_PROJECT_ID`, `OPENVERSE_TOKEN`, `SOUND_STYLE`, `AZURE_VOICE`, `AZURE_RATE`, `AZURE_SKIT_VOICE`, `EARSHOT_PYTHON` |
 
@@ -81,7 +79,6 @@ Notes:
 ## 5. Running things
 
 - **Produce one episode:** Actions → *Produce episodes* → Run workflow, `episode` = `remotion/episodes/<slug>.json`, `flags` e.g. `--revoice --resource --no-send`.
-- **Restart the Telegram listener:** Actions → *Telegram approvals* → Run workflow.
 - **Voice comparison:** Actions → *Voice A/B test* (sends blind samples to Telegram; changes nothing).
 - **Local setup:**
   ```bash
@@ -95,7 +92,7 @@ Notes:
 
 ## 6. Rules to keep the pipeline working
 
-1. **Only one Telegram listener may run.** Do not run `scripts/telegram_daemon.py` locally while the GitHub listener is up, or it steals taps. The old PC listener must stay removed.
+1. **No approval step.** Every Short that passes QC is uploaded and scheduled automatically; an episode is never uploaded twice (the registry in `state/` is checked first).
 2. **`main` moves all day** (daily task + bot commits). Always `git pull --rebase` before pushing; never force-push `main`.
 3. Don't hand-edit `state/*.json`; the workflows own them (merged by `scripts/merge_state.py`).
 4. The daily task only touches `remotion/episodes/queue/<slug>.json` and `content/topics.json`. To change how episodes are written, edit `content/DAILY_EPISODE_GUIDE.md`, not the task.

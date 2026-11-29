@@ -12,7 +12,7 @@ The project is the private GitHub repo `mightyphoenix50/innovatio-shorts`. Clone
 4. **Save it** to `remotion/episodes/queue/<slug>.json` and **check it**: `python3 scripts/validate_episode.py remotion/episodes/queue/<slug>.json` must print ✓. Fix every problem it lists.
    It must include a `skit` (the checker fails new episodes without one).
 5. **Update `content/topics.json`**: set the topic's `status` to `"queued"` and add `"queued_on": "<YYYY-MM-DD>"`.
-6. **Commit and push** both files to `main` in one commit, `Queue episode: <title>` (pull with rebase first if the push is rejected). The push starts the "Produce episodes" GitHub workflow, which voices, renders and checks the episode and sends it to Telegram for approval.
+6. **Commit and push** both files to `main` in one commit, `Queue episode: <title>` (pull with rebase first if the push is rejected). The push starts the "Produce episodes" GitHub workflow, which voices, renders and checks the episode and schedules it on YouTube automatically (no approval step).
 7. **Report** in one short message: the title, the twist, and the sources.
 
 Change only `remotion/episodes/queue/<slug>.json` and `content/topics.json`. Don't edit code, workflows or settings, don't run `produce.py` or any workflow, don't delete anything, and don't push anything else.

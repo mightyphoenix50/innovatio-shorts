@@ -1,4 +1,4 @@
-"""One command from episode file to a Short waiting for your approval on Telegram.
+"""One command from episode file to a Short scheduled on YouTube, with no approval step.
 
     python scripts/produce.py remotion/episodes/mariana.json
 
@@ -9,9 +9,8 @@ Steps (each is skipped when its output already exists, unless you ask for it aga
   3. bed      lobby music + the sound effects                                        (always)
   4. render   Remotion -> output/drafts/<episode>.mp4                                (always)
   5. QC       size, length, loudness, peak, frozen frames, sources present           (always)
-  6. send     video + titles + script + sources to Telegram for approval             (skip with --no-send)
-
-Approving on Telegram is handled by scripts/telegram_daemon.py, which must be running (tools/install_daemon.ps1).
+  6. publish  upload to YouTube with title A, scheduled for the next free daily slot    (skip with --no-publish)
+              (scripts/auto_publish.py; Telegram only gets a notice saying when it goes live)
 """
 import argparse
 import json
@@ -32,7 +31,6 @@ if sys.stdout is not None and sys.stdout.encoding != "utf-8":
 REMOTION = os.path.join(ROOT, "remotion")
 EARSHOT_PY = [os.path.join(ROOT, "tools", "earshot", ".venv", "Scripts", "python.exe"),
               os.path.join(ROOT, "tools", "earshot", ".venv", "bin", "python")]
-TELEGRAM_VIDEO_LIMIT = 49 * 1024 * 1024
 
 
 def step(n: int, text: str) -> None:
@@ -100,8 +98,6 @@ def qc(ep: dict, video: str) -> dict:
         problems.append("no sources listed for the facts")
     if not ep.get("youtube", {}).get("titles"):
         problems.append("no YouTube titles in the episode")
-    if m["bytes"] > TELEGRAM_VIDEO_LIMIT:
-        problems.append("file is over Telegram's 50 MB limit")
     return {"passed": not problems, "problems": problems, "measurements": m}
 
 
@@ -144,8 +140,10 @@ def main():
     p.add_argument("episode", help="remotion/episodes/<episode>.json")
     p.add_argument("--revoice", action="store_true", help="regenerate the voiceover")
     p.add_argument("--resource", action="store_true", help="re-pick the real sound effects")
-    p.add_argument("--no-send", action="store_true", help="stop after QC, don't send to Telegram")
-    p.add_argument("--send-anyway", action="store_true", help="send to Telegram even if QC finds problems")
+    p.add_argument("--no-publish", "--no-send", dest="no_publish", action="store_true",
+                   help="stop after QC, don't upload to YouTube")
+    p.add_argument("--publish-anyway", "--send-anyway", dest="publish_anyway", action="store_true",
+                   help="upload even if QC finds problems")
     a = p.parse_args()
 
     episode_path = os.path.abspath(a.episode)
@@ -211,15 +209,17 @@ def main():
     with open(os.path.join(ROOT, "output", "drafts", f"{name}.meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2, ensure_ascii=False)
 
-    step(6, "Send for approval")
-    if a.no_send:
-        print("   skipped (--no-send)")
-    elif not result["passed"] and not a.send_anyway:
-        print("   not sent because QC found problems. Fix them, or use --send-anyway.")
+    step(6, "Publish to YouTube")
+    if a.no_publish:
+        print("   skipped (--no-publish)")
+    elif not result["passed"] and not a.publish_anyway:
+        print("   not uploaded because QC found problems. Fix them, or use --publish-anyway.")
+        from scripts import notify
+        notify.telegram(f"⚠️ '{name}' wasn't uploaded: QC found problems: " + "; ".join(result["problems"])[:800])
         sys.exit(1)
     else:
-        from scripts.telegram_desk import TelegramApprovalDesk
-        TelegramApprovalDesk().send_episode(meta)
+        from scripts.auto_publish import publish
+        publish(meta)
     print(f"\nDone in {time.time() - started:.0f}s: {out_rel}")
 
 

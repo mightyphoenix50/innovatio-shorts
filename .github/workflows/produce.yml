@@ -1,4 +1,4 @@
-# Renders new episodes and sends them to Telegram for approval.
+# Renders new episodes and schedules them on YouTube (no approval step; Telegram just gets a notice).
 # Runs when an episode lands in remotion/episodes/queue/ (the daily Claude task puts one there each evening),
 # or by hand from the Actions tab: "Run workflow", optionally naming one episode to (re)produce.
 name: Produce episodes
@@ -14,7 +14,7 @@ on:
         required: false
         default: ""
       flags:
-        description: "Extra produce.py flags, e.g. --revoice --resource --no-send"
+        description: "Extra produce.py flags, e.g. --revoice --resource --no-publish"
         required: false
         default: ""
 
@@ -40,6 +40,9 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       GH_TOKEN: ${{ github.token }}
       HF_HOME: ${{ github.workspace }}/.cache/huggingface
     steps:
