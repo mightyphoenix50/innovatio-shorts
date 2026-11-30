@@ -307,7 +307,8 @@
       "title": "What's on the far side of the Moon?",
       "format": "Orbit",
       "angle": "Spin round to the side of the Moon we never see, with its huge South Pole–Aitken basin and China's landers; the twist is that it isn't actually dark.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-11-30"
     },
     {
       "slug": "climb-to-mount-everest",
