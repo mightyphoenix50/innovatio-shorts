@@ -1,6 +1,6 @@
 # Innovatio Shorts: handoff for a new coding agent
 
-Everything an agent (e.g. Google Antigravity) needs to work on this project safely. Written 2026-11-20.
+Everything an agent (e.g. Google Antigravity) needs to work on this project safely. Written 2026-11-20, updated 2026-11-30.
 
 > **This repo is public.** Never put a key, token, password, chat ID or `.env` content in any file, commit,
 > issue or log. Secrets live only in GitHub Actions secrets (and, for local runs, a git-ignored `.env`).
@@ -26,12 +26,13 @@ Claude scheduled task.
 The Telegram approval step (workflow *Telegram approvals*, `telegram_daemon.py`, `telegram_desk.py`) was removed on 29 Nov 2026; the bot now only sends notices.
 
 ### produce.py steps (`python scripts/produce.py remotion/episodes/<slug>.json [flags]`)
-1. **Voice:** `scripts/azure_voice.py`. Azure Speech, voice `en-US-AndrewNeural` (+5% rate), skit voice `en-US-AnaNeural`. Writes `remotion/public/audio/<slug>.mp3` (−14 LUFS), writes per-word timings `{start,end,char,len}` into the episode JSON (captions depend on them), and refits the timeline to the voice (`scripts/episode_timing.py`). Re-run with `--revoice`.
-2. **SFX:** real recordings from Freesound (`scripts/freesound_sfx.py`, `source_sfx.py`, Openverse fallback), best take picked by **earshot** (optional; falls back to code-made effects). Re-pick with `--resource`. Picks are saved in `audio/`.
-3. **Bed:** lobby music + effects (`scripts/sound_design.py`; `SOUND_STYLE=lobby|ambient`).
-4. **Render:** Remotion → `output/drafts/<slug>.mp4` (1080×1920, 30 fps).
-5. **QC:** size, length, loudness, true peak, frozen frames, sources present. `--send-anyway` overrides.
-6. **Publish**: upload to YouTube, scheduled for the next free slot (skip with `--no-publish`; `--publish-anyway` ignores QC problems).
+1. **Voice:** `VOICE_ENGINE=gemini` (set in `produce.yml`) → `scripts/gemini_voice.py`: Gemini TTS, narrator `Charon`, skit voice `Puck`, sped up to ~155 wpm, word timings from faster-whisper (`WHISPER_MODEL`, default `base.en`). `VOICE_ENGINE=azure` falls back to `scripts/azure_voice.py` (Azure Speech, `en-US-AndrewNeural`, skit `en-US-AnaNeural`). Either writes `remotion/public/audio/<slug>.mp3` (−14 LUFS), writes per-word timings `{start,end,char,len}` into the episode JSON (captions depend on them), and refits the timeline to the voice (`scripts/episode_timing.py`). Re-run with `--revoice`.
+2. **Photos:** `scripts/fetch_images.py` pulls the real photo for each line's `show` field from Wikimedia Commons (reuse-licensed only, credited in the description). No key needed.
+3. **SFX:** real recordings from Freesound (`scripts/freesound_sfx.py`, `source_sfx.py`, Openverse fallback), best take picked by **earshot** (optional; falls back to code-made effects). Re-pick with `--resource`. Picks are saved in `audio/`.
+4. **Bed:** lobby music + effects (`scripts/sound_design.py`; `SOUND_STYLE=lobby|ambient`).
+5. **Render:** Remotion → `output/drafts/<slug>.mp4` (1080×1920, 30 fps).
+6. **QC:** size, length, loudness, true peak, frozen frames, sources present. `--publish-anyway` overrides.
+7. **Publish**: upload to YouTube, scheduled for the next free slot (skip with `--no-publish`; `--publish-anyway` ignores QC problems; `--publish-now` makes it public immediately).
 
 ### Templates (Remotion compositions in `remotion/src/`)
 `Descent` (ocean dive), `Fall` (down through layers / up through sky), `Scale` (3D size ladder), `Orbit`
@@ -52,29 +53,47 @@ enforced by `scripts/validate_episode.py` (which mirrors `remotion/src/*/types.t
 | `tools/` | `github_secrets.py` (copies `.env` → GitHub secrets), old Windows PC scripts (`install_daemon.ps1` etc., no longer used) |
 | `.claude/skills/` | `earshot`, `real-sound` skills used by Claude sessions |
 
-## 4. Credentials (names and where they live; no values here)
+## 4. Keys, secrets, auth and logins (names and where they live; no values here)
 
-All production secrets are **GitHub → Settings → Secrets and variables → Actions** on the repo.
-For local runs, copy `.env.example` to `.env` (git-ignored) with the same names.
+### Where the values are
+1. **Production:** GitHub → repo `mightyphoenix50/innovatio-shorts` → **Settings → Secrets and variables → Actions**.
+   GitHub never shows a secret's value again after it is saved; you can only overwrite it. So to *read* a value you
+   go to the provider console below (or the owner's local `.env`), not to GitHub.
+2. **Local runs:** copy `.env.example` to `.env` (git-ignored) and fill the same names. The owner's original `.env`
+   (from the old Windows PC setup) is the only file copy of the values, if it still exists.
+3. **YouTube login file (local only):** `config/youtube_token.pickle` and `config/client_secret.json`, both git-ignored.
 
-| Name | Used by | What / how to get or rotate |
+### Secrets
+| Name | Used by | Where to get / rotate it |
 |---|---|---|
-| `AZURE_SPEECH_KEY` | produce, voice-ab | Azure AI Speech resource key (Azure portal → Speech resource → Keys and Endpoint) |
-| `AZURE_SPEECH_REGION` | produce, voice-ab | That resource's region. If blank, `azure_voice.py` probes regions |
-| `AZURE_HD_SPEECH_KEY` / `AZURE_HD_SPEECH_REGION` | voice-ab only (optional) | Speech resource in a region offering Dragon HD voices |
-| `GEMINI_API_KEY` | voice-ab only | Google AI Studio API key (aistudio.google.com → API keys). Billing must be linked for paid-tier use; owner has Google AI Pro (monthly Cloud credits via Google Developer Program) |
-| `TELEGRAM_BOT_TOKEN` | produce (notices), voice-ab | From @BotFather |
-| `TELEGRAM_CHAT_ID` | produce (notices), voice-ab | Owner's chat, where notices go |
-| `FREESOUND_API_KEY` | produce | freesound.org/apiv2/apply |
-| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | produce | OAuth client (Desktop app) in the Google Cloud project with YouTube Data API v3 enabled |
-| `YOUTUBE_REFRESH_TOKEN` | produce | Channel login, scope `youtube.upload`. Regenerate: run `python scripts/auth_youtube.py` locally (writes `config/youtube_token.pickle`), then `python tools/github_secrets.py` extracts the refresh token and sets the secret via `gh` |
+| `GEMINI_API_KEY` | produce (**the narrator voice**), voice-ab | Google AI Studio (aistudio.google.com → API keys), signed in as the owner. Billing must be linked for paid-tier use; owner has Google AI Pro (monthly Cloud credits via Google Developer Program) |
+| `AZURE_SPEECH_KEY` / `AZURE_SPEECH_REGION` | produce (only if `VOICE_ENGINE=azure`), voice-ab | Azure portal → the Speech resource → *Keys and Endpoint*. Region blank → `azure_voice.py` probes; `github_secrets.py` defaults it to `southafricanorth` |
+| `AZURE_HD_SPEECH_KEY` / `AZURE_HD_SPEECH_REGION` | voice-ab only (optional) | A second Speech resource in a region with Dragon HD voices |
+| `TELEGRAM_BOT_TOKEN` | produce (notices), voice-ab | Telegram → @BotFather → the bot → *API Token* (revoke/regenerate there) |
+| `TELEGRAM_CHAT_ID` | produce, voice-ab | The owner's chat with the bot (send the bot a message, then `getUpdates` shows `chat.id`) |
+| `FREESOUND_API_KEY` | produce | freesound.org → *API credentials* (freesound.org/apiv2/apply), owner's Freesound account |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | produce (YouTube upload) | Google Cloud console → the project with **YouTube Data API v3** enabled → *APIs & Services → Credentials* → the OAuth client (type *Desktop app*). The JSON download is `config/client_secret.json` |
+| `YOUTUBE_REFRESH_TOKEN` | produce | The channel's login, scope `youtube.upload`. Regenerate: locally run `python scripts/auth_youtube.py` (browser sign-in **with the Google account that owns the Innovatio channel**; writes `config/youtube_token.pickle`), then `python tools/github_secrets.py` extracts the refresh token and sets the GitHub secrets via `gh`. If the OAuth consent screen is in *Testing* mode, refresh tokens expire after 7 days; keep it *In production* |
 | `GH_TOKEN` | both workflows | Automatic `github.token`, not a stored secret |
-| Local-only optional | — | `GOOGLE_PROJECT_ID`, `OPENVERSE_TOKEN`, `SOUND_STYLE`, `AZURE_VOICE`, `AZURE_RATE`, `AZURE_SKIT_VOICE`, `EARSHOT_PYTHON` |
+
+Optional, non-secret settings (env / `.env`): `VOICE_ENGINE`, `GEMINI_VOICE`, `GEMINI_SKIT_VOICE`, `GEMINI_TTS_MODEL`,
+`GEMINI_WPM`, `WHISPER_MODEL`, `AZURE_VOICE`, `AZURE_RATE`, `AZURE_SKIT_VOICE`, `SOUND_STYLE`, `OPENVERSE_TOKEN`,
+`GOOGLE_PROJECT_ID`, `EARSHOT_PYTHON`, `REMOTION_GL`, `REMOTION_BROWSER_EXECUTABLE`.
+
+### Logins / accounts involved
+| Account | What it controls |
+|---|---|
+| GitHub `mightyphoenix50` | The repo, Actions secrets, workflow runs, the `drafts` release |
+| Owner's Google account (owns the YouTube channel) | YouTube Studio, the Cloud project + OAuth client, AI Studio (Gemini key) |
+| Microsoft Azure (owner) | Speech resource (fallback voice) |
+| Telegram (owner) | The notice bot via @BotFather |
+| Freesound (owner) | SFX API key |
+| claude.ai (owner) | The scheduled task **Innovatio daily episode** that writes each day's episode. It lives on the owner's Claude account, not in the repo; Antigravity can't see or edit it. What it does is in §2 |
 
 Notes:
-- `tools/github_secrets.py` currently syncs only: Azure key/region, Telegram token/chat ID, Freesound, Google client ID/secret, YouTube refresh token. `GEMINI_API_KEY` and the `AZURE_HD_*` keys must be added by hand.
-- Never print secrets in workflow logs; `voice_ab.py` sends keys in headers only, so keep that pattern.
-- Git-ignored secret files: `.env`, `*.pickle`, `config/client_secret.json`, `config/auth_url.txt`.
+- `tools/github_secrets.py` syncs only: Azure key/region, Telegram token/chat ID, Freesound, Google client ID/secret, YouTube refresh token. **`GEMINI_API_KEY` and `AZURE_HD_*` must be set by hand** (`gh secret set GEMINI_API_KEY`).
+- Never print secrets in workflow logs; `gemini_voice.py` and `voice_ab.py` send keys in headers only, so keep that pattern.
+- Git-ignored secret files: `.env`, `*.env`, `*.pickle`, `client_secret.json`, `config/auth_url.txt`.
 
 ## 5. Running things
 
@@ -102,6 +121,7 @@ Notes:
 
 ## 7. Open work / known issues
 
-- **Gemini TTS evaluation (in progress).** Candidate: `gemini-3.8-flash-tts` (or `gemini-3.8-flash-lite-tts`). `scripts/voice_ab.py` still tries `gemini-2.5-flash-preview-tts`, `gemini-2.5-flash-tts` (doesn't exist) and `gemini-3.1-flash-tts-preview`, which **shut down on 2026-12-18**, via `generateContent`. Google now documents the 3.8 models on `POST https://generativelanguage.googleapis.com/v1beta/interactions` (header `x-goog-api-key`, `response_format: {"type":"audio"}`, `generation_config.speech_config: [{"voice":"Charon"}]`, style via `speech_metadata.style`). Output is 24 kHz mono 16-bit PCM (WAV). **No word timestamps**, so a `gemini_voice.py` would need forced alignment (e.g. faster-whisper `word_timestamps=True` matched to the known script) to fill `words`. Plan: (1) update `voice_ab.py` to 3.8 and run the A/B; (2) if Gemini wins, add `scripts/gemini_voice.py` with the same outputs as `azure_voice.py` and a `VOICE_PROVIDER` switch in `produce.py` (keep Azure as fallback); (3) add `GEMINI_API_KEY` to `produce.yml` env and `tools/github_secrets.py`.
+- **Gemini voice is live** (`scripts/gemini_voice.py`, `VOICE_ENGINE=gemini` in `produce.yml`). Risk: its `MODELS` list tries `gemini-2.5-flash-preview-tts`, `gemini-2.5-flash-tts`, `gemini-2.5-pro-preview-tts` via `generateContent`. Check these are still served; Google's newer TTS models (`gemini-3.8-flash-tts`, `-lite-tts`) use `POST https://generativelanguage.googleapis.com/v1beta/interactions`. Set `GEMINI_TTS_MODEL` or update `MODELS` if uploads start failing at the voice step. `voice_ab.py` has the same stale model list.
+- The Claude scheduled task's prompt still ends with "sends it to Telegram for approval"; that step no longer exists (harmless, the owner can update the prompt on claude.ai).
 - `content/DAILY_EPISODE_GUIDE.md` calls the repo "private"; it is public.
 - `produce.py` / `produce_queue.py` docstrings still mention the old PC daemon / `install_producer.ps1`; GitHub Actions now does this.
