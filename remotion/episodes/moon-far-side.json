@@ -1,0 +1,1385 @@
+{
+  "template": "Orbit",
+  "title": "What's on the far side of the Moon?",
+  "fps": 30,
+  "hook": {
+    "banner": "What's on the far side of the Moon?",
+    "flash": "NOT DARK",
+    "previewLine": 7
+  },
+  "keyframes": [
+    [
+      0,
+      0
+    ],
+    [
+      5.43,
+      0.05
+    ],
+    [
+      7.56,
+      0.3
+    ],
+    [
+      11.82,
+      0.3
+    ],
+    [
+      14.023,
+      0.4
+    ],
+    [
+      18.43,
+      0.4
+    ],
+    [
+      20.839,
+      0.45
+    ],
+    [
+      26.26,
+      0.45
+    ],
+    [
+      27.777,
+      0.75
+    ],
+    [
+      30.81,
+      0.72
+    ],
+    [
+      32.835,
+      0.75
+    ],
+    [
+      37.39,
+      0.72
+    ],
+    [
+      39.153,
+      0.4
+    ],
+    [
+      42.68,
+      0.4
+    ],
+    [
+      44.727,
+      0.3
+    ],
+    [
+      48.82,
+      0.3
+    ],
+    [
+      50.238,
+      0.7
+    ],
+    [
+      52.011,
+      0.4
+    ],
+    [
+      53.429,
+      0.1
+    ]
+  ],
+  "body": {
+    "kind": "moon",
+    "name": "The Moon",
+    "radiusKm": 1737.4
+  },
+  "stops": [
+    {
+      "line": 1,
+      "lat": 0,
+      "lon": 0,
+      "label": "The near side",
+      "value": "1 face",
+      "caption": "Always towards Earth"
+    },
+    {
+      "line": 2,
+      "lat": 0,
+      "lon": 180,
+      "label": "The far side",
+      "value": "1959",
+      "caption": "First photos"
+    },
+    {
+      "line": 3,
+      "lat": 15,
+      "lon": 160,
+      "label": "Far-side highlands",
+      "value": "~1%",
+      "caption": "Dark lava plains"
+    },
+    {
+      "line": 4,
+      "lat": -20.38,
+      "lon": 128.97,
+      "label": "Tsiolkovskiy",
+      "value": "184 km",
+      "caption": "Wide"
+    },
+    {
+      "line": 5,
+      "lat": -45.44,
+      "lon": 177.6,
+      "label": "Chang'e 4",
+      "value": "2019",
+      "caption": "First far-side landing"
+    },
+    {
+      "line": 7,
+      "lat": 5,
+      "lon": -170,
+      "label": "The far side",
+      "value": "Sunlit",
+      "caption": "Not dark at all"
+    },
+    {
+      "line": 8,
+      "lat": -41.64,
+      "lon": -153.99,
+      "label": "Chang'e 6",
+      "value": "1,935 g",
+      "caption": "Samples brought home"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0,
+      "to": 5.43,
+      "heading": "The hidden side",
+      "text": "You will never see the far side of the Moon from Earth. Here's what's hiding there.",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.26,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 0.26,
+          "end": 0.41,
+          "char": 4,
+          "len": 4
+        },
+        {
+          "start": 0.41,
+          "end": 0.67,
+          "char": 9,
+          "len": 5
+        },
+        {
+          "start": 0.67,
+          "end": 1.11,
+          "char": 15,
+          "len": 3
+        },
+        {
+          "start": 1.11,
+          "end": 1.31,
+          "char": 19,
+          "len": 3
+        },
+        {
+          "start": 1.51,
+          "end": 1.57,
+          "char": 23,
+          "len": 3
+        },
+        {
+          "start": 1.57,
+          "end": 2.01,
+          "char": 27,
+          "len": 4
+        },
+        {
+          "start": 2.01,
+          "end": 2.13,
+          "char": 32,
+          "len": 2
+        },
+        {
+          "start": 2.13,
+          "end": 2.21,
+          "char": 35,
+          "len": 3
+        },
+        {
+          "start": 2.21,
+          "end": 2.41,
+          "char": 39,
+          "len": 4
+        },
+        {
+          "start": 2.41,
+          "end": 2.69,
+          "char": 44,
+          "len": 4
+        },
+        {
+          "start": 2.69,
+          "end": 2.93,
+          "char": 49,
+          "len": 5
+        },
+        {
+          "start": 3.56,
+          "end": 3.95,
+          "char": 56,
+          "len": 6
+        },
+        {
+          "start": 4.22,
+          "end": 4.27,
+          "char": 63,
+          "len": 6
+        },
+        {
+          "start": 4.27,
+          "end": 4.55,
+          "char": 70,
+          "len": 6
+        },
+        {
+          "start": 4.55,
+          "end": 4.83,
+          "char": 77,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "from": 5.43,
+      "to": 11.82,
+      "heading": "Locked",
+      "text": "The Moon spins exactly once for every trip around Earth, so the same face always points at us.",
+      "source": "Far side of the Moon, Wikipedia",
+      "beats": [
+        {
+          "word": "same",
+          "kind": "stamp",
+          "value": "TIDALLY LOCKED"
+        }
+      ],
+      "words": [
+        {
+          "start": 5.64,
+          "end": 5.72,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 5.72,
+          "end": 5.94,
+          "char": 4,
+          "len": 4
+        },
+        {
+          "start": 5.94,
+          "end": 6.26,
+          "char": 9,
+          "len": 5
+        },
+        {
+          "start": 6.51,
+          "end": 6.88,
+          "char": 15,
+          "len": 7
+        },
+        {
+          "start": 6.88,
+          "end": 7.32,
+          "char": 23,
+          "len": 4
+        },
+        {
+          "start": 7.32,
+          "end": 7.6,
+          "char": 28,
+          "len": 3
+        },
+        {
+          "start": 7.7,
+          "end": 7.86,
+          "char": 32,
+          "len": 5
+        },
+        {
+          "start": 7.86,
+          "end": 8.18,
+          "char": 38,
+          "len": 4
+        },
+        {
+          "start": 8.28,
+          "end": 8.44,
+          "char": 43,
+          "len": 6
+        },
+        {
+          "start": 8.63,
+          "end": 8.72,
+          "char": 50,
+          "len": 5
+        },
+        {
+          "start": 9.12,
+          "end": 9.3,
+          "char": 57,
+          "len": 2
+        },
+        {
+          "start": 9.3,
+          "end": 9.42,
+          "char": 60,
+          "len": 3
+        },
+        {
+          "start": 9.42,
+          "end": 9.68,
+          "char": 64,
+          "len": 4
+        },
+        {
+          "start": 9.68,
+          "end": 9.92,
+          "char": 69,
+          "len": 4
+        },
+        {
+          "start": 10.22,
+          "end": 10.34,
+          "char": 74,
+          "len": 6
+        },
+        {
+          "start": 10.68,
+          "end": 10.74,
+          "char": 81,
+          "len": 6
+        },
+        {
+          "start": 10.74,
+          "end": 11.02,
+          "char": 88,
+          "len": 2
+        },
+        {
+          "start": 11.02,
+          "end": 11.22,
+          "char": 91,
+          "len": 2
+        }
+      ]
+    },
+    {
+      "from": 11.82,
+      "to": 18.43,
+      "heading": "Luna 3",
+      "text": "In October 1959, the Soviet probe Luna 3 sent back the first photos of the far side.",
+      "source": "Luna 3, Wikipedia",
+      "show": {
+        "file": "File:Close-up of the far side of the Moon from Luna 3.png",
+        "caption": "Luna 3's view of the far side, 1959",
+        "src": "images/moon-far-side/2.png",
+        "credit": "OKB-1 · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_far_side_of_the_Moon_from_Luna_3.png"
+      },
+      "words": [
+        {
+          "start": 12.03,
+          "end": 12.25,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 12.25,
+          "end": 12.49,
+          "char": 3,
+          "len": 7
+        },
+        {
+          "start": 13.04,
+          "end": 13.53,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 13.93,
+          "end": 14.07,
+          "char": 17,
+          "len": 3
+        },
+        {
+          "start": 14.07,
+          "end": 14.31,
+          "char": 21,
+          "len": 6
+        },
+        {
+          "start": 14.61,
+          "end": 14.81,
+          "char": 28,
+          "len": 5
+        },
+        {
+          "start": 14.81,
+          "end": 15.07,
+          "char": 34,
+          "len": 4
+        },
+        {
+          "start": 15.07,
+          "end": 15.41,
+          "char": 39,
+          "len": 1
+        },
+        {
+          "start": 15.65,
+          "end": 15.83,
+          "char": 41,
+          "len": 4
+        },
+        {
+          "start": 16.01,
+          "end": 16.09,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 16.09,
+          "end": 16.27,
+          "char": 51,
+          "len": 3
+        },
+        {
+          "start": 16.27,
+          "end": 16.55,
+          "char": 55,
+          "len": 5
+        },
+        {
+          "start": 16.55,
+          "end": 16.85,
+          "char": 61,
+          "len": 6
+        },
+        {
+          "start": 16.85,
+          "end": 17.15,
+          "char": 68,
+          "len": 2
+        },
+        {
+          "start": 17.15,
+          "end": 17.25,
+          "char": 71,
+          "len": 3
+        },
+        {
+          "start": 17.25,
+          "end": 17.45,
+          "char": 75,
+          "len": 3
+        },
+        {
+          "start": 17.45,
+          "end": 17.83,
+          "char": 79,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 18.43,
+      "to": 26.26,
+      "heading": "A different face",
+      "text": "It looks nothing like our side. Only about one percent is covered by dark lava plains. Our side? Thirty-one.",
+      "source": "Far side of the Moon, Wikipedia",
+      "show": {
+        "file": "File:527006main farside.1600.jpg",
+        "caption": "The far side, mapped by NASA's LRO",
+        "src": "images/moon-far-side/3.jpg",
+        "credit": "NASA/GSFC/Arizona State University · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:527006main_farside.1600.jpg"
+      },
+      "words": [
+        {
+          "start": 18.64,
+          "end": 18.86,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 18.95,
+          "end": 19.06,
+          "char": 3,
+          "len": 5
+        },
+        {
+          "start": 19.06,
+          "end": 19.48,
+          "char": 9,
+          "len": 7
+        },
+        {
+          "start": 19.48,
+          "end": 19.96,
+          "char": 17,
+          "len": 4
+        },
+        {
+          "start": 19.96,
+          "end": 20.08,
+          "char": 22,
+          "len": 3
+        },
+        {
+          "start": 20.08,
+          "end": 20.36,
+          "char": 26,
+          "len": 4
+        },
+        {
+          "start": 21.03,
+          "end": 21.2,
+          "char": 32,
+          "len": 4
+        },
+        {
+          "start": 21.2,
+          "end": 21.38,
+          "char": 37,
+          "len": 5
+        },
+        {
+          "start": 21.38,
+          "end": 21.7,
+          "char": 43,
+          "len": 3
+        },
+        {
+          "start": 21.7,
+          "end": 22.06,
+          "char": 47,
+          "len": 7
+        },
+        {
+          "start": 22.06,
+          "end": 22.32,
+          "char": 55,
+          "len": 2
+        },
+        {
+          "start": 22.43,
+          "end": 22.56,
+          "char": 58,
+          "len": 7
+        },
+        {
+          "start": 22.78,
+          "end": 22.84,
+          "char": 66,
+          "len": 2
+        },
+        {
+          "start": 23.0,
+          "end": 23.14,
+          "char": 69,
+          "len": 4
+        },
+        {
+          "start": 23.23,
+          "end": 23.42,
+          "char": 74,
+          "len": 4
+        },
+        {
+          "start": 23.61,
+          "end": 23.72,
+          "char": 79,
+          "len": 6
+        },
+        {
+          "start": 24.35,
+          "end": 24.48,
+          "char": 87,
+          "len": 3
+        },
+        {
+          "start": 24.48,
+          "end": 24.76,
+          "char": 91,
+          "len": 4
+        },
+        {
+          "start": 25.24,
+          "end": 25.66,
+          "char": 97,
+          "len": 10
+        }
+      ]
+    },
+    {
+      "from": 26.26,
+      "to": 30.81,
+      "heading": "Tsiolkovskiy",
+      "text": "One rare dark patch is Tsiolkovskiy, a crater about a hundred and eighty-four kilometres wide.",
+      "source": "Tsiolkovskiy (crater), Wikipedia",
+      "show": {
+        "file": "File:Tsiolkovskiy crater Apollo 15.jpg",
+        "caption": "Tsiolkovskiy crater, from Apollo 15",
+        "src": "images/moon-far-side/4.jpg",
+        "credit": "NASA · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Tsiolkovskiy_crater_Apollo_15.jpg"
+      },
+      "words": [
+        {
+          "start": 26.47,
+          "end": 26.8,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 26.8,
+          "end": 27.06,
+          "char": 4,
+          "len": 4
+        },
+        {
+          "start": 27.06,
+          "end": 27.34,
+          "char": 9,
+          "len": 4
+        },
+        {
+          "start": 27.49,
+          "end": 27.58,
+          "char": 14,
+          "len": 5
+        },
+        {
+          "start": 27.77,
+          "end": 27.84,
+          "char": 20,
+          "len": 2
+        },
+        {
+          "start": 28.22,
+          "end": 28.68,
+          "char": 23,
+          "len": 12
+        },
+        {
+          "start": 28.86,
+          "end": 28.98,
+          "char": 37,
+          "len": 1
+        },
+        {
+          "start": 28.98,
+          "end": 29.18,
+          "char": 39,
+          "len": 6
+        },
+        {
+          "start": 29.18,
+          "end": 29.54,
+          "char": 46,
+          "len": 5
+        },
+        {
+          "start": 29.54,
+          "end": 29.66,
+          "char": 52,
+          "len": 1
+        },
+        {
+          "start": 29.66,
+          "end": 29.94,
+          "char": 54,
+          "len": 7
+        },
+        {
+          "start": 29.94,
+          "end": 30.06,
+          "char": 62,
+          "len": 3
+        },
+        {
+          "start": 30.06,
+          "end": 30.11,
+          "char": 66,
+          "len": 11
+        },
+        {
+          "start": 30.11,
+          "end": 30.16,
+          "char": 78,
+          "len": 10
+        },
+        {
+          "start": 30.16,
+          "end": 30.21,
+          "char": 89,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 30.81,
+      "to": 37.39,
+      "heading": "First landing",
+      "text": "In January 2019, China's Chang'e 4 made the first landing on the far side, in Von Kármán crater.",
+      "source": "Chang'e 4, Wikipedia",
+      "show": {
+        "file": "File:Yutu-2 leaving Chang e-4-iau1901a.jpg",
+        "caption": "Yutu-2 rover leaving Chang'e 4",
+        "src": "images/moon-far-side/5.jpg",
+        "credit": "CNSA · CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yutu-2_leaving_Chang_e-4-iau1901a.jpg"
+      },
+      "words": [
+        {
+          "start": 31.02,
+          "end": 31.09,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 31.09,
+          "end": 31.27,
+          "char": 3,
+          "len": 7
+        },
+        {
+          "start": 31.7,
+          "end": 31.97,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 32.42,
+          "end": 32.95,
+          "char": 17,
+          "len": 7
+        },
+        {
+          "start": 33.01,
+          "end": 33.25,
+          "char": 25,
+          "len": 7
+        },
+        {
+          "start": 33.25,
+          "end": 33.49,
+          "char": 33,
+          "len": 1
+        },
+        {
+          "start": 33.49,
+          "end": 33.83,
+          "char": 35,
+          "len": 4
+        },
+        {
+          "start": 33.83,
+          "end": 33.99,
+          "char": 40,
+          "len": 3
+        },
+        {
+          "start": 33.99,
+          "end": 34.21,
+          "char": 44,
+          "len": 5
+        },
+        {
+          "start": 34.21,
+          "end": 34.51,
+          "char": 50,
+          "len": 7
+        },
+        {
+          "start": 34.51,
+          "end": 34.77,
+          "char": 58,
+          "len": 2
+        },
+        {
+          "start": 34.77,
+          "end": 34.87,
+          "char": 61,
+          "len": 3
+        },
+        {
+          "start": 34.87,
+          "end": 35.03,
+          "char": 65,
+          "len": 3
+        },
+        {
+          "start": 35.03,
+          "end": 35.41,
+          "char": 69,
+          "len": 4
+        },
+        {
+          "start": 35.54,
+          "end": 35.81,
+          "char": 75,
+          "len": 2
+        },
+        {
+          "start": 35.81,
+          "end": 36.057,
+          "char": 78,
+          "len": 3
+        },
+        {
+          "start": 36.057,
+          "end": 36.49,
+          "char": 82,
+          "len": 6
+        },
+        {
+          "start": 36.49,
+          "end": 36.79,
+          "char": 89,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 37.39,
+      "to": 42.68,
+      "heading": "No line home",
+      "text": "With no direct line to Earth, it talks home through a relay satellite called Queqiao.",
+      "source": "Chang'e 4, Wikipedia",
+      "beats": [
+        {
+          "word": "relay",
+          "kind": "warning",
+          "value": "NO DIRECT SIGNAL"
+        }
+      ],
+      "words": [
+        {
+          "start": 37.6,
+          "end": 37.72,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 37.72,
+          "end": 37.9,
+          "char": 5,
+          "len": 2
+        },
+        {
+          "start": 37.9,
+          "end": 38.12,
+          "char": 8,
+          "len": 6
+        },
+        {
+          "start": 38.12,
+          "end": 38.36,
+          "char": 15,
+          "len": 4
+        },
+        {
+          "start": 38.36,
+          "end": 38.52,
+          "char": 20,
+          "len": 2
+        },
+        {
+          "start": 38.52,
+          "end": 38.7,
+          "char": 23,
+          "len": 5
+        },
+        {
+          "start": 38.98,
+          "end": 39.06,
+          "char": 30,
+          "len": 2
+        },
+        {
+          "start": 39.15,
+          "end": 39.28,
+          "char": 33,
+          "len": 5
+        },
+        {
+          "start": 39.35,
+          "end": 39.56,
+          "char": 39,
+          "len": 4
+        },
+        {
+          "start": 39.56,
+          "end": 39.82,
+          "char": 44,
+          "len": 7
+        },
+        {
+          "start": 39.82,
+          "end": 39.94,
+          "char": 52,
+          "len": 1
+        },
+        {
+          "start": 39.94,
+          "end": 40.08,
+          "char": 54,
+          "len": 5
+        },
+        {
+          "start": 40.08,
+          "end": 40.48,
+          "char": 60,
+          "len": 9
+        },
+        {
+          "start": 40.73,
+          "end": 40.86,
+          "char": 70,
+          "len": 6
+        },
+        {
+          "start": 41.0,
+          "end": 42.2,
+          "char": 77,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 42.68,
+      "to": 48.82,
+      "heading": "The twist",
+      "text": "The twist? The far side isn't dark at all. It gets about as much sunlight as the side we see.",
+      "source": "Far side of the Moon, Wikipedia",
+      "beats": [
+        {
+          "word": "dark",
+          "kind": "stamp",
+          "value": "NOT DARK"
+        }
+      ],
+      "words": [
+        {
+          "start": 42.86,
+          "end": 42.92,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 42.92,
+          "end": 43.14,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 43.54,
+          "end": 43.7,
+          "char": 11,
+          "len": 3
+        },
+        {
+          "start": 43.7,
+          "end": 43.92,
+          "char": 15,
+          "len": 3
+        },
+        {
+          "start": 43.92,
+          "end": 44.32,
+          "char": 19,
+          "len": 4
+        },
+        {
+          "start": 44.58,
+          "end": 44.82,
+          "char": 24,
+          "len": 5
+        },
+        {
+          "start": 44.9,
+          "end": 45.04,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 45.04,
+          "end": 45.26,
+          "char": 35,
+          "len": 2
+        },
+        {
+          "start": 45.26,
+          "end": 45.42,
+          "char": 38,
+          "len": 3
+        },
+        {
+          "start": 45.97,
+          "end": 46.06,
+          "char": 43,
+          "len": 2
+        },
+        {
+          "start": 46.09,
+          "end": 46.22,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 46.22,
+          "end": 46.46,
+          "char": 51,
+          "len": 5
+        },
+        {
+          "start": 46.46,
+          "end": 46.62,
+          "char": 57,
+          "len": 2
+        },
+        {
+          "start": 46.62,
+          "end": 46.84,
+          "char": 60,
+          "len": 4
+        },
+        {
+          "start": 46.84,
+          "end": 47.1,
+          "char": 65,
+          "len": 8
+        },
+        {
+          "start": 47.1,
+          "end": 47.44,
+          "char": 74,
+          "len": 2
+        },
+        {
+          "start": 47.44,
+          "end": 47.58,
+          "char": 77,
+          "len": 3
+        },
+        {
+          "start": 47.58,
+          "end": 47.84,
+          "char": 81,
+          "len": 4
+        },
+        {
+          "start": 47.84,
+          "end": 48.0,
+          "char": 86,
+          "len": 2
+        },
+        {
+          "start": 48.0,
+          "end": 48.22,
+          "char": 89,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "from": 48.82,
+      "to": 56.62,
+      "heading": "Rocks from the far side",
+      "text": "In 2024, Chang'e 6 brought home almost two kilograms of far-side rock. What would you go looking for?",
+      "source": "Chang'e 6, Wikipedia",
+      "beats": [
+        {
+          "word": "kilograms",
+          "kind": "stat",
+          "value": "1,935 g",
+          "label": "of far-side samples"
+        }
+      ],
+      "words": [
+        {
+          "start": 49.03,
+          "end": 49.24,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 49.24,
+          "end": 49.46,
+          "char": 3,
+          "len": 4
+        },
+        {
+          "start": 50.02,
+          "end": 50.36,
+          "char": 9,
+          "len": 7
+        },
+        {
+          "start": 50.36,
+          "end": 50.56,
+          "char": 17,
+          "len": 1
+        },
+        {
+          "start": 50.79,
+          "end": 50.88,
+          "char": 19,
+          "len": 7
+        },
+        {
+          "start": 50.88,
+          "end": 51.06,
+          "char": 27,
+          "len": 4
+        },
+        {
+          "start": 51.06,
+          "end": 51.38,
+          "char": 32,
+          "len": 6
+        },
+        {
+          "start": 51.51,
+          "end": 51.62,
+          "char": 39,
+          "len": 3
+        },
+        {
+          "start": 51.62,
+          "end": 51.84,
+          "char": 43,
+          "len": 9
+        },
+        {
+          "start": 51.84,
+          "end": 52.28,
+          "char": 53,
+          "len": 2
+        },
+        {
+          "start": 52.28,
+          "end": 52.82,
+          "char": 56,
+          "len": 8
+        },
+        {
+          "start": 52.82,
+          "end": 52.98,
+          "char": 65,
+          "len": 4
+        },
+        {
+          "start": 53.59,
+          "end": 53.68,
+          "char": 71,
+          "len": 4
+        },
+        {
+          "start": 53.68,
+          "end": 53.84,
+          "char": 76,
+          "len": 5
+        },
+        {
+          "start": 53.84,
+          "end": 54.08,
+          "char": 82,
+          "len": 3
+        },
+        {
+          "start": 54.08,
+          "end": 54.34,
+          "char": 86,
+          "len": 2
+        },
+        {
+          "start": 54.34,
+          "end": 54.56,
+          "char": 89,
+          "len": 7
+        },
+        {
+          "start": 54.57,
+          "end": 54.82,
+          "char": 97,
+          "len": 3
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "need": "station_beep",
+      "at": 0.621
+    },
+    {
+      "need": "whoosh",
+      "at": 12.04,
+      "align": "peak"
+    },
+    {
+      "need": "whoosh",
+      "at": 26.412,
+      "align": "peak"
+    },
+    {
+      "need": "station_beep",
+      "at": 37.831
+    },
+    {
+      "need": "whoosh",
+      "at": 42.885,
+      "align": "peak"
+    },
+    {
+      "need": "whoosh",
+      "at": 48.962,
+      "align": "peak"
+    }
+  ],
+  "skit": {
+    "text": "A side you never see? That's just my back panel. Nothing to report.",
+    "mood": "wink",
+    "action": "*spins around*",
+    "from": 56.62,
+    "to": 63.45,
+    "words": [
+      {
+        "start": 57.18,
+        "end": 57.26,
+        "char": 0,
+        "len": 1
+      },
+      {
+        "start": 57.26,
+        "end": 57.64,
+        "char": 2,
+        "len": 4
+      },
+      {
+        "start": 57.64,
+        "end": 57.86,
+        "char": 7,
+        "len": 3
+      },
+      {
+        "start": 57.86,
+        "end": 58.14,
+        "char": 11,
+        "len": 5
+      },
+      {
+        "start": 58.14,
+        "end": 58.58,
+        "char": 17,
+        "len": 3
+      },
+      {
+        "start": 59.22,
+        "end": 59.44,
+        "char": 22,
+        "len": 6
+      },
+      {
+        "start": 59.44,
+        "end": 59.62,
+        "char": 29,
+        "len": 4
+      },
+      {
+        "start": 59.76,
+        "end": 59.86,
+        "char": 34,
+        "len": 2
+      },
+      {
+        "start": 60.04,
+        "end": 60.16,
+        "char": 37,
+        "len": 4
+      },
+      {
+        "start": 60.27,
+        "end": 60.6,
+        "char": 42,
+        "len": 5
+      },
+      {
+        "start": 61.34,
+        "end": 61.39,
+        "char": 49,
+        "len": 7
+      },
+      {
+        "start": 61.39,
+        "end": 61.62,
+        "char": 57,
+        "len": 2
+      },
+      {
+        "start": 61.62,
+        "end": 61.9,
+        "char": 60,
+        "len": 6
+      }
+    ]
+  },
+  "series": "Planet scale",
+  "youtube": {
+    "titles": [
+      "What if you could see the far side of the Moon?",
+      "What's really on the far side of the Moon"
+    ],
+    "description": "A spin to the side of the Moon we never see from Earth: Luna 3's first photos, the crater Tsiolkovskiy, the first landing by Chang'e 4 and rocks brought home by Chang'e 6, and why it isn't actually dark.",
+    "tags": [
+      "moon",
+      "far side of the moon",
+      "chang'e 4",
+      "chang'e 6",
+      "luna 3",
+      "space",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "The Moon rotates once per orbit, so the same side always faces Earth; both sides receive about equal sunlight; about 1% of the far side is covered by maria versus 31.2% of the near side",
+      "url": "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+    },
+    {
+      "claim": "Luna 3 took the first photographs of the lunar far side on 7 October 1959",
+      "url": "https://en.wikipedia.org/wiki/Luna_3"
+    },
+    {
+      "claim": "Tsiolkovskiy crater, at 20.38° S 128.97° E, is 184.39 km across with a dark mare floor, unusual on the far side",
+      "url": "https://en.wikipedia.org/wiki/Tsiolkovskiy_(crater)"
+    },
+    {
+      "claim": "Chang'e 4 made the first far-side landing on 3 January 2019 in Von Kármán crater at 45.444° S 177.599° E; communications go through the Queqiao relay satellite because direct contact with Earth is impossible",
+      "url": "https://en.wikipedia.org/wiki/Chang%27e_4"
+    },
+    {
+      "claim": "Chang'e 6 landed in the Apollo basin at 41.64° S 153.99° W on 1 June 2024 and returned 1,935.3 g of far-side samples on 25 June 2024",
+      "url": "https://en.wikipedia.org/wiki/Chang%27e_6"
+    }
+  ],
+  "seed": "moon-far-side",
+  "voiceover": "audio/moon-far-side.mp3",
+  "music": "audio/moon-far-side_bed.mp3"
+}

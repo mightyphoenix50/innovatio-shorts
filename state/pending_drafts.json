@@ -1199,5 +1199,31 @@
     "video_id": "I32hZFYkDCY",
     "youtube_url": "https://youtube.com/shorts/I32hZFYkDCY",
     "updated_at": 1795986181.2938917
+  },
+  "auto-moon-far-side-1796060767": {
+    "episode": "moon-far-side",
+    "video_path": "output/drafts/moon-far-side.mp4",
+    "titles": [
+      "What if you could see the far side of the Moon?",
+      "What's really on the far side of the Moon"
+    ],
+    "description": "A spin to the side of the Moon we never see from Earth: Luna 3's first photos, the crater Tsiolkovskiy, the first landing by Chang'e 4 and rocks brought home by Chang'e 6, and why it isn't actually dark.\n\nSources:\n- The Moon rotates once per orbit, so the same side always faces Earth; both sides receive about equal sunlight; about 1% of the far side is covered by maria versus 31.2% of the near side: https://en.wikipedia.org/wiki/Far_side_of_the_Moon\n- Luna 3 took the first photographs of the lunar far side on 7 October 1959: https://en.wikipedia.org/wiki/Luna_3\n- Tsiolkovskiy crater, at 20.38° S 128.97° E, is 184.39 km across with a dark mare floor, unusual on the far side: https://en.wikipedia.org/wiki/Tsiolkovskiy_(crater)\n- Chang'e 4 made the first far-side landing on 3 January 2019 in Von Kármán crater at 45.444° S 177.599° E; communications go through the Queqiao relay satellite because direct contact with Earth is impossible: https://en.wikipedia.org/wiki/Chang%27e_4\n- Chang'e 6 landed in the Apollo basin at 41.64° S 153.99° W on 1 June 2024 and returned 1,935.3 g of far-side samples on 25 June 2024: https://en.wikipedia.org/wiki/Chang%27e_6\n\nSound effects:\nMusic: original, made for this channel.\n\nImages (Wikimedia Commons):\n- Luna 3's view of the far side, 1959: OKB-1 · Public domain, https://commons.wikimedia.org/wiki/File:Close-up_of_the_far_side_of_the_Moon_from_Luna_3.png\n- The far side, mapped by NASA's LRO: NASA/GSFC/Arizona State University · Public domain, https://commons.wikimedia.org/wiki/File:527006main_farside.1600.jpg\n- Tsiolkovskiy crater, from Apollo 15: NASA · Public domain, https://commons.wikimedia.org/wiki/File:Tsiolkovskiy_crater_Apollo_15.jpg\n- Yutu-2 rover leaving Chang'e 4: CNSA · CC BY 4.0, https://commons.wikimedia.org/wiki/File:Yutu-2_leaving_Chang_e-4-iau1901a.jpg\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "moon",
+      "far side of the moon",
+      "chang'e 4",
+      "chang'e 6",
+      "luna 3",
+      "space",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "SCHEDULED",
+    "scheduled_at": "2026-12-01T16:00:00Z",
+    "created_at": 1796060767.3404918,
+    "title_used": "What if you could see the far side of the Moon?",
+    "video_id": "Cum2YdDZt0Q",
+    "youtube_url": "https://youtube.com/shorts/Cum2YdDZt0Q",
+    "updated_at": 1796060770.2372472
   }
 }
