@@ -1225,5 +1225,31 @@
     "video_id": "Cum2YdDZt0Q",
     "youtube_url": "https://youtube.com/shorts/Cum2YdDZt0Q",
     "updated_at": 1796060770.2372472
+  },
+  "auto-climb-to-mount-everest-1796147349": {
+    "episode": "climb-to-mount-everest",
+    "video_path": "output/drafts/climb-to-mount-everest.mp4",
+    "titles": [
+      "What if you climbed Mount Everest in one minute?",
+      "What happens to your body on the way up Everest"
+    ],
+    "description": "Rise from sea level to the summit of Everest in a minute, past where altitude sickness begins and into the death zone, and find out why the air still holds the same share of oxygen.\n\nSources:\n- Mount Everest is 8,848.86 m high, the highest mountain above sea level; Tenzing Norgay and Edmund Hillary made the first documented ascent in 1953: https://en.wikipedia.org/wiki/Mount_Everest\n- Altitude sickness typically occurs above 2,500 m, with headaches, vomiting and dizziness; it affects about 20% of people after rapidly going to 2,500 m and 40% after going to 3,000 m: https://en.wikipedia.org/wiki/Altitude_sickness\n- The death zone is generally considered to start at 8,000 m; an extended stay there without breathing apparatus leads to deterioration; oxygen stays about 20.9% of the air while its partial pressure at Everest's summit is less than a third of sea level: https://en.wikipedia.org/wiki/Death_zone\n- At Everest's summit the average winter temperature is −36 °C and the average summer temperature −19 °C: https://en.wikipedia.org/wiki/Effects_of_high_altitude_on_humans\n\nSound effects:\nMusic: original, made for this channel.\n\nImages (Wikimedia Commons):\n- Mount Everest, from the air: Mount_Everest_as_seen_from_Drukair2.jpg: shrimpo1967 derivat · CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg\n- Everest's summit, 16 May 2007: 김홍빈(산악인) · CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%EC%97%90%EB%B2%A0%EB%A0%88%EC%8A%A4%ED%8A%B8_%EC%A0%95%EC%83%81_2007%EB%85%84_5%EC%9B%94_16%EC%9D%BC_%EB%93%B1%EC%A0%95.jpg\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "mount everest",
+      "altitude sickness",
+      "death zone",
+      "oxygen",
+      "mountains",
+      "earth science",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "SCHEDULED",
+    "scheduled_at": "2026-12-02T16:00:00Z",
+    "created_at": 1796147349.826539,
+    "title_used": "What if you climbed Mount Everest in one minute?",
+    "video_id": "kGi75Az4CjE",
+    "youtube_url": "https://youtube.com/shorts/kGi75Az4CjE",
+    "updated_at": 1796147353.8459148
   }
 }
