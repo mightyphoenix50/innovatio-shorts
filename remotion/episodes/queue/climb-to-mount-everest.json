@@ -1,0 +1,348 @@
+{
+  "template": "Fall",
+  "direction": "up",
+  "pressureUnit": "percent",
+  "title": "What if you climbed Everest in one minute?",
+  "fps": 30,
+  "hook": {
+    "banner": "What if you climbed Everest in a minute?",
+    "flash": "STILL 21% OXYGEN",
+    "previewLine": 7
+  },
+  "keyframes": [
+    [
+      0,
+      0
+    ],
+    [
+      2.6,
+      0
+    ],
+    [
+      5.5,
+      1500
+    ],
+    [
+      9.5,
+      2000
+    ],
+    [
+      11.5,
+      2500
+    ],
+    [
+      15.5,
+      2700
+    ],
+    [
+      17.5,
+      3000
+    ],
+    [
+      21.5,
+      4000
+    ],
+    [
+      23.5,
+      8000
+    ],
+    [
+      27.5,
+      8200
+    ],
+    [
+      29.5,
+      8849
+    ],
+    [
+      52,
+      8849
+    ]
+  ],
+  "maxDepth": 8849,
+  "fallAt": 2.6,
+  "visualScale": [
+    [
+      0,
+      0
+    ],
+    [
+      2500,
+      800
+    ],
+    [
+      3000,
+      1100
+    ],
+    [
+      8000,
+      2600
+    ],
+    [
+      8849,
+      3000
+    ],
+    [
+      12000,
+      3800
+    ]
+  ],
+  "layers": [
+    {
+      "from": 0,
+      "to": 11000,
+      "name": "Troposphere",
+      "colourTop": "#F2B896",
+      "colourBottom": "#A9C3DD",
+      "texture": "cloud"
+    },
+    {
+      "from": 11000,
+      "to": 50000,
+      "name": "Stratosphere",
+      "colourTop": "#A9C3DD",
+      "colourBottom": "#6474A8",
+      "texture": "ozone"
+    }
+  ],
+  "landmarks": [
+    {
+      "depth": 2500,
+      "kind": "boundary",
+      "label": "Altitude sickness begins",
+      "side": "left"
+    },
+    {
+      "depth": 8000,
+      "kind": "boundary",
+      "label": "Death zone · 8,000 m",
+      "side": "right"
+    },
+    {
+      "depth": 8849,
+      "kind": "mountain",
+      "label": "Everest summit · 8,849 m",
+      "side": "left"
+    }
+  ],
+  "temperature": [
+    [
+      0,
+      25
+    ],
+    [
+      2500,
+      10
+    ],
+    [
+      5000,
+      -5
+    ],
+    [
+      8849,
+      -36
+    ]
+  ],
+  "pressure": [
+    [
+      0,
+      100
+    ],
+    [
+      2500,
+      74
+    ],
+    [
+      3000,
+      70
+    ],
+    [
+      8000,
+      35
+    ],
+    [
+      8849,
+      33
+    ]
+  ],
+  "narration": [
+    {
+      "from": 0,
+      "to": 3.5,
+      "heading": "One minute up",
+      "text": "You're shooting from sea level to the top of Everest in one minute. Hold your breath."
+    },
+    {
+      "from": 3.5,
+      "to": 9.5,
+      "heading": "Mount Everest",
+      "text": "This is Mount Everest, eight thousand eight hundred and forty-nine metres high, the tallest mountain above sea level.",
+      "source": "Mount Everest, Wikipedia",
+      "show": {
+        "file": "File:Mount Everest as seen from Drukair2 PLW edit.jpg",
+        "caption": "Mount Everest, from the air"
+      }
+    },
+    {
+      "from": 9.5,
+      "to": 15.5,
+      "heading": "2,500 m",
+      "text": "Two and a half kilometres up, altitude sickness can start. Headaches, dizziness, vomiting.",
+      "source": "Altitude sickness, Wikipedia",
+      "beats": [
+        {
+          "word": "sickness",
+          "kind": "warning",
+          "value": "ALTITUDE SICKNESS"
+        }
+      ]
+    },
+    {
+      "from": 15.5,
+      "to": 21.5,
+      "heading": "3,000 m",
+      "text": "By three thousand metres, about four in ten people who rush up here get sick.",
+      "source": "Altitude sickness, Wikipedia",
+      "beats": [
+        {
+          "word": "four",
+          "kind": "stat",
+          "value": "40%",
+          "label": "get altitude sickness"
+        }
+      ]
+    },
+    {
+      "from": 21.5,
+      "to": 27.5,
+      "heading": "Death zone",
+      "text": "Eight thousand metres: the death zone. Stay too long here without extra oxygen, and your body starts to fail.",
+      "source": "Death zone, Wikipedia",
+      "beats": [
+        {
+          "word": "death",
+          "kind": "stamp",
+          "value": "DEATH ZONE"
+        }
+      ]
+    },
+    {
+      "from": 27.5,
+      "to": 33.5,
+      "heading": "The summit",
+      "text": "The summit. Each breath brings you only about a third of the oxygen it would at sea level.",
+      "source": "Death zone, Wikipedia",
+      "show": {
+        "file": "File:에베레스트 정상 2007년 5월 16일 등정.jpg",
+        "caption": "Everest's summit, 16 May 2007"
+      }
+    },
+    {
+      "from": 33.5,
+      "to": 39.5,
+      "heading": "Frozen",
+      "text": "In winter it averages minus thirty-six degrees up here. Even summer averages minus nineteen.",
+      "source": "Effects of high altitude on humans, Wikipedia",
+      "beats": [
+        {
+          "word": "thirty-six",
+          "kind": "stat",
+          "value": "−36 °C",
+          "label": "average winter temperature"
+        }
+      ]
+    },
+    {
+      "from": 39.5,
+      "to": 46,
+      "heading": "The twist",
+      "text": "The twist? The air up here is still about twenty-one percent oxygen, just like at sea level. There's simply much less air.",
+      "source": "Death zone, Wikipedia",
+      "beats": [
+        {
+          "word": "twenty-one",
+          "kind": "stamp",
+          "value": "STILL 21% OXYGEN"
+        }
+      ]
+    },
+    {
+      "from": 46,
+      "to": 52,
+      "heading": "First to stand here",
+      "text": "Edmund Hillary and Tenzing Norgay first stood here in 1953. Would you rather climb it, or fly up?",
+      "source": "Mount Everest, Wikipedia"
+    }
+  ],
+  "diagramAt": 46,
+  "diagram": {
+    "kind": "atmosphere",
+    "start": "The air, to scale",
+    "end": "Everest summit · 8,849 m",
+    "timer": "Oxygen per breath: ⅓",
+    "speed": "Winter: −36 °C"
+  },
+  "sfx": [
+    {
+      "need": "whoosh",
+      "at": "fallAt",
+      "align": "attack"
+    },
+    {
+      "need": "fall_wind",
+      "at": 4,
+      "align": "attack"
+    },
+    {
+      "need": "whoosh",
+      "at": 21.7,
+      "align": "peak"
+    },
+    {
+      "need": "whoosh",
+      "at": "diagramAt",
+      "align": "peak"
+    }
+  ],
+  "skit": {
+    "text": "Thin air? Don't worry. I don't breathe. I just overheat.",
+    "mood": "smug",
+    "action": "*fan whirs*"
+  },
+  "series": "What if…",
+  "youtube": {
+    "titles": [
+      "What if you climbed Mount Everest in one minute?",
+      "What happens to your body on the way up Everest"
+    ],
+    "description": "Rise from sea level to the summit of Everest in a minute, past where altitude sickness begins and into the death zone, and find out why the air still holds the same share of oxygen.",
+    "tags": [
+      "mount everest",
+      "altitude sickness",
+      "death zone",
+      "oxygen",
+      "mountains",
+      "earth science",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Mount Everest is 8,848.86 m high, the highest mountain above sea level; Tenzing Norgay and Edmund Hillary made the first documented ascent in 1953",
+      "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+    },
+    {
+      "claim": "Altitude sickness typically occurs above 2,500 m, with headaches, vomiting and dizziness; it affects about 20% of people after rapidly going to 2,500 m and 40% after going to 3,000 m",
+      "url": "https://en.wikipedia.org/wiki/Altitude_sickness"
+    },
+    {
+      "claim": "The death zone is generally considered to start at 8,000 m; an extended stay there without breathing apparatus leads to deterioration; oxygen stays about 20.9% of the air while its partial pressure at Everest's summit is less than a third of sea level",
+      "url": "https://en.wikipedia.org/wiki/Death_zone"
+    },
+    {
+      "claim": "At Everest's summit the average winter temperature is −36 °C and the average summer temperature −19 °C",
+      "url": "https://en.wikipedia.org/wiki/Effects_of_high_altitude_on_humans"
+    }
+  ],
+  "seed": "climb-to-mount-everest"
+}

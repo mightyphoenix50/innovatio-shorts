@@ -315,7 +315,8 @@
       "title": "What if you climbed Everest in one minute?",
       "format": "Fall-up",
       "angle": "Rise from sea level to the summit as the air thins and temperatures drop; the twist is how little oxygen is left at the top.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-12-01"
     },
     {
       "slug": "magnetic-sense",
