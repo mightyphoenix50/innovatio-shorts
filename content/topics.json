@@ -323,7 +323,8 @@
       "title": "What if you could feel Earth's magnetic field?",
       "format": "Story",
       "angle": "Turtles and birds navigate by Earth's magnetic field; the twist is how far some animals travel using it.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-12-02"
     },
     {
       "slug": "biggest-moons-of-saturn",
