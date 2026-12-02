@@ -1251,5 +1251,31 @@
     "video_id": "kGi75Az4CjE",
     "youtube_url": "https://youtube.com/shorts/kGi75Az4CjE",
     "updated_at": 1796147353.8459148
+  },
+  "auto-magnetic-sense-1796233597": {
+    "episode": "magnetic-sense",
+    "video_path": "output/drafts/magnetic-sense.mp4",
+    "titles": [
+      "What if you could feel Earth's magnetic field?",
+      "Robins and sea turtles can sense Earth's magnetism"
+    ],
+    "description": "How robins sense Earth's magnetic field through their eyes, how loggerhead turtles use it as a compass and a map, and how far one turtle swam using it.\n\nSources:\n- Earth's surface field ranged about 30,000 to 60,000 nT (0.30–0.60 G) in a 2019 survey; a strong refrigerator magnet has a field of about 10,000 μT (100 G): https://en.wikipedia.org/wiki/Earth%27s_magnetic_field\n- The European robin's magnetic compass uses vision-based magnetoreception, affected by the light entering the bird's eye; the mechanism involves electron spins in cryptochrome in the eyes: https://en.wikipedia.org/wiki/European_robin\n- Migratory birds use a cryptochrome protein in the eye (radical pair mechanism); very weak radio-frequency interference prevents migratory robins from orienting correctly; loggerhead and green turtles can use the field as a map because its parameters vary with location; magnetoreception guides loggerhead hatchlings to the sea; there is not yet a consensus on whether humans can sense magnetic fields: https://en.wikipedia.org/wiki/Magnetoreception\n- Magnetite in loggerheads' brains lets them perceive Earth's magnetic field for navigation; females nest on or near the beach where they hatched; in 1996 the loggerhead Adelita made the 14,500 km trip from Mexico across the Pacific: https://en.wikipedia.org/wiki/Loggerhead_sea_turtle\n\nSound effects:\nMusic: original, made for this channel.\n\nImages (Wikimedia Commons):\n- European robin: Francis C. Franklin · CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg\n- Loggerhead sea turtle: ukanda · CC BY 2.0, https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg\n- Loggerhead hatchling: W. Gareth Rasberry · CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Loggerhead_Sea_Turtle_Hatchling.jpg\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "magnetoreception",
+      "earth's magnetic field",
+      "sea turtles",
+      "robins",
+      "animal senses",
+      "animal navigation",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "SCHEDULED",
+    "scheduled_at": "2026-12-03T16:00:00Z",
+    "created_at": 1796233597.8610198,
+    "title_used": "What if you could feel Earth's magnetic field?",
+    "video_id": "Uva9d5LTV1Y",
+    "youtube_url": "https://youtube.com/shorts/Uva9d5LTV1Y",
+    "updated_at": 1796233601.8419938
   }
 }
