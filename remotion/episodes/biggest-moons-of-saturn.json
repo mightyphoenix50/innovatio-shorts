@@ -1,0 +1,1315 @@
+{
+  "template": "Scale",
+  "title": "How big are Saturn's moons?",
+  "fps": 30,
+  "objects": [
+    {
+      "line": 0,
+      "name": "Enceladus",
+      "value": "504 km",
+      "caption": "WIDE",
+      "kind": "ice",
+      "radiusKm": 252.04
+    },
+    {
+      "line": 2,
+      "name": "Tethys",
+      "value": "1,062 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 531.0
+    },
+    {
+      "line": 4,
+      "name": "Rhea",
+      "value": "1,528 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 764
+    },
+    {
+      "line": 5,
+      "name": "The Moon",
+      "value": "3,475 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 1737.4
+    },
+    {
+      "line": 6,
+      "name": "Titan",
+      "value": "5,150 km",
+      "caption": "WIDE",
+      "kind": "gas",
+      "radiusKm": 2574.8,
+      "colours": [
+        "#F2C27A",
+        "#E0A04E",
+        "#C47F38"
+      ],
+      "glow": "#E8A23C"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0.0,
+      "to": 4.83,
+      "heading": "293 moons",
+      "text": "You could count two hundred and ninety-three moons around Saturn. Let's line up the biggest.",
+      "source": "Wikipedia: Moons of Saturn",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.26,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 0.29,
+          "end": 0.35,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 0.43,
+          "end": 0.55,
+          "char": 10,
+          "len": 5
+        },
+        {
+          "start": 0.69,
+          "end": 0.81,
+          "char": 16,
+          "len": 3
+        },
+        {
+          "start": 0.81,
+          "end": 1.11,
+          "char": 20,
+          "len": 7
+        },
+        {
+          "start": 1.11,
+          "end": 1.23,
+          "char": 28,
+          "len": 3
+        },
+        {
+          "start": 1.63,
+          "end": 1.75,
+          "char": 32,
+          "len": 12
+        },
+        {
+          "start": 1.75,
+          "end": 1.99,
+          "char": 45,
+          "len": 5
+        },
+        {
+          "start": 1.99,
+          "end": 2.31,
+          "char": 51,
+          "len": 6
+        },
+        {
+          "start": 2.31,
+          "end": 2.63,
+          "char": 58,
+          "len": 6
+        },
+        {
+          "start": 3.35,
+          "end": 3.55,
+          "char": 66,
+          "len": 5
+        },
+        {
+          "start": 3.55,
+          "end": 3.75,
+          "char": 72,
+          "len": 4
+        },
+        {
+          "start": 3.75,
+          "end": 3.89,
+          "char": 77,
+          "len": 2
+        },
+        {
+          "start": 3.89,
+          "end": 3.99,
+          "char": 80,
+          "len": 3
+        },
+        {
+          "start": 3.99,
+          "end": 4.23,
+          "char": 84,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 4.83,
+      "to": 12.56,
+      "heading": "Enceladus",
+      "text": "Meet Enceladus, about five hundred kilometres wide, and covered in fresh snow. It's one of the most reflective worlds we know.",
+      "source": "Wikipedia: Enceladus",
+      "show": {
+        "file": "File:PIA17202 - Approaching Enceladus.jpg",
+        "caption": "Enceladus, seen by Cassini",
+        "src": "images/biggest-moons-of-saturn/1.jpg",
+        "credit": "National Aeronautics and Space Administration (NASA) / Jet P · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg"
+      },
+      "words": [
+        {
+          "start": 5.04,
+          "end": 5.22,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 5.29,
+          "end": 5.98,
+          "char": 5,
+          "len": 9
+        },
+        {
+          "start": 6.29,
+          "end": 6.38,
+          "char": 16,
+          "len": 5
+        },
+        {
+          "start": 6.66,
+          "end": 6.78,
+          "char": 22,
+          "len": 4
+        },
+        {
+          "start": 6.78,
+          "end": 7.1,
+          "char": 27,
+          "len": 7
+        },
+        {
+          "start": 7.1,
+          "end": 7.28,
+          "char": 35,
+          "len": 10
+        },
+        {
+          "start": 7.28,
+          "end": 7.8,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 8.26,
+          "end": 8.31,
+          "char": 52,
+          "len": 3
+        },
+        {
+          "start": 8.42,
+          "end": 8.58,
+          "char": 56,
+          "len": 7
+        },
+        {
+          "start": 8.58,
+          "end": 8.78,
+          "char": 64,
+          "len": 2
+        },
+        {
+          "start": 8.87,
+          "end": 8.98,
+          "char": 67,
+          "len": 5
+        },
+        {
+          "start": 8.98,
+          "end": 9.32,
+          "char": 73,
+          "len": 4
+        },
+        {
+          "start": 9.94,
+          "end": 10.06,
+          "char": 79,
+          "len": 4
+        },
+        {
+          "start": 10.06,
+          "end": 10.18,
+          "char": 84,
+          "len": 3
+        },
+        {
+          "start": 10.18,
+          "end": 10.28,
+          "char": 88,
+          "len": 2
+        },
+        {
+          "start": 10.28,
+          "end": 10.38,
+          "char": 91,
+          "len": 3
+        },
+        {
+          "start": 10.38,
+          "end": 10.56,
+          "char": 95,
+          "len": 4
+        },
+        {
+          "start": 10.7,
+          "end": 11.1,
+          "char": 100,
+          "len": 10
+        },
+        {
+          "start": 11.13,
+          "end": 11.4,
+          "char": 111,
+          "len": 6
+        },
+        {
+          "start": 11.4,
+          "end": 11.72,
+          "char": 118,
+          "len": 2
+        },
+        {
+          "start": 11.72,
+          "end": 11.96,
+          "char": 121,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 12.56,
+      "to": 18.24,
+      "heading": "Tethys",
+      "text": "Tethys is twice as wide, and it's so light that it must be made almost entirely of water ice.",
+      "source": "Wikipedia: Tethys (moon)",
+      "beats": [
+        {
+          "word": "ice",
+          "kind": "stamp",
+          "value": "ALMOST ALL ICE"
+        }
+      ],
+      "words": [
+        {
+          "start": 12.77,
+          "end": 13.14,
+          "char": 0,
+          "len": 6
+        },
+        {
+          "start": 13.14,
+          "end": 13.3,
+          "char": 7,
+          "len": 2
+        },
+        {
+          "start": 13.42,
+          "end": 13.48,
+          "char": 10,
+          "len": 5
+        },
+        {
+          "start": 13.5,
+          "end": 13.76,
+          "char": 16,
+          "len": 2
+        },
+        {
+          "start": 13.76,
+          "end": 13.94,
+          "char": 19,
+          "len": 4
+        },
+        {
+          "start": 14.36,
+          "end": 14.42,
+          "char": 25,
+          "len": 3
+        },
+        {
+          "start": 14.42,
+          "end": 14.56,
+          "char": 29,
+          "len": 4
+        },
+        {
+          "start": 14.56,
+          "end": 14.76,
+          "char": 34,
+          "len": 2
+        },
+        {
+          "start": 14.76,
+          "end": 15.04,
+          "char": 37,
+          "len": 5
+        },
+        {
+          "start": 15.25,
+          "end": 15.42,
+          "char": 43,
+          "len": 4
+        },
+        {
+          "start": 15.42,
+          "end": 15.52,
+          "char": 48,
+          "len": 2
+        },
+        {
+          "start": 15.55,
+          "end": 15.68,
+          "char": 51,
+          "len": 4
+        },
+        {
+          "start": 15.82,
+          "end": 15.88,
+          "char": 56,
+          "len": 2
+        },
+        {
+          "start": 15.88,
+          "end": 16.06,
+          "char": 59,
+          "len": 4
+        },
+        {
+          "start": 16.24,
+          "end": 16.46,
+          "char": 64,
+          "len": 6
+        },
+        {
+          "start": 16.73,
+          "end": 16.84,
+          "char": 71,
+          "len": 8
+        },
+        {
+          "start": 16.84,
+          "end": 17.22,
+          "char": 80,
+          "len": 2
+        },
+        {
+          "start": 17.22,
+          "end": 17.36,
+          "char": 83,
+          "len": 5
+        },
+        {
+          "start": 17.36,
+          "end": 17.64,
+          "char": 89,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "from": 18.24,
+      "to": 22.5,
+      "heading": "Big crater",
+      "text": "Its biggest crater, Odysseus, is about four hundred kilometres across.",
+      "source": "Wikipedia: Tethys (moon)",
+      "show": {
+        "file": "File:Global view of Tethys from Cassini.jpg",
+        "caption": "Tethys, seen by Cassini",
+        "src": "images/biggest-moons-of-saturn/3.jpg",
+        "credit": "NASA / JPL-Caltech / SSI / Gordan Ugarkovic · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Global_view_of_Tethys_from_Cassini.jpg"
+      },
+      "words": [
+        {
+          "start": 18.45,
+          "end": 18.56,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 18.65,
+          "end": 18.82,
+          "char": 4,
+          "len": 7
+        },
+        {
+          "start": 19.0,
+          "end": 19.12,
+          "char": 12,
+          "len": 6
+        },
+        {
+          "start": 19.63,
+          "end": 19.98,
+          "char": 20,
+          "len": 8
+        },
+        {
+          "start": 20.14,
+          "end": 20.28,
+          "char": 30,
+          "len": 2
+        },
+        {
+          "start": 20.28,
+          "end": 20.48,
+          "char": 33,
+          "len": 5
+        },
+        {
+          "start": 20.73,
+          "end": 20.8,
+          "char": 39,
+          "len": 4
+        },
+        {
+          "start": 20.8,
+          "end": 21.16,
+          "char": 44,
+          "len": 7
+        },
+        {
+          "start": 21.26,
+          "end": 21.36,
+          "char": 52,
+          "len": 10
+        },
+        {
+          "start": 21.82,
+          "end": 21.9,
+          "char": 63,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 22.5,
+      "to": 27.61,
+      "heading": "Rhea",
+      "text": "Rhea is Saturn's second-largest moon, and the ninth-largest moon in the whole Solar System.",
+      "source": "Wikipedia: Rhea (moon)",
+      "beats": [
+        {
+          "word": "second-largest",
+          "kind": "stamp",
+          "value": "SATURN'S NO. 2"
+        }
+      ],
+      "words": [
+        {
+          "start": 22.71,
+          "end": 22.95,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 22.95,
+          "end": 23.19,
+          "char": 5,
+          "len": 2
+        },
+        {
+          "start": 23.19,
+          "end": 23.63,
+          "char": 8,
+          "len": 8
+        },
+        {
+          "start": 23.87,
+          "end": 24.15,
+          "char": 17,
+          "len": 14
+        },
+        {
+          "start": 24.15,
+          "end": 24.43,
+          "char": 32,
+          "len": 4
+        },
+        {
+          "start": 24.85,
+          "end": 24.91,
+          "char": 38,
+          "len": 3
+        },
+        {
+          "start": 24.91,
+          "end": 25.01,
+          "char": 42,
+          "len": 3
+        },
+        {
+          "start": 25.01,
+          "end": 25.57,
+          "char": 46,
+          "len": 13
+        },
+        {
+          "start": 25.78,
+          "end": 25.85,
+          "char": 60,
+          "len": 4
+        },
+        {
+          "start": 25.85,
+          "end": 26.11,
+          "char": 65,
+          "len": 2
+        },
+        {
+          "start": 26.11,
+          "end": 26.23,
+          "char": 68,
+          "len": 3
+        },
+        {
+          "start": 26.23,
+          "end": 26.39,
+          "char": 72,
+          "len": 5
+        },
+        {
+          "start": 26.39,
+          "end": 26.71,
+          "char": 78,
+          "len": 5
+        },
+        {
+          "start": 26.71,
+          "end": 27.01,
+          "char": 84,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 27.61,
+      "to": 32.74,
+      "heading": "Our Moon",
+      "text": "For scale, our own Moon would come next, about three and a half thousand kilometres wide.",
+      "source": "Wikipedia: Moon",
+      "beats": [
+        {
+          "word": "Moon",
+          "kind": "compare",
+          "compare": {
+            "name": "Rhea",
+            "value": 1528,
+            "icon": "moon",
+            "subject": "Our Moon",
+            "subjectValue": 3475,
+            "unit": "km wide",
+            "note": "More than twice as wide"
+          }
+        }
+      ],
+      "words": [
+        {
+          "start": 27.82,
+          "end": 27.9,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 28.06,
+          "end": 28.12,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 28.61,
+          "end": 28.74,
+          "char": 11,
+          "len": 3
+        },
+        {
+          "start": 28.88,
+          "end": 28.98,
+          "char": 15,
+          "len": 3
+        },
+        {
+          "start": 28.98,
+          "end": 29.18,
+          "char": 19,
+          "len": 4
+        },
+        {
+          "start": 29.18,
+          "end": 29.4,
+          "char": 24,
+          "len": 5
+        },
+        {
+          "start": 29.46,
+          "end": 29.54,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 29.54,
+          "end": 29.8,
+          "char": 35,
+          "len": 4
+        },
+        {
+          "start": 30.22,
+          "end": 30.38,
+          "char": 41,
+          "len": 5
+        },
+        {
+          "start": 30.55,
+          "end": 30.68,
+          "char": 47,
+          "len": 5
+        },
+        {
+          "start": 30.68,
+          "end": 30.8,
+          "char": 53,
+          "len": 3
+        },
+        {
+          "start": 30.8,
+          "end": 30.85,
+          "char": 57,
+          "len": 1
+        },
+        {
+          "start": 30.85,
+          "end": 31.02,
+          "char": 59,
+          "len": 4
+        },
+        {
+          "start": 31.17,
+          "end": 31.44,
+          "char": 64,
+          "len": 8
+        },
+        {
+          "start": 31.44,
+          "end": 31.62,
+          "char": 73,
+          "len": 10
+        },
+        {
+          "start": 31.62,
+          "end": 32.14,
+          "char": 84,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 32.74,
+      "to": 36.83,
+      "heading": "Titan",
+      "text": "And then there's Titan. It's six percent wider than the planet Mercury.",
+      "source": "Wikipedia: Titan (moon)",
+      "beats": [
+        {
+          "word": "Mercury",
+          "kind": "stat",
+          "value": "+6%",
+          "label": "wider than Mercury"
+        }
+      ],
+      "words": [
+        {
+          "start": 32.95,
+          "end": 33.01,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 33.01,
+          "end": 33.19,
+          "char": 4,
+          "len": 4
+        },
+        {
+          "start": 33.19,
+          "end": 33.51,
+          "char": 9,
+          "len": 7
+        },
+        {
+          "start": 33.59,
+          "end": 33.69,
+          "char": 17,
+          "len": 5
+        },
+        {
+          "start": 34.48,
+          "end": 34.55,
+          "char": 24,
+          "len": 4
+        },
+        {
+          "start": 34.55,
+          "end": 34.73,
+          "char": 29,
+          "len": 3
+        },
+        {
+          "start": 34.78,
+          "end": 35.09,
+          "char": 33,
+          "len": 7
+        },
+        {
+          "start": 35.09,
+          "end": 35.35,
+          "char": 41,
+          "len": 5
+        },
+        {
+          "start": 35.35,
+          "end": 35.65,
+          "char": 47,
+          "len": 4
+        },
+        {
+          "start": 35.65,
+          "end": 35.73,
+          "char": 52,
+          "len": 3
+        },
+        {
+          "start": 35.81,
+          "end": 36.01,
+          "char": 56,
+          "len": 6
+        },
+        {
+          "start": 36.14,
+          "end": 36.23,
+          "char": 63,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 36.83,
+      "to": 41.82,
+      "heading": "Orange haze",
+      "text": "Its thick orange haze absorbs about ninety percent of the sunlight before it reaches the ground.",
+      "source": "Wikipedia: Titan (moon)",
+      "show": {
+        "file": "File:Titan in true color by Kevin M. Gill.jpg",
+        "caption": "Titan's orange haze",
+        "src": "images/biggest-moons-of-saturn/7.jpg",
+        "credit": "NASA/JPL-Caltech/SSI/Kevin M. Gill · CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg"
+      },
+      "words": [
+        {
+          "start": 37.04,
+          "end": 37.12,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 37.28,
+          "end": 37.34,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 37.42,
+          "end": 37.66,
+          "char": 10,
+          "len": 6
+        },
+        {
+          "start": 37.66,
+          "end": 37.98,
+          "char": 17,
+          "len": 4
+        },
+        {
+          "start": 38.23,
+          "end": 38.36,
+          "char": 22,
+          "len": 7
+        },
+        {
+          "start": 38.36,
+          "end": 38.76,
+          "char": 30,
+          "len": 5
+        },
+        {
+          "start": 38.76,
+          "end": 39.087,
+          "char": 36,
+          "len": 6
+        },
+        {
+          "start": 39.287,
+          "end": 39.46,
+          "char": 43,
+          "len": 7
+        },
+        {
+          "start": 39.46,
+          "end": 39.56,
+          "char": 51,
+          "len": 2
+        },
+        {
+          "start": 39.56,
+          "end": 39.66,
+          "char": 54,
+          "len": 3
+        },
+        {
+          "start": 39.66,
+          "end": 39.94,
+          "char": 58,
+          "len": 8
+        },
+        {
+          "start": 40.21,
+          "end": 40.42,
+          "char": 67,
+          "len": 6
+        },
+        {
+          "start": 40.42,
+          "end": 40.62,
+          "char": 74,
+          "len": 2
+        },
+        {
+          "start": 40.64,
+          "end": 40.88,
+          "char": 77,
+          "len": 7
+        },
+        {
+          "start": 40.88,
+          "end": 41.02,
+          "char": 85,
+          "len": 3
+        },
+        {
+          "start": 41.02,
+          "end": 41.22,
+          "char": 89,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 41.82,
+      "to": 49.43,
+      "heading": "The twist",
+      "text": "The twist? Tiny Enceladus has geysers. They blast about two hundred kilograms of water and ice into space every second.",
+      "source": "Wikipedia: Enceladus",
+      "show": {
+        "file": "File:Enceladus geysers June 2009.jpg",
+        "caption": "Enceladus's geysers, from Cassini",
+        "src": "images/biggest-moons-of-saturn/8.jpg",
+        "credit": "NASA/JPL/SSI · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Enceladus_geysers_June_2009.jpg"
+      },
+      "words": [
+        {
+          "start": 42.03,
+          "end": 42.09,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 42.17,
+          "end": 42.31,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 42.78,
+          "end": 43.07,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 43.07,
+          "end": 43.79,
+          "char": 16,
+          "len": 9
+        },
+        {
+          "start": 43.79,
+          "end": 43.99,
+          "char": 26,
+          "len": 3
+        },
+        {
+          "start": 44.12,
+          "end": 44.45,
+          "char": 30,
+          "len": 7
+        },
+        {
+          "start": 44.95,
+          "end": 45.05,
+          "char": 39,
+          "len": 4
+        },
+        {
+          "start": 45.19,
+          "end": 45.25,
+          "char": 44,
+          "len": 5
+        },
+        {
+          "start": 45.25,
+          "end": 45.61,
+          "char": 50,
+          "len": 5
+        },
+        {
+          "start": 45.61,
+          "end": 45.73,
+          "char": 56,
+          "len": 3
+        },
+        {
+          "start": 45.83,
+          "end": 45.97,
+          "char": 60,
+          "len": 7
+        },
+        {
+          "start": 46.35,
+          "end": 46.43,
+          "char": 68,
+          "len": 9
+        },
+        {
+          "start": 46.43,
+          "end": 46.91,
+          "char": 78,
+          "len": 2
+        },
+        {
+          "start": 46.91,
+          "end": 47.15,
+          "char": 81,
+          "len": 5
+        },
+        {
+          "start": 47.15,
+          "end": 47.31,
+          "char": 87,
+          "len": 3
+        },
+        {
+          "start": 47.44,
+          "end": 47.55,
+          "char": 91,
+          "len": 3
+        },
+        {
+          "start": 47.55,
+          "end": 47.81,
+          "char": 95,
+          "len": 4
+        },
+        {
+          "start": 48.02,
+          "end": 48.11,
+          "char": 100,
+          "len": 5
+        },
+        {
+          "start": 48.33,
+          "end": 48.45,
+          "char": 106,
+          "len": 5
+        },
+        {
+          "start": 48.45,
+          "end": 48.83,
+          "char": 112,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 49.43,
+      "to": 56.26,
+      "heading": "A moon makes a ring",
+      "text": "Some falls back as snow. The rest feeds one of Saturn's rings. Which moon would you visit first?",
+      "source": "Wikipedia: Enceladus",
+      "beats": [
+        {
+          "word": "rings",
+          "kind": "stamp",
+          "value": "IT FEEDS A RING"
+        }
+      ],
+      "words": [
+        {
+          "start": 49.64,
+          "end": 49.84,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 50.0,
+          "end": 50.06,
+          "char": 5,
+          "len": 5
+        },
+        {
+          "start": 50.25,
+          "end": 50.32,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 50.32,
+          "end": 50.48,
+          "char": 16,
+          "len": 2
+        },
+        {
+          "start": 50.48,
+          "end": 50.68,
+          "char": 19,
+          "len": 4
+        },
+        {
+          "start": 51.14,
+          "end": 51.19,
+          "char": 25,
+          "len": 3
+        },
+        {
+          "start": 51.19,
+          "end": 51.36,
+          "char": 29,
+          "len": 4
+        },
+        {
+          "start": 51.61,
+          "end": 51.7,
+          "char": 34,
+          "len": 5
+        },
+        {
+          "start": 51.7,
+          "end": 51.98,
+          "char": 40,
+          "len": 3
+        },
+        {
+          "start": 51.98,
+          "end": 52.08,
+          "char": 44,
+          "len": 2
+        },
+        {
+          "start": 52.08,
+          "end": 52.52,
+          "char": 47,
+          "len": 8
+        },
+        {
+          "start": 52.52,
+          "end": 52.64,
+          "char": 56,
+          "len": 5
+        },
+        {
+          "start": 53.38,
+          "end": 53.48,
+          "char": 63,
+          "len": 5
+        },
+        {
+          "start": 53.51,
+          "end": 53.66,
+          "char": 69,
+          "len": 4
+        },
+        {
+          "start": 53.66,
+          "end": 53.88,
+          "char": 74,
+          "len": 5
+        },
+        {
+          "start": 53.88,
+          "end": 54.02,
+          "char": 80,
+          "len": 3
+        },
+        {
+          "start": 54.02,
+          "end": 54.2,
+          "char": 84,
+          "len": 5
+        },
+        {
+          "start": 54.2,
+          "end": 54.46,
+          "char": 90,
+          "len": 5
+        }
+      ]
+    }
+  ],
+  "hook": {
+    "banner": "How big are Saturn's moons?",
+    "flash": "200 KG A SECOND",
+    "previewLine": 8
+  },
+  "skit": {
+    "text": "Two hundred kilos of water a second? My cooling fan is jealous.",
+    "mood": "gasp",
+    "action": "*fan whirs*",
+    "from": 56.26,
+    "to": 62.71,
+    "words": [
+      {
+        "start": 56.82,
+        "end": 56.96,
+        "char": 0,
+        "len": 3
+      },
+      {
+        "start": 56.96,
+        "end": 57.42,
+        "char": 4,
+        "len": 7
+      },
+      {
+        "start": 57.62,
+        "end": 58.08,
+        "char": 12,
+        "len": 5
+      },
+      {
+        "start": 58.08,
+        "end": 58.24,
+        "char": 18,
+        "len": 2
+      },
+      {
+        "start": 58.42,
+        "end": 58.6,
+        "char": 21,
+        "len": 5
+      },
+      {
+        "start": 58.6,
+        "end": 58.88,
+        "char": 27,
+        "len": 1
+      },
+      {
+        "start": 59.19,
+        "end": 59.24,
+        "char": 29,
+        "len": 6
+      },
+      {
+        "start": 59.86,
+        "end": 59.94,
+        "char": 37,
+        "len": 2
+      },
+      {
+        "start": 60.09,
+        "end": 60.18,
+        "char": 40,
+        "len": 7
+      },
+      {
+        "start": 60.18,
+        "end": 60.64,
+        "char": 48,
+        "len": 3
+      },
+      {
+        "start": 60.78,
+        "end": 60.84,
+        "char": 52,
+        "len": 2
+      },
+      {
+        "start": 60.99,
+        "end": 61.16,
+        "char": 55,
+        "len": 7
+      }
+    ]
+  },
+  "series": "Planet scale",
+  "youtube": {
+    "titles": [
+      "What if Saturn's biggest moons were lined up?",
+      "Saturn's moons side by side at true scale"
+    ],
+    "description": "Enceladus, Tethys, Rhea, our Moon and Titan side by side at true scale, and why tiny Enceladus sprays water into space.",
+    "tags": [
+      "saturn",
+      "moons",
+      "titan",
+      "enceladus",
+      "solar system to scale",
+      "space",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Saturn has 293 moons with confirmed orbits as of June 2026",
+      "url": "https://en.wikipedia.org/wiki/Moons_of_Saturn"
+    },
+    {
+      "claim": "Enceladus's mean radius is 252.04 km; it is covered by fresh snow hundreds of metres thick, making it one of the most reflective bodies of the Solar System; south-polar jets shoot water vapour and ice into space, about 200 kg per second; some falls back as snow and the rest supplies most of the material of Saturn's E ring",
+      "url": "https://en.wikipedia.org/wiki/Enceladus"
+    },
+    {
+      "claim": "Tethys's mean radius is 531.0 km; its density indicates it is made of water ice with just a small fraction of rock; its largest crater, Odysseus, is about 400 km in diameter",
+      "url": "https://en.wikipedia.org/wiki/Tethys_(moon)"
+    },
+    {
+      "claim": "Rhea is the second-largest moon of Saturn and the ninth-largest moon in the Solar System, 1,528 km in diameter",
+      "url": "https://en.wikipedia.org/wiki/Rhea_(moon)"
+    },
+    {
+      "claim": "The Moon's mean radius is 1,737.4 km (about 3,475 km across)",
+      "url": "https://en.wikipedia.org/wiki/Moon"
+    },
+    {
+      "claim": "Titan's mean radius is 2,574.765 km; it is 6% larger than the planet Mercury; about 90% of sunlight is absorbed by the thick atmosphere before reaching the surface",
+      "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+    }
+  ],
+  "seed": "biggest-moons-of-saturn",
+  "voiceover": "audio/biggest-moons-of-saturn.mp3",
+  "music": "audio/biggest-moons-of-saturn_bed.mp3"
+}

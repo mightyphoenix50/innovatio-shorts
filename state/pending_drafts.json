@@ -1277,5 +1277,31 @@
     "video_id": "Uva9d5LTV1Y",
     "youtube_url": "https://youtube.com/shorts/Uva9d5LTV1Y",
     "updated_at": 1796233601.8419938
+  },
+  "auto-biggest-moons-of-saturn-1796320216": {
+    "episode": "biggest-moons-of-saturn",
+    "video_path": "output/drafts/biggest-moons-of-saturn.mp4",
+    "titles": [
+      "What if Saturn's biggest moons were lined up?",
+      "Saturn's moons side by side at true scale"
+    ],
+    "description": "Enceladus, Tethys, Rhea, our Moon and Titan side by side at true scale, and why tiny Enceladus sprays water into space.\n\nSources:\n- Saturn has 293 moons with confirmed orbits as of June 2026: https://en.wikipedia.org/wiki/Moons_of_Saturn\n- Enceladus's mean radius is 252.04 km; it is covered by fresh snow hundreds of metres thick, making it one of the most reflective bodies of the Solar System; south-polar jets shoot water vapour and ice into space, about 200 kg per second; some falls back as snow and the rest supplies most of the material of Saturn's E ring: https://en.wikipedia.org/wiki/Enceladus\n- Tethys's mean radius is 531.0 km; its density indicates it is made of water ice with just a small fraction of rock; its largest crater, Odysseus, is about 400 km in diameter: https://en.wikipedia.org/wiki/Tethys_(moon)\n- Rhea is the second-largest moon of Saturn and the ninth-largest moon in the Solar System, 1,528 km in diameter: https://en.wikipedia.org/wiki/Rhea_(moon)\n- The Moon's mean radius is 1,737.4 km (about 3,475 km across): https://en.wikipedia.org/wiki/Moon\n- Titan's mean radius is 2,574.765 km; it is 6% larger than the planet Mercury; about 90% of sunlight is absorbed by the thick atmosphere before reaching the surface: https://en.wikipedia.org/wiki/Titan_(moon)\n\nSound effects:\nMusic: original, made for this channel.\n\nImages (Wikimedia Commons):\n- Enceladus, seen by Cassini: National Aeronautics and Space Administration (NASA) / Jet P · Public domain, https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg\n- Tethys, seen by Cassini: NASA / JPL-Caltech / SSI / Gordan Ugarkovic · Public domain, https://commons.wikimedia.org/wiki/File:Global_view_of_Tethys_from_Cassini.jpg\n- Titan's orange haze: NASA/JPL-Caltech/SSI/Kevin M. Gill · CC BY 2.0, https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg\n- Enceladus's geysers, from Cassini: NASA/JPL/SSI · Public domain, https://commons.wikimedia.org/wiki/File:Enceladus_geysers_June_2009.jpg\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "saturn",
+      "moons",
+      "titan",
+      "enceladus",
+      "solar system to scale",
+      "space",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "SCHEDULED",
+    "scheduled_at": "2026-12-04T16:00:00Z",
+    "created_at": 1796320216.1332572,
+    "title_used": "What if Saturn's biggest moons were lined up?",
+    "video_id": "96TcfswsmUM",
+    "youtube_url": "https://youtube.com/shorts/96TcfswsmUM",
+    "updated_at": 1796320219.256762
   }
 }
