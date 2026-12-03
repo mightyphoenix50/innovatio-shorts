@@ -72,7 +72,7 @@ For local runs, copy `.env.example` to `.env` (git-ignored) with the same names.
 | Local-only optional | — | `GOOGLE_PROJECT_ID`, `OPENVERSE_TOKEN`, `SOUND_STYLE`, `AZURE_VOICE`, `AZURE_RATE`, `AZURE_SKIT_VOICE`, `EARSHOT_PYTHON` |
 
 Notes:
-- `tools/github_secrets.py` currently syncs only: Azure key/region, Telegram token/chat ID, Freesound, Google client ID/secret, YouTube refresh token. `GEMINI_API_KEY` and the `AZURE_HD_*` keys must be added by hand.
+- `tools/github_secrets.py` currently syncs only: Azure key/region, Telegram token/chat ID, Freesound, Google client ID/secret, ElevenLabs key (optional), YouTube refresh token. `GEMINI_API_KEY` and the `AZURE_HD_*` keys must be added by hand.
 - Never print secrets in workflow logs; `voice_ab.py` sends keys in headers only, so keep that pattern.
 - Git-ignored secret files: `.env`, `*.pickle`, `config/client_secret.json`, `config/auth_url.txt`.
 

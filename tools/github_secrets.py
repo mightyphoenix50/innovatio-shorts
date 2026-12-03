@@ -17,7 +17,8 @@ import sys
 REPO = "mightyphoenix50/innovatio-shorts"
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 NAMES = ["AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID",
-         "FREESOUND_API_KEY", "GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET"]
+         "FREESOUND_API_KEY", "GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "ELEVENLABS_API_KEY"]
+OPTIONAL = {"AZURE_SPEECH_REGION", "ELEVENLABS_API_KEY"}  # not reported as missing when blank
 
 
 def read_env() -> dict:
@@ -47,7 +48,7 @@ def main():
     env = read_env()
     secrets = {n: env.get(n, "") for n in NAMES}
     secrets["YOUTUBE_REFRESH_TOKEN"] = youtube_refresh_token()
-    missing = [n for n, v in secrets.items() if not v and n != "AZURE_SPEECH_REGION"]
+    missing = [n for n, v in secrets.items() if not v and n not in OPTIONAL]
     if missing:
         print("Missing from .env:", ", ".join(missing))
     if not secrets["AZURE_SPEECH_REGION"]:
