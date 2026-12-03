@@ -1,0 +1,239 @@
+{
+  "template": "Scale",
+  "title": "How big are Saturn's moons?",
+  "fps": 30,
+  "objects": [
+    {
+      "line": 0,
+      "name": "Enceladus",
+      "value": "504 km",
+      "caption": "WIDE",
+      "kind": "ice",
+      "radiusKm": 252.04
+    },
+    {
+      "line": 2,
+      "name": "Tethys",
+      "value": "1,062 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 531.0
+    },
+    {
+      "line": 4,
+      "name": "Rhea",
+      "value": "1,528 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 764
+    },
+    {
+      "line": 5,
+      "name": "The Moon",
+      "value": "3,475 km",
+      "caption": "WIDE",
+      "kind": "moon",
+      "radiusKm": 1737.4
+    },
+    {
+      "line": 6,
+      "name": "Titan",
+      "value": "5,150 km",
+      "caption": "WIDE",
+      "kind": "gas",
+      "radiusKm": 2574.8,
+      "colours": [
+        "#F2C27A",
+        "#E0A04E",
+        "#C47F38"
+      ],
+      "glow": "#E8A23C"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0.0,
+      "to": 4.0,
+      "heading": "293 moons",
+      "text": "You could count two hundred and ninety-three moons around Saturn. Let's line up the biggest.",
+      "source": "Wikipedia: Moons of Saturn"
+    },
+    {
+      "from": 4.0,
+      "to": 10.0,
+      "heading": "Enceladus",
+      "text": "Meet Enceladus, about five hundred kilometres wide, and covered in fresh snow. It's one of the most reflective worlds we know.",
+      "source": "Wikipedia: Enceladus",
+      "show": {
+        "file": "File:PIA17202 - Approaching Enceladus.jpg",
+        "caption": "Enceladus, seen by Cassini"
+      }
+    },
+    {
+      "from": 10.0,
+      "to": 16.0,
+      "heading": "Tethys",
+      "text": "Tethys is twice as wide, and it's so light that it must be made almost entirely of water ice.",
+      "source": "Wikipedia: Tethys (moon)",
+      "beats": [
+        {
+          "word": "ice",
+          "kind": "stamp",
+          "value": "ALMOST ALL ICE"
+        }
+      ]
+    },
+    {
+      "from": 16.0,
+      "to": 22.0,
+      "heading": "Big crater",
+      "text": "Its biggest crater, Odysseus, is about four hundred kilometres across.",
+      "source": "Wikipedia: Tethys (moon)",
+      "show": {
+        "file": "File:Global view of Tethys from Cassini.jpg",
+        "caption": "Tethys, seen by Cassini"
+      }
+    },
+    {
+      "from": 22.0,
+      "to": 28.0,
+      "heading": "Rhea",
+      "text": "Rhea is Saturn's second-largest moon, and the ninth-largest moon in the whole Solar System.",
+      "source": "Wikipedia: Rhea (moon)",
+      "beats": [
+        {
+          "word": "second-largest",
+          "kind": "stamp",
+          "value": "SATURN'S NO. 2"
+        }
+      ]
+    },
+    {
+      "from": 28.0,
+      "to": 34.0,
+      "heading": "Our Moon",
+      "text": "For scale, our own Moon would come next, about three and a half thousand kilometres wide.",
+      "source": "Wikipedia: Moon",
+      "beats": [
+        {
+          "word": "Moon",
+          "kind": "compare",
+          "compare": {
+            "name": "Rhea",
+            "value": 1528,
+            "icon": "moon",
+            "subject": "Our Moon",
+            "subjectValue": 3475,
+            "unit": "km wide",
+            "note": "More than twice as wide"
+          }
+        }
+      ]
+    },
+    {
+      "from": 34.0,
+      "to": 40.0,
+      "heading": "Titan",
+      "text": "And then there's Titan. It's six percent wider than the planet Mercury.",
+      "source": "Wikipedia: Titan (moon)",
+      "beats": [
+        {
+          "word": "Mercury",
+          "kind": "stat",
+          "value": "+6%",
+          "label": "wider than Mercury"
+        }
+      ]
+    },
+    {
+      "from": 40.0,
+      "to": 46.0,
+      "heading": "Orange haze",
+      "text": "Its thick orange haze absorbs about ninety percent of the sunlight before it reaches the ground.",
+      "source": "Wikipedia: Titan (moon)",
+      "show": {
+        "file": "File:Titan in true color by Kevin M. Gill.jpg",
+        "caption": "Titan's orange haze"
+      }
+    },
+    {
+      "from": 46.0,
+      "to": 52.0,
+      "heading": "The twist",
+      "text": "The twist? Tiny Enceladus has geysers. They blast about two hundred kilograms of water and ice into space every second.",
+      "source": "Wikipedia: Enceladus",
+      "show": {
+        "file": "File:Enceladus geysers June 2009.jpg",
+        "caption": "Enceladus's geysers, from Cassini"
+      }
+    },
+    {
+      "from": 52.0,
+      "to": 58.0,
+      "heading": "A moon makes a ring",
+      "text": "Some falls back as snow. The rest feeds one of Saturn's rings. Which moon would you visit first?",
+      "source": "Wikipedia: Enceladus",
+      "beats": [
+        {
+          "word": "rings",
+          "kind": "stamp",
+          "value": "IT FEEDS A RING"
+        }
+      ]
+    }
+  ],
+  "hook": {
+    "banner": "How big are Saturn's moons?",
+    "flash": "200 KG A SECOND",
+    "previewLine": 8
+  },
+  "skit": {
+    "text": "Two hundred kilos of water a second? My cooling fan is jealous.",
+    "mood": "gasp",
+    "action": "*fan whirs*"
+  },
+  "series": "Planet scale",
+  "youtube": {
+    "titles": [
+      "What if Saturn's biggest moons were lined up?",
+      "Saturn's moons side by side at true scale"
+    ],
+    "description": "Enceladus, Tethys, Rhea, our Moon and Titan side by side at true scale, and why tiny Enceladus sprays water into space.",
+    "tags": [
+      "saturn",
+      "moons",
+      "titan",
+      "enceladus",
+      "solar system to scale",
+      "space",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Saturn has 293 moons with confirmed orbits as of June 2026",
+      "url": "https://en.wikipedia.org/wiki/Moons_of_Saturn"
+    },
+    {
+      "claim": "Enceladus's mean radius is 252.04 km; it is covered by fresh snow hundreds of metres thick, making it one of the most reflective bodies of the Solar System; south-polar jets shoot water vapour and ice into space, about 200 kg per second; some falls back as snow and the rest supplies most of the material of Saturn's E ring",
+      "url": "https://en.wikipedia.org/wiki/Enceladus"
+    },
+    {
+      "claim": "Tethys's mean radius is 531.0 km; its density indicates it is made of water ice with just a small fraction of rock; its largest crater, Odysseus, is about 400 km in diameter",
+      "url": "https://en.wikipedia.org/wiki/Tethys_(moon)"
+    },
+    {
+      "claim": "Rhea is the second-largest moon of Saturn and the ninth-largest moon in the Solar System, 1,528 km in diameter",
+      "url": "https://en.wikipedia.org/wiki/Rhea_(moon)"
+    },
+    {
+      "claim": "The Moon's mean radius is 1,737.4 km (about 3,475 km across)",
+      "url": "https://en.wikipedia.org/wiki/Moon"
+    },
+    {
+      "claim": "Titan's mean radius is 2,574.765 km; it is 6% larger than the planet Mercury; about 90% of sunlight is absorbed by the thick atmosphere before reaching the surface",
+      "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+    }
+  ],
+  "seed": "biggest-moons-of-saturn"
+}
