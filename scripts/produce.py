@@ -4,7 +4,8 @@
 
 Steps (each is skipped when its output already exists, unless you ask for it again):
   1. voice    voiceover + word timings, and the timeline fitted to the voice          (--revoice)
-              Gemini (scripts/gemini_voice.py) by default; VOICE_ENGINE=azure uses scripts/azure_voice.py
+              Gemini (scripts/gemini_voice.py) by default; VOICE_ENGINE=elevenlabs uses scripts/elevenlabs_voice.py,
+              VOICE_ENGINE=azure uses scripts/azure_voice.py
   2. sfx      real recordings from Freesound, picked by earshot                      (--resource)
   3. bed      lobby music + the sound effects                                        (always)
   4. render   Remotion -> output/drafts/<episode>.mp4                                (always)
@@ -44,13 +45,13 @@ def run(cmd: list, cwd: str = ROOT) -> None:
 
 
 def voice_script() -> str:
-    """Which voice engine to use: VOICE_ENGINE=gemini or azure. Unset: Gemini if its key is there, else Azure."""
+    """Which voice engine to use: VOICE_ENGINE=gemini, elevenlabs or azure. Unset: Gemini if its key is there, else Azure."""
     load_dotenv()
     engine = os.environ.get("VOICE_ENGINE", "").strip().lower()
     if not engine:
         engine = "gemini" if os.environ.get("GEMINI_API_KEY", "").strip() else "azure"
-    if engine not in ("gemini", "azure"):
-        raise SystemExit(f"VOICE_ENGINE must be gemini or azure, not {engine!r}")
+    if engine not in ("gemini", "elevenlabs", "azure"):
+        raise SystemExit(f"VOICE_ENGINE must be gemini, elevenlabs or azure, not {engine!r}")
     return f"{engine}_voice.py"
 
 

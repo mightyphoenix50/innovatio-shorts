@@ -10,6 +10,7 @@ Voices (each is skipped, with the reason in the answer key, if its key is missin
   (HD voices use AZURE_HD_SPEECH_KEY / AZURE_HD_SPEECH_REGION when set: a Speech resource in a region that offers them)
   Google Gemini TTS (Charon and Iapetus, style prompt) GEMINI_API_KEY  (Google AI Studio key)
   Google Chirp 3 HD (Charon)                           GEMINI_API_KEY, with the Cloud Text-to-Speech API enabled on its project
+  ElevenLabs (Brian, or ELEVENLABS_VOICE_ID)           ELEVENLABS_API_KEY  (ELEVENLABS_MODEL / ELEVENLABS_SPEED as in elevenlabs_voice.py)
 
 Keys are always sent in request headers, never in URLs, so they can't appear in logs.
 """
@@ -98,6 +99,27 @@ def _chirp() -> bytes:
     return base64.b64decode(r.json()["audioContent"])
 
 
+def _elevenlabs() -> tuple[bytes, bool, str]:
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        raise RuntimeError("ELEVENLABS_API_KEY not set")
+    voice = os.environ.get("ELEVENLABS_VOICE_ID", "").strip() or "nPczCjzI2devNBz1zQrb"  # Brian
+    model = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2").strip()
+    r = requests.post(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voice}",
+        params={"output_format": "mp3_44100_128"},
+        headers={"xi-api-key": key, "Content-Type": "application/json"},
+        json={"text": TEXT, "model_id": model,
+              "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.15, "use_speaker_boost": True,
+                                 "speed": float(os.environ.get("ELEVENLABS_SPEED", "1.05"))}},
+        timeout=180)
+    if r.status_code != 200:
+        hint = (" (free plans may be refused from cloud servers such as GitHub Actions)"
+                if r.status_code == 401 and "unusual" in r.text else "")
+        raise RuntimeError(f"ElevenLabs {r.status_code}{hint}: " + " ".join(r.text.split())[:160])
+    return r.content, False, f"[{model}]"
+
+
 def _to_mp3(raw: bytes, out: str, pcm: bool = False) -> float:
     """Levels every sample to the same loudness (so louder doesn't sound better) and returns its length in s."""
     src = out + (".pcm" if pcm else ".in.mp3")
@@ -119,6 +141,8 @@ def main():
         ("Google Gemini TTS (Charon, style prompt)", lambda: _gemini_pcm("Charon")),
         ("Google Gemini TTS (Iapetus, style prompt)", lambda: _gemini_pcm("Iapetus")),
         ("Google Chirp 3 HD (Charon)", lambda: (_chirp(), False, "")),
+        ("ElevenLabs " + ("Brian" if not os.environ.get("ELEVENLABS_VOICE_ID") else os.environ["ELEVENLABS_VOICE_ID"]),
+         _elevenlabs),
     ]
     random.shuffle(voices)
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]

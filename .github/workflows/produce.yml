@@ -36,7 +36,8 @@ jobs:
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      VOICE_ENGINE: gemini   # gemini or azure (scripts/gemini_voice.py / scripts/azure_voice.py)
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      VOICE_ENGINE: gemini   # gemini, elevenlabs or azure (scripts/<engine>_voice.py)
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}

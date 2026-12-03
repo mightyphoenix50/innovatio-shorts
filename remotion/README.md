@@ -33,7 +33,7 @@ Then for each episode:
 python scripts\gemini_voice.py remotion\episodes\mariana.json
 ```
 
-(`scripts\azure_voice.py` does the same with Azure; `produce.py` picks the engine from `VOICE_ENGINE`.)
+(`scripts\azure_voice.py` and `scripts\elevenlabs_voice.py` do the same with Azure and ElevenLabs; `produce.py` picks the engine from `VOICE_ENGINE`.)
 
 This does four things:
 
@@ -42,7 +42,7 @@ This does four things:
 - Builds an original music and sound-effects bed, `mariana_bed.mp3`, with `scripts\sound_design.py`: an ambient pad and drone that darken with depth, water texture, a sonar ping at each new zone, hull creaks in the deep, a thud on landing and a whoosh into the plates scene. It's all synthesised, so there's nothing to license.
 - The template lowers the music under the voice automatically.
 
-With Gemini, change the narrator with `GEMINI_VOICE=` (default Charon), the mascot with `GEMINI_SKIT_VOICE=` (default Puck) and the target speed with `GEMINI_WPM=` (default 155) in `.env`; word timings come from faster-whisper. With Azure, use `AZURE_VOICE=` and `AZURE_RATE=` (percent, default 5). To rebuild only the sound bed: `python scripts\sound_design.py remotion\episodes\mariana.json`.
+With Gemini, change the narrator with `GEMINI_VOICE=` (default Charon), the mascot with `GEMINI_SKIT_VOICE=` (default Puck) and the target speed with `GEMINI_WPM=` (default 155) in `.env`; word timings come from faster-whisper. With Azure, use `AZURE_VOICE=` and `AZURE_RATE=` (percent, default 5). With ElevenLabs, set `ELEVENLABS_API_KEY=`, and optionally `ELEVENLABS_VOICE_ID=` (default Brian), `ELEVENLABS_SKIT_VOICE_ID=` (default Jessica), `ELEVENLABS_MODEL=` (default `eleven_multilingual_v2`; `eleven_flash_v2_5` uses half the credits) and `ELEVENLABS_SPEED=` (0.7–1.2, default 1.05); word timings come from ElevenLabs itself. The free plan has no commercial licence, so don't use it on a monetized channel. To rebuild only the sound bed: `python scripts\sound_design.py remotion\episodes\mariana.json`.
 
 ## Render
 
