@@ -339,7 +339,8 @@
       "title": "What if you sank to the bottom of the ocean in a submarine?",
       "format": "Descent",
       "angle": "Follow the 1960 Trieste dive to Challenger Deep; the twist is how long it took and how little they could see.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-12-04"
     },
     {
       "slug": "titan-lakes",
@@ -353,6 +354,41 @@
       "title": "How high can a plane fly?",
       "format": "Fall-up",
       "angle": "Rise past airliners and the Concorde to the highest jet-powered flights; the twist is that air gets too thin for engines to breathe.",
+      "status": "next"
+    },
+    {
+      "slug": "smell-like-a-dog",
+      "title": "What if you could smell like a dog?",
+      "format": "Story",
+      "angle": "A dog's nose holds far more scent receptors than yours; the twist is that trained dogs can sniff out some diseases.",
+      "status": "next"
+    },
+    {
+      "slug": "moons-of-uranus-and-neptune",
+      "title": "How big are the moons of Uranus and Neptune?",
+      "format": "Scale",
+      "angle": "From tiny Miranda up to Titania and Triton; the twist is that Triton orbits Neptune backwards.",
+      "status": "next"
+    },
+    {
+      "slug": "emperor-penguin-dive",
+      "title": "What if you dived with an emperor penguin?",
+      "format": "Descent",
+      "angle": "Follow an emperor penguin hundreds of metres down on one breath; the twist is how long it can hold that breath.",
+      "status": "next"
+    },
+    {
+      "slug": "io-volcanoes",
+      "title": "What if you toured Io, the most volcanic world?",
+      "format": "Orbit",
+      "angle": "A tour of Jupiter's moon Io and its hundreds of active volcanoes; the twist is how high its lava plumes reach.",
+      "status": "next"
+    },
+    {
+      "slug": "regrow-like-an-axolotl",
+      "title": "What if you could regrow a limb like an axolotl?",
+      "format": "Story",
+      "angle": "Axolotls regrow legs, tails and even parts of their hearts; the twist is that they stay larvae their whole lives.",
       "status": "next"
     }
   ]
