@@ -1303,5 +1303,31 @@
     "video_id": "96TcfswsmUM",
     "youtube_url": "https://youtube.com/shorts/96TcfswsmUM",
     "updated_at": 1796320219.256762
+  },
+  "auto-sink-to-challenger-deep-1796406187": {
+    "episode": "sink-to-challenger-deep",
+    "video_path": "output/drafts/sink-to-challenger-deep.mp4",
+    "titles": [
+      "What if you sank to the bottom of the ocean in a submarine?",
+      "The first dive to the deepest point on Earth"
+    ],
+    "description": "Ride the bathyscaphe Trieste down to Challenger Deep in 1960, through every zone of the ocean, past a cracked window, to twenty minutes on the deepest seabed on Earth.\n\nSources:\n- Challenger Deep is the deepest known point of Earth's seabed, at the southern end of the Mariana Trench; a 2021 study gives 10,935 ± 6 m; the first descent was by the bathyscaphe Trieste in January 1960: https://en.wikipedia.org/wiki/Challenger_Deep\n- On 23 January 1960 Trieste carried Jacques Piccard and US Navy lieutenant Don Walsh to the floor of Challenger Deep; it floated on gasoline-filled tanks; the descent took 4 h 47 min; past 9,000 m an outer Plexiglas window pane cracked, shaking the vessel; they spent twenty minutes on the bottom; their report of flatfish has been questioned since fish are thought unable to live below about 8,000–8,500 m; the floor was diatomaceous ooze; the ascent took 3 h 15 min: https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)\n- At the bottom of the trench the water exerts about 111 MPa, approximately 1,100 times standard atmospheric pressure: https://en.wikipedia.org/wiki/Mariana_Trench\n- The upper 200 m is the sunlight zone; below 1,000 m sunlight does not penetrate: https://oceanservice.noaa.gov/facts/light_travel.html\n\nSound effects:\nMusic: original, made for this channel.\n\nImages (Wikimedia Commons):\n- Trieste at the dive site, 1960: U.S. Navy photo NH 96797 · Public domain, https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg\n- Jacques Piccard and Don Walsh: Archival Photography by Steve Nicklas, NOS, NGS · Public domain, https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_Piccard-Walsh.jpg\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "challenger deep",
+      "trieste",
+      "mariana trench",
+      "deep sea",
+      "ocean exploration",
+      "ocean science",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "SCHEDULED",
+    "scheduled_at": "2026-12-05T16:00:00Z",
+    "created_at": 1796406187.9952605,
+    "title_used": "What if you sank to the bottom of the ocean in a submarine?",
+    "video_id": "swLdOjtKQwc",
+    "youtube_url": "https://youtube.com/shorts/swLdOjtKQwc",
+    "updated_at": 1796406190.2326686
   }
 }

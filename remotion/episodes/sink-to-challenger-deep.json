@@ -1,0 +1,1392 @@
+{
+  "title": "What if you sank to the bottom of the ocean in a submarine?",
+  "fps": 30,
+  "keyframes": [
+    [
+      0.0,
+      0
+    ],
+    [
+      4.273,
+      0
+    ],
+    [
+      7.383,
+      60
+    ],
+    [
+      13.633,
+      1000
+    ],
+    [
+      18.993,
+      4000
+    ],
+    [
+      24.277,
+      9000
+    ],
+    [
+      30.027,
+      10300
+    ],
+    [
+      35.94,
+      10935
+    ],
+    [
+      54.977,
+      10935
+    ]
+  ],
+  "maxDepth": 10935,
+  "colours": [
+    [
+      0,
+      [
+        42,
+        143,
+        189
+      ]
+    ],
+    [
+      200,
+      [
+        14,
+        74,
+        120
+      ]
+    ],
+    [
+      1000,
+      [
+        3,
+        22,
+        46
+      ]
+    ],
+    [
+      4000,
+      [
+        1,
+        9,
+        18
+      ]
+    ],
+    [
+      11000,
+      [
+        0,
+        2,
+        5
+      ]
+    ]
+  ],
+  "zones": [
+    {
+      "from": 0,
+      "to": 200,
+      "name": "Sunlight zone",
+      "colour": "#8fd8f0"
+    },
+    {
+      "from": 200,
+      "to": 1000,
+      "name": "Twilight zone",
+      "colour": "#3f8fb8"
+    },
+    {
+      "from": 1000,
+      "to": 4000,
+      "name": "Midnight zone",
+      "colour": "#1f5a84"
+    },
+    {
+      "from": 4000,
+      "to": 6000,
+      "name": "Abyssal zone",
+      "colour": "#2d4f8c"
+    },
+    {
+      "from": 6000,
+      "to": 11000,
+      "name": "Hadal zone",
+      "colour": "#8a6fc0"
+    }
+  ],
+  "temperature": [
+    [
+      0,
+      26
+    ],
+    [
+      200,
+      18
+    ],
+    [
+      1000,
+      4
+    ],
+    [
+      4000,
+      1.6
+    ],
+    [
+      11000,
+      2.5
+    ]
+  ],
+  "creatures": [
+    {
+      "depth": 40,
+      "x": 0.25,
+      "kind": "turtle"
+    },
+    {
+      "depth": 120,
+      "x": 0.7,
+      "kind": "fish"
+    },
+    {
+      "depth": 520,
+      "x": 0.3,
+      "kind": "lantern"
+    },
+    {
+      "depth": 780,
+      "x": 0.72,
+      "kind": "jelly"
+    },
+    {
+      "depth": 2300,
+      "x": 0.3,
+      "kind": "angler"
+    },
+    {
+      "depth": 3400,
+      "x": 0.7,
+      "kind": "gulper"
+    },
+    {
+      "depth": 4600,
+      "x": 0.32,
+      "kind": "dumbo"
+    },
+    {
+      "depth": 7000,
+      "x": 0.7,
+      "kind": "cuc"
+    },
+    {
+      "depth": 8300,
+      "x": 0.3,
+      "kind": "snail"
+    },
+    {
+      "depth": 10200,
+      "x": 0.7,
+      "kind": "cuc"
+    },
+    {
+      "depth": 10900,
+      "x": 0.62,
+      "kind": "amph"
+    },
+    {
+      "depth": 10935,
+      "x": 0.3,
+      "kind": "xeno"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0.0,
+      "to": 5.18,
+      "heading": "Seven miles down",
+      "text": "You're squeezed inside a steel ball, sinking toward the deepest point on Earth.",
+      "source": "Wikipedia: Challenger Deep",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.38,
+          "char": 0,
+          "len": 6
+        },
+        {
+          "start": 0.65,
+          "end": 0.86,
+          "char": 7,
+          "len": 8
+        },
+        {
+          "start": 1.1,
+          "end": 1.28,
+          "char": 16,
+          "len": 6
+        },
+        {
+          "start": 1.28,
+          "end": 1.52,
+          "char": 23,
+          "len": 1
+        },
+        {
+          "start": 1.52,
+          "end": 1.72,
+          "char": 25,
+          "len": 5
+        },
+        {
+          "start": 1.72,
+          "end": 2.12,
+          "char": 31,
+          "len": 4
+        },
+        {
+          "start": 2.44,
+          "end": 2.7,
+          "char": 37,
+          "len": 7
+        },
+        {
+          "start": 2.96,
+          "end": 3.08,
+          "char": 45,
+          "len": 6
+        },
+        {
+          "start": 3.08,
+          "end": 3.24,
+          "char": 52,
+          "len": 3
+        },
+        {
+          "start": 3.35,
+          "end": 3.58,
+          "char": 56,
+          "len": 7
+        },
+        {
+          "start": 3.64,
+          "end": 4.06,
+          "char": 64,
+          "len": 5
+        },
+        {
+          "start": 4.26,
+          "end": 4.34,
+          "char": 70,
+          "len": 2
+        },
+        {
+          "start": 4.46,
+          "end": 4.58,
+          "char": 73,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "from": 5.18,
+      "to": 11.79,
+      "heading": "The Trieste",
+      "text": "It's January 1960. Your craft is the Trieste, held up by tanks of gasoline, which floats in water.",
+      "source": "Wikipedia: Trieste (bathyscaphe)",
+      "show": {
+        "file": "File:Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January 1960 (NH 96797).jpg",
+        "caption": "Trieste at the dive site, 1960",
+        "src": "images/sink-to-challenger-deep/1.jpg",
+        "credit": "U.S. Navy photo NH 96797 · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg"
+      },
+      "words": [
+        {
+          "start": 5.39,
+          "end": 5.51,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 5.51,
+          "end": 5.77,
+          "char": 5,
+          "len": 7
+        },
+        {
+          "start": 6.33,
+          "end": 6.41,
+          "char": 13,
+          "len": 4
+        },
+        {
+          "start": 7.23,
+          "end": 7.28,
+          "char": 19,
+          "len": 4
+        },
+        {
+          "start": 7.28,
+          "end": 7.49,
+          "char": 24,
+          "len": 5
+        },
+        {
+          "start": 7.68,
+          "end": 7.89,
+          "char": 30,
+          "len": 2
+        },
+        {
+          "start": 7.89,
+          "end": 8.03,
+          "char": 33,
+          "len": 3
+        },
+        {
+          "start": 8.08,
+          "end": 8.37,
+          "char": 37,
+          "len": 7
+        },
+        {
+          "start": 8.8,
+          "end": 8.93,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 8.93,
+          "end": 9.09,
+          "char": 51,
+          "len": 2
+        },
+        {
+          "start": 9.2,
+          "end": 9.27,
+          "char": 54,
+          "len": 2
+        },
+        {
+          "start": 9.37,
+          "end": 9.45,
+          "char": 57,
+          "len": 5
+        },
+        {
+          "start": 9.45,
+          "end": 9.71,
+          "char": 63,
+          "len": 2
+        },
+        {
+          "start": 9.77,
+          "end": 9.95,
+          "char": 66,
+          "len": 8
+        },
+        {
+          "start": 10.48,
+          "end": 10.55,
+          "char": 76,
+          "len": 5
+        },
+        {
+          "start": 10.56,
+          "end": 10.75,
+          "char": 82,
+          "len": 6
+        },
+        {
+          "start": 10.75,
+          "end": 10.99,
+          "char": 89,
+          "len": 2
+        },
+        {
+          "start": 10.99,
+          "end": 11.19,
+          "char": 92,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "from": 11.79,
+      "to": 17.32,
+      "heading": "The light goes",
+      "text": "Below two hundred metres the sunlight fades. Past a thousand metres, it's pitch black.",
+      "source": "NOAA Ocean Service",
+      "beats": [
+        {
+          "word": "black",
+          "kind": "stamp",
+          "value": "NO MORE SUNLIGHT"
+        }
+      ],
+      "words": [
+        {
+          "start": 12.0,
+          "end": 12.05,
+          "char": 0,
+          "len": 5
+        },
+        {
+          "start": 12.18,
+          "end": 12.26,
+          "char": 6,
+          "len": 3
+        },
+        {
+          "start": 12.26,
+          "end": 12.56,
+          "char": 10,
+          "len": 7
+        },
+        {
+          "start": 12.56,
+          "end": 12.78,
+          "char": 18,
+          "len": 6
+        },
+        {
+          "start": 13.2,
+          "end": 13.26,
+          "char": 25,
+          "len": 3
+        },
+        {
+          "start": 13.26,
+          "end": 13.56,
+          "char": 29,
+          "len": 8
+        },
+        {
+          "start": 13.56,
+          "end": 13.86,
+          "char": 38,
+          "len": 5
+        },
+        {
+          "start": 14.54,
+          "end": 14.68,
+          "char": 45,
+          "len": 4
+        },
+        {
+          "start": 14.68,
+          "end": 14.86,
+          "char": 50,
+          "len": 1
+        },
+        {
+          "start": 14.89,
+          "end": 15.14,
+          "char": 52,
+          "len": 8
+        },
+        {
+          "start": 15.14,
+          "end": 15.38,
+          "char": 61,
+          "len": 6
+        },
+        {
+          "start": 15.81,
+          "end": 15.96,
+          "char": 69,
+          "len": 4
+        },
+        {
+          "start": 16.06,
+          "end": 16.18,
+          "char": 74,
+          "len": 5
+        },
+        {
+          "start": 16.28,
+          "end": 16.72,
+          "char": 80,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "from": 17.32,
+      "to": 22.34,
+      "heading": "The crew",
+      "text": "With you are Swiss oceanographer Jacques Piccard and US Navy lieutenant Don Walsh.",
+      "source": "Wikipedia: Trieste (bathyscaphe)",
+      "show": {
+        "file": "File:Bathyscaphe Trieste Piccard-Walsh.jpg",
+        "caption": "Jacques Piccard and Don Walsh",
+        "src": "images/sink-to-challenger-deep/3.jpg",
+        "credit": "Archival Photography by Steve Nicklas, NOS, NGS · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_Piccard-Walsh.jpg"
+      },
+      "words": [
+        {
+          "start": 17.53,
+          "end": 17.66,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 17.66,
+          "end": 17.86,
+          "char": 5,
+          "len": 3
+        },
+        {
+          "start": 17.86,
+          "end": 18.04,
+          "char": 9,
+          "len": 3
+        },
+        {
+          "start": 18.04,
+          "end": 18.26,
+          "char": 13,
+          "len": 5
+        },
+        {
+          "start": 18.5,
+          "end": 18.96,
+          "char": 19,
+          "len": 13
+        },
+        {
+          "start": 18.96,
+          "end": 19.34,
+          "char": 33,
+          "len": 7
+        },
+        {
+          "start": 19.43,
+          "end": 19.78,
+          "char": 41,
+          "len": 7
+        },
+        {
+          "start": 19.97,
+          "end": 20.18,
+          "char": 49,
+          "len": 3
+        },
+        {
+          "start": 20.18,
+          "end": 20.42,
+          "char": 53,
+          "len": 2
+        },
+        {
+          "start": 20.42,
+          "end": 20.74,
+          "char": 56,
+          "len": 4
+        },
+        {
+          "start": 20.74,
+          "end": 21.08,
+          "char": 61,
+          "len": 10
+        },
+        {
+          "start": 21.33,
+          "end": 21.44,
+          "char": 72,
+          "len": 3
+        },
+        {
+          "start": 21.44,
+          "end": 21.74,
+          "char": 76,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "from": 22.34,
+      "to": 28.15,
+      "heading": "Crack",
+      "text": "Past nine thousand metres, bang. An outer window pane cracks, and the whole craft shakes.",
+      "source": "Wikipedia: Trieste (bathyscaphe)",
+      "beats": [
+        {
+          "word": "cracks",
+          "kind": "warning",
+          "value": "WINDOW CRACKED"
+        }
+      ],
+      "words": [
+        {
+          "start": 22.55,
+          "end": 22.71,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 22.71,
+          "end": 22.97,
+          "char": 5,
+          "len": 4
+        },
+        {
+          "start": 22.97,
+          "end": 23.39,
+          "char": 10,
+          "len": 8
+        },
+        {
+          "start": 23.39,
+          "end": 23.61,
+          "char": 19,
+          "len": 6
+        },
+        {
+          "start": 24.21,
+          "end": 24.31,
+          "char": 27,
+          "len": 4
+        },
+        {
+          "start": 24.87,
+          "end": 24.92,
+          "char": 33,
+          "len": 2
+        },
+        {
+          "start": 25.0,
+          "end": 25.17,
+          "char": 36,
+          "len": 5
+        },
+        {
+          "start": 25.17,
+          "end": 25.49,
+          "char": 42,
+          "len": 6
+        },
+        {
+          "start": 25.65,
+          "end": 25.75,
+          "char": 49,
+          "len": 4
+        },
+        {
+          "start": 25.9,
+          "end": 26.01,
+          "char": 54,
+          "len": 6
+        },
+        {
+          "start": 26.37,
+          "end": 26.55,
+          "char": 62,
+          "len": 3
+        },
+        {
+          "start": 26.55,
+          "end": 26.67,
+          "char": 66,
+          "len": 3
+        },
+        {
+          "start": 26.67,
+          "end": 26.85,
+          "char": 70,
+          "len": 5
+        },
+        {
+          "start": 27.04,
+          "end": 27.19,
+          "char": 76,
+          "len": 5
+        },
+        {
+          "start": 27.19,
+          "end": 27.55,
+          "char": 82,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 28.15,
+      "to": 33.78,
+      "heading": "Crushing",
+      "text": "You keep sinking. The water here presses about eleven hundred times harder than at the surface.",
+      "source": "Wikipedia: Mariana Trench",
+      "beats": [
+        {
+          "word": "eleven",
+          "kind": "stat",
+          "value": "1,100×",
+          "label": "surface air pressure"
+        }
+      ],
+      "words": [
+        {
+          "start": 28.36,
+          "end": 28.92,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 29.05,
+          "end": 29.12,
+          "char": 4,
+          "len": 4
+        },
+        {
+          "start": 29.12,
+          "end": 29.4,
+          "char": 9,
+          "len": 7
+        },
+        {
+          "start": 29.86,
+          "end": 29.91,
+          "char": 18,
+          "len": 3
+        },
+        {
+          "start": 29.91,
+          "end": 30.1,
+          "char": 22,
+          "len": 5
+        },
+        {
+          "start": 30.1,
+          "end": 30.34,
+          "char": 28,
+          "len": 4
+        },
+        {
+          "start": 30.46,
+          "end": 30.6,
+          "char": 33,
+          "len": 7
+        },
+        {
+          "start": 30.6,
+          "end": 30.98,
+          "char": 41,
+          "len": 5
+        },
+        {
+          "start": 30.98,
+          "end": 31.307,
+          "char": 47,
+          "len": 6
+        },
+        {
+          "start": 31.307,
+          "end": 31.68,
+          "char": 54,
+          "len": 7
+        },
+        {
+          "start": 31.85,
+          "end": 32.02,
+          "char": 62,
+          "len": 5
+        },
+        {
+          "start": 32.02,
+          "end": 32.38,
+          "char": 68,
+          "len": 6
+        },
+        {
+          "start": 32.62,
+          "end": 32.68,
+          "char": 75,
+          "len": 4
+        },
+        {
+          "start": 32.68,
+          "end": 32.8,
+          "char": 80,
+          "len": 2
+        },
+        {
+          "start": 32.8,
+          "end": 32.88,
+          "char": 83,
+          "len": 3
+        },
+        {
+          "start": 32.88,
+          "end": 33.18,
+          "char": 87,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 33.78,
+      "to": 40.26,
+      "heading": "Touchdown",
+      "text": "Touchdown. Challenger Deep, nearly eleven kilometres down. The floor is soft, pale ooze.",
+      "source": "Wikipedia: Challenger Deep",
+      "beats": [
+        {
+          "word": "Touchdown",
+          "kind": "stamp",
+          "value": "DEEPEST POINT"
+        }
+      ],
+      "words": [
+        {
+          "start": 33.99,
+          "end": 34.32,
+          "char": 0,
+          "len": 9
+        },
+        {
+          "start": 34.49,
+          "end": 35.22,
+          "char": 11,
+          "len": 10
+        },
+        {
+          "start": 35.3,
+          "end": 35.36,
+          "char": 22,
+          "len": 4
+        },
+        {
+          "start": 35.76,
+          "end": 35.81,
+          "char": 28,
+          "len": 6
+        },
+        {
+          "start": 35.81,
+          "end": 36.072,
+          "char": 35,
+          "len": 6
+        },
+        {
+          "start": 36.432,
+          "end": 36.5,
+          "char": 42,
+          "len": 10
+        },
+        {
+          "start": 37.02,
+          "end": 37.12,
+          "char": 53,
+          "len": 4
+        },
+        {
+          "start": 37.68,
+          "end": 37.73,
+          "char": 59,
+          "len": 3
+        },
+        {
+          "start": 37.73,
+          "end": 37.94,
+          "char": 63,
+          "len": 5
+        },
+        {
+          "start": 37.94,
+          "end": 38.24,
+          "char": 69,
+          "len": 2
+        },
+        {
+          "start": 38.24,
+          "end": 38.54,
+          "char": 72,
+          "len": 4
+        },
+        {
+          "start": 38.98,
+          "end": 39.08,
+          "char": 78,
+          "len": 4
+        },
+        {
+          "start": 39.29,
+          "end": 39.66,
+          "char": 83,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 40.26,
+      "to": 46.71,
+      "heading": "The twist",
+      "text": "The twist? Getting down took four hours and forty-seven minutes. You get just twenty minutes on the bottom.",
+      "source": "Wikipedia: Trieste (bathyscaphe)",
+      "beats": [
+        {
+          "word": "forty-seven",
+          "kind": "stat",
+          "value": "4 h 47 min",
+          "label": "to reach the bottom"
+        },
+        {
+          "word": "twenty",
+          "kind": "stamp",
+          "value": "20 MINUTES"
+        }
+      ],
+      "words": [
+        {
+          "start": 40.47,
+          "end": 40.61,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 40.61,
+          "end": 40.79,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 41.45,
+          "end": 41.5,
+          "char": 11,
+          "len": 7
+        },
+        {
+          "start": 41.5,
+          "end": 41.89,
+          "char": 19,
+          "len": 4
+        },
+        {
+          "start": 42.14,
+          "end": 42.23,
+          "char": 24,
+          "len": 4
+        },
+        {
+          "start": 42.23,
+          "end": 42.53,
+          "char": 29,
+          "len": 4
+        },
+        {
+          "start": 42.53,
+          "end": 42.97,
+          "char": 34,
+          "len": 5
+        },
+        {
+          "start": 42.97,
+          "end": 43.15,
+          "char": 40,
+          "len": 3
+        },
+        {
+          "start": 43.15,
+          "end": 43.55,
+          "char": 44,
+          "len": 11
+        },
+        {
+          "start": 43.55,
+          "end": 44.07,
+          "char": 56,
+          "len": 7
+        },
+        {
+          "start": 44.42,
+          "end": 44.49,
+          "char": 65,
+          "len": 3
+        },
+        {
+          "start": 44.6,
+          "end": 44.67,
+          "char": 69,
+          "len": 3
+        },
+        {
+          "start": 44.78,
+          "end": 44.89,
+          "char": 73,
+          "len": 4
+        },
+        {
+          "start": 45.06,
+          "end": 45.23,
+          "char": 78,
+          "len": 6
+        },
+        {
+          "start": 45.23,
+          "end": 45.51,
+          "char": 85,
+          "len": 7
+        },
+        {
+          "start": 45.51,
+          "end": 45.75,
+          "char": 93,
+          "len": 2
+        },
+        {
+          "start": 45.75,
+          "end": 45.87,
+          "char": 96,
+          "len": 3
+        },
+        {
+          "start": 45.87,
+          "end": 46.11,
+          "char": 100,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 46.71,
+      "to": 52.0,
+      "heading": "Flatfish?",
+      "text": "Through the window, they reported flatfish. Experts now doubt it: fish probably can't live this deep.",
+      "source": "Wikipedia: Trieste (bathyscaphe)",
+      "beats": [
+        {
+          "word": "doubt",
+          "kind": "stamp",
+          "value": "PROBABLY NOT FISH"
+        }
+      ],
+      "words": [
+        {
+          "start": 46.92,
+          "end": 47.02,
+          "char": 0,
+          "len": 7
+        },
+        {
+          "start": 47.02,
+          "end": 47.14,
+          "char": 8,
+          "len": 3
+        },
+        {
+          "start": 47.14,
+          "end": 47.38,
+          "char": 12,
+          "len": 6
+        },
+        {
+          "start": 47.38,
+          "end": 47.64,
+          "char": 20,
+          "len": 4
+        },
+        {
+          "start": 47.64,
+          "end": 47.88,
+          "char": 25,
+          "len": 8
+        },
+        {
+          "start": 47.88,
+          "end": 48.5,
+          "char": 34,
+          "len": 8
+        },
+        {
+          "start": 48.93,
+          "end": 49.12,
+          "char": 44,
+          "len": 7
+        },
+        {
+          "start": 49.28,
+          "end": 49.44,
+          "char": 52,
+          "len": 3
+        },
+        {
+          "start": 49.44,
+          "end": 49.64,
+          "char": 56,
+          "len": 5
+        },
+        {
+          "start": 49.64,
+          "end": 49.74,
+          "char": 62,
+          "len": 2
+        },
+        {
+          "start": 50.06,
+          "end": 50.16,
+          "char": 66,
+          "len": 4
+        },
+        {
+          "start": 50.37,
+          "end": 50.56,
+          "char": 71,
+          "len": 8
+        },
+        {
+          "start": 50.78,
+          "end": 50.96,
+          "char": 80,
+          "len": 5
+        },
+        {
+          "start": 50.96,
+          "end": 51.08,
+          "char": 86,
+          "len": 4
+        },
+        {
+          "start": 51.08,
+          "end": 51.28,
+          "char": 91,
+          "len": 4
+        },
+        {
+          "start": 51.28,
+          "end": 51.4,
+          "char": 96,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 52.0,
+      "to": 57.21,
+      "heading": "The way up",
+      "text": "Then it's three hours and fifteen minutes back up. Would you take the ride?",
+      "source": "Wikipedia: Trieste (bathyscaphe)",
+      "words": [
+        {
+          "start": 52.21,
+          "end": 52.27,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 52.27,
+          "end": 52.45,
+          "char": 5,
+          "len": 4
+        },
+        {
+          "start": 52.54,
+          "end": 52.63,
+          "char": 10,
+          "len": 5
+        },
+        {
+          "start": 52.63,
+          "end": 52.93,
+          "char": 16,
+          "len": 5
+        },
+        {
+          "start": 52.93,
+          "end": 53.15,
+          "char": 22,
+          "len": 3
+        },
+        {
+          "start": 53.5,
+          "end": 53.63,
+          "char": 26,
+          "len": 7
+        },
+        {
+          "start": 53.63,
+          "end": 53.83,
+          "char": 34,
+          "len": 7
+        },
+        {
+          "start": 53.97,
+          "end": 54.05,
+          "char": 42,
+          "len": 4
+        },
+        {
+          "start": 54.15,
+          "end": 54.27,
+          "char": 47,
+          "len": 2
+        },
+        {
+          "start": 54.73,
+          "end": 54.79,
+          "char": 51,
+          "len": 5
+        },
+        {
+          "start": 54.79,
+          "end": 54.93,
+          "char": 57,
+          "len": 3
+        },
+        {
+          "start": 54.93,
+          "end": 55.13,
+          "char": 61,
+          "len": 4
+        },
+        {
+          "start": 55.16,
+          "end": 55.25,
+          "char": 66,
+          "len": 3
+        },
+        {
+          "start": 55.25,
+          "end": 55.41,
+          "char": 70,
+          "len": 4
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "need": "dive_splash",
+      "at": 3.885
+    },
+    {
+      "need": "sonar_ping",
+      "at": "depth:1000"
+    },
+    {
+      "need": "hull_creak",
+      "at": 23.793
+    },
+    {
+      "need": "seabed_thud",
+      "at": "depth:10935"
+    }
+  ],
+  "hook": {
+    "banner": "What if you sank to Earth's deepest point?",
+    "flash": "4 H 47 MIN DOWN",
+    "previewLine": 7
+  },
+  "skit": {
+    "text": "A cracked window at nine thousand metres? I'd have rebooted. Twice.",
+    "mood": "gasp",
+    "action": "*nervous beep*",
+    "from": 57.21,
+    "to": 63.24,
+    "words": [
+      {
+        "start": 57.77,
+        "end": 57.85,
+        "char": 0,
+        "len": 1
+      },
+      {
+        "start": 57.95,
+        "end": 58.07,
+        "char": 2,
+        "len": 7
+      },
+      {
+        "start": 58.2,
+        "end": 58.57,
+        "char": 10,
+        "len": 6
+      },
+      {
+        "start": 58.79,
+        "end": 58.87,
+        "char": 17,
+        "len": 2
+      },
+      {
+        "start": 58.97,
+        "end": 59.15,
+        "char": 20,
+        "len": 4
+      },
+      {
+        "start": 59.15,
+        "end": 59.47,
+        "char": 25,
+        "len": 8
+      },
+      {
+        "start": 59.47,
+        "end": 59.81,
+        "char": 34,
+        "len": 6
+      },
+      {
+        "start": 60.33,
+        "end": 60.55,
+        "char": 42,
+        "len": 3
+      },
+      {
+        "start": 60.55,
+        "end": 60.67,
+        "char": 46,
+        "len": 4
+      },
+      {
+        "start": 60.67,
+        "end": 61.29,
+        "char": 51,
+        "len": 8
+      },
+      {
+        "start": 61.61,
+        "end": 61.69,
+        "char": 61,
+        "len": 5
+      }
+    ]
+  },
+  "seed": "sink-to-challenger-deep",
+  "series": "Journeys",
+  "youtube": {
+    "titles": [
+      "What if you sank to the bottom of the ocean in a submarine?",
+      "The first dive to the deepest point on Earth"
+    ],
+    "description": "Ride the bathyscaphe Trieste down to Challenger Deep in 1960, through every zone of the ocean, past a cracked window, to twenty minutes on the deepest seabed on Earth.",
+    "tags": [
+      "challenger deep",
+      "trieste",
+      "mariana trench",
+      "deep sea",
+      "ocean exploration",
+      "ocean science",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Challenger Deep is the deepest known point of Earth's seabed, at the southern end of the Mariana Trench; a 2021 study gives 10,935 ± 6 m; the first descent was by the bathyscaphe Trieste in January 1960",
+      "url": "https://en.wikipedia.org/wiki/Challenger_Deep"
+    },
+    {
+      "claim": "On 23 January 1960 Trieste carried Jacques Piccard and US Navy lieutenant Don Walsh to the floor of Challenger Deep; it floated on gasoline-filled tanks; the descent took 4 h 47 min; past 9,000 m an outer Plexiglas window pane cracked, shaking the vessel; they spent twenty minutes on the bottom; their report of flatfish has been questioned since fish are thought unable to live below about 8,000–8,500 m; the floor was diatomaceous ooze; the ascent took 3 h 15 min",
+      "url": "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)"
+    },
+    {
+      "claim": "At the bottom of the trench the water exerts about 111 MPa, approximately 1,100 times standard atmospheric pressure",
+      "url": "https://en.wikipedia.org/wiki/Mariana_Trench"
+    },
+    {
+      "claim": "The upper 200 m is the sunlight zone; below 1,000 m sunlight does not penetrate",
+      "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+    }
+  ],
+  "voiceover": "audio/sink-to-challenger-deep.mp3",
+  "music": "audio/sink-to-challenger-deep_bed.mp3"
+}
