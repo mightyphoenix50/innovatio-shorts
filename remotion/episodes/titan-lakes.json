@@ -1,0 +1,1225 @@
+{
+  "template": "Orbit",
+  "title": "What if you went for a swim on Titan?",
+  "fps": 30,
+  "hook": {
+    "banner": "What if you swam on Titan?",
+    "flash": "STRAP ON WINGS",
+    "previewLine": 7
+  },
+  "keyframes": [
+    [
+      0.0,
+      0
+    ],
+    [
+      6.81,
+      0.35
+    ],
+    [
+      10.17,
+      0.35
+    ],
+    [
+      12.667,
+      0.7
+    ],
+    [
+      18.377,
+      0.72
+    ],
+    [
+      23.613,
+      0.75
+    ],
+    [
+      29.493,
+      0.7
+    ],
+    [
+      35.33,
+      0.45
+    ],
+    [
+      40.663,
+      0.15
+    ],
+    [
+      47.959,
+      0.1
+    ]
+  ],
+  "body": {
+    "kind": "gas",
+    "name": "Titan",
+    "radiusKm": 2574.8,
+    "colours": [
+      "#F2C27A",
+      "#E0A04E",
+      "#C47F38"
+    ],
+    "glow": "#E8A23C"
+  },
+  "stops": [
+    {
+      "line": 1,
+      "lat": 10,
+      "lon": -60,
+      "label": "Titan",
+      "value": "−179 °C",
+      "caption": "Surface temperature"
+    },
+    {
+      "line": 2,
+      "lat": 68,
+      "lon": 50,
+      "label": "Kraken Mare",
+      "value": "1,170 km",
+      "caption": "Longest stretch"
+    },
+    {
+      "line": 3,
+      "lat": 79,
+      "lon": 112,
+      "label": "Ligeia Mare",
+      "value": "500 km",
+      "caption": "Longest stretch"
+    },
+    {
+      "line": 5,
+      "lat": -10.573,
+      "lon": 167.665,
+      "label": "Huygens landing site",
+      "value": "2005",
+      "caption": "Farthest landing"
+    },
+    {
+      "line": 7,
+      "lat": 20,
+      "lon": 90,
+      "label": "Thick, cold air",
+      "value": "Wings",
+      "caption": "Enough to fly"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0.0,
+      "to": 4.89,
+      "heading": "A strange beach",
+      "text": "You're on a beach on Saturn's moon Titan. But that sea isn't water.",
+      "source": "Titan (moon), Wikipedia",
+      "words": [
+        {
+          "start": 0.21,
+          "end": 0.41,
+          "char": 0,
+          "len": 6
+        },
+        {
+          "start": 0.41,
+          "end": 0.53,
+          "char": 7,
+          "len": 2
+        },
+        {
+          "start": 0.53,
+          "end": 0.61,
+          "char": 10,
+          "len": 1
+        },
+        {
+          "start": 0.77,
+          "end": 0.91,
+          "char": 12,
+          "len": 5
+        },
+        {
+          "start": 0.99,
+          "end": 1.19,
+          "char": 18,
+          "len": 2
+        },
+        {
+          "start": 1.19,
+          "end": 1.83,
+          "char": 21,
+          "len": 8
+        },
+        {
+          "start": 1.83,
+          "end": 2.03,
+          "char": 30,
+          "len": 4
+        },
+        {
+          "start": 2.25,
+          "end": 2.39,
+          "char": 35,
+          "len": 5
+        },
+        {
+          "start": 3.17,
+          "end": 3.22,
+          "char": 42,
+          "len": 3
+        },
+        {
+          "start": 3.29,
+          "end": 3.35,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 3.35,
+          "end": 3.61,
+          "char": 51,
+          "len": 3
+        },
+        {
+          "start": 3.89,
+          "end": 4.11,
+          "char": 55,
+          "len": 5
+        },
+        {
+          "start": 4.11,
+          "end": 4.29,
+          "char": 61,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "from": 4.89,
+      "to": 10.65,
+      "heading": "Only one other",
+      "text": "Besides Earth, Titan is the only world we know with stable seas and lakes on its surface.",
+      "source": "Titan (moon), Wikipedia",
+      "beats": [
+        {
+          "word": "only",
+          "kind": "stamp",
+          "value": "LIQUID SEAS"
+        }
+      ],
+      "words": [
+        {
+          "start": 5.1,
+          "end": 5.33,
+          "char": 0,
+          "len": 7
+        },
+        {
+          "start": 5.63,
+          "end": 5.73,
+          "char": 8,
+          "len": 5
+        },
+        {
+          "start": 6.16,
+          "end": 6.35,
+          "char": 15,
+          "len": 5
+        },
+        {
+          "start": 6.35,
+          "end": 6.63,
+          "char": 21,
+          "len": 2
+        },
+        {
+          "start": 6.63,
+          "end": 6.79,
+          "char": 24,
+          "len": 3
+        },
+        {
+          "start": 6.94,
+          "end": 7.09,
+          "char": 28,
+          "len": 4
+        },
+        {
+          "start": 7.09,
+          "end": 7.49,
+          "char": 33,
+          "len": 5
+        },
+        {
+          "start": 7.49,
+          "end": 7.71,
+          "char": 39,
+          "len": 2
+        },
+        {
+          "start": 7.71,
+          "end": 7.93,
+          "char": 42,
+          "len": 4
+        },
+        {
+          "start": 7.93,
+          "end": 8.11,
+          "char": 47,
+          "len": 4
+        },
+        {
+          "start": 8.33,
+          "end": 8.41,
+          "char": 52,
+          "len": 6
+        },
+        {
+          "start": 8.41,
+          "end": 8.81,
+          "char": 59,
+          "len": 4
+        },
+        {
+          "start": 9.08,
+          "end": 9.17,
+          "char": 64,
+          "len": 3
+        },
+        {
+          "start": 9.17,
+          "end": 9.41,
+          "char": 68,
+          "len": 5
+        },
+        {
+          "start": 9.5,
+          "end": 9.65,
+          "char": 74,
+          "len": 2
+        },
+        {
+          "start": 9.65,
+          "end": 9.75,
+          "char": 77,
+          "len": 3
+        },
+        {
+          "start": 9.75,
+          "end": 10.05,
+          "char": 81,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 10.65,
+      "to": 16.7,
+      "heading": "Kraken Mare",
+      "text": "Up north lies Kraken Mare, a sea of liquid hydrocarbons slightly bigger than the Caspian Sea.",
+      "source": "Kraken Mare, Wikipedia",
+      "show": {
+        "file": "File:PIA17655 Kraken Mare crop no labels.jpg",
+        "caption": "Kraken Mare, by Cassini's radar",
+        "src": "images/titan-lakes/2.jpg",
+        "credit": "NASA / JPL-Caltech / Agenzia Spaziale Italiana / USGS · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:PIA17655_Kraken_Mare_crop_no_labels.jpg"
+      },
+      "words": [
+        {
+          "start": 10.86,
+          "end": 10.92,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 11.0,
+          "end": 11.18,
+          "char": 3,
+          "len": 5
+        },
+        {
+          "start": 11.34,
+          "end": 11.62,
+          "char": 9,
+          "len": 4
+        },
+        {
+          "start": 11.82,
+          "end": 12.04,
+          "char": 14,
+          "len": 6
+        },
+        {
+          "start": 12.04,
+          "end": 12.4,
+          "char": 21,
+          "len": 4
+        },
+        {
+          "start": 12.86,
+          "end": 12.94,
+          "char": 27,
+          "len": 1
+        },
+        {
+          "start": 12.94,
+          "end": 13.16,
+          "char": 29,
+          "len": 3
+        },
+        {
+          "start": 13.16,
+          "end": 13.36,
+          "char": 33,
+          "len": 2
+        },
+        {
+          "start": 13.36,
+          "end": 13.58,
+          "char": 36,
+          "len": 6
+        },
+        {
+          "start": 13.61,
+          "end": 14.4,
+          "char": 43,
+          "len": 12
+        },
+        {
+          "start": 14.4,
+          "end": 14.8,
+          "char": 56,
+          "len": 8
+        },
+        {
+          "start": 15.09,
+          "end": 15.18,
+          "char": 65,
+          "len": 6
+        },
+        {
+          "start": 15.18,
+          "end": 15.42,
+          "char": 72,
+          "len": 4
+        },
+        {
+          "start": 15.42,
+          "end": 15.5,
+          "char": 77,
+          "len": 3
+        },
+        {
+          "start": 15.81,
+          "end": 15.9,
+          "char": 81,
+          "len": 7
+        },
+        {
+          "start": 15.9,
+          "end": 16.1,
+          "char": 89,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "from": 16.7,
+      "to": 21.73,
+      "heading": "Ligeia Mare",
+      "text": "Next door is Ligeia Mare, larger than Lake Superior and mostly liquid methane.",
+      "source": "Ligeia Mare, Wikipedia",
+      "show": {
+        "file": "File:Ligeia Mare in false color (PIA17031).jpg",
+        "caption": "Ligeia Mare, false colour",
+        "src": "images/titan-lakes/3.jpg",
+        "credit": "NASA/JPL-Caltech/ASI/Cornell · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Ligeia_Mare_in_false_color_(PIA17031).jpg"
+      },
+      "words": [
+        {
+          "start": 16.91,
+          "end": 17.03,
+          "char": 0,
+          "len": 4
+        },
+        {
+          "start": 17.03,
+          "end": 17.27,
+          "char": 5,
+          "len": 4
+        },
+        {
+          "start": 17.27,
+          "end": 17.53,
+          "char": 10,
+          "len": 2
+        },
+        {
+          "start": 17.53,
+          "end": 18.07,
+          "char": 13,
+          "len": 6
+        },
+        {
+          "start": 18.07,
+          "end": 18.21,
+          "char": 20,
+          "len": 4
+        },
+        {
+          "start": 18.69,
+          "end": 18.87,
+          "char": 26,
+          "len": 6
+        },
+        {
+          "start": 18.87,
+          "end": 19.15,
+          "char": 33,
+          "len": 4
+        },
+        {
+          "start": 19.15,
+          "end": 19.33,
+          "char": 38,
+          "len": 4
+        },
+        {
+          "start": 19.33,
+          "end": 19.63,
+          "char": 43,
+          "len": 8
+        },
+        {
+          "start": 19.63,
+          "end": 20.07,
+          "char": 52,
+          "len": 3
+        },
+        {
+          "start": 20.07,
+          "end": 20.47,
+          "char": 56,
+          "len": 6
+        },
+        {
+          "start": 20.47,
+          "end": 20.91,
+          "char": 63,
+          "len": 6
+        },
+        {
+          "start": 20.91,
+          "end": 21.13,
+          "char": 70,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 21.73,
+      "to": 27.38,
+      "heading": "See-through sea",
+      "text": "Parts of it are a hundred and seventy metres deep, yet radar shone straight through to the bottom.",
+      "source": "Ligeia Mare, Wikipedia",
+      "beats": [
+        {
+          "word": "seventy",
+          "kind": "stat",
+          "value": "170 m",
+          "label": "deep, and see-through to radar"
+        }
+      ],
+      "words": [
+        {
+          "start": 21.94,
+          "end": 22.12,
+          "char": 0,
+          "len": 5
+        },
+        {
+          "start": 22.12,
+          "end": 22.36,
+          "char": 6,
+          "len": 2
+        },
+        {
+          "start": 22.36,
+          "end": 22.44,
+          "char": 9,
+          "len": 2
+        },
+        {
+          "start": 22.55,
+          "end": 22.64,
+          "char": 12,
+          "len": 3
+        },
+        {
+          "start": 22.64,
+          "end": 22.76,
+          "char": 16,
+          "len": 1
+        },
+        {
+          "start": 22.76,
+          "end": 23.04,
+          "char": 18,
+          "len": 7
+        },
+        {
+          "start": 23.04,
+          "end": 23.26,
+          "char": 26,
+          "len": 3
+        },
+        {
+          "start": 23.26,
+          "end": 23.66,
+          "char": 30,
+          "len": 7
+        },
+        {
+          "start": 23.66,
+          "end": 24.04,
+          "char": 38,
+          "len": 6
+        },
+        {
+          "start": 24.26,
+          "end": 24.32,
+          "char": 45,
+          "len": 4
+        },
+        {
+          "start": 24.86,
+          "end": 24.98,
+          "char": 51,
+          "len": 3
+        },
+        {
+          "start": 24.98,
+          "end": 25.14,
+          "char": 55,
+          "len": 5
+        },
+        {
+          "start": 25.14,
+          "end": 25.58,
+          "char": 61,
+          "len": 5
+        },
+        {
+          "start": 25.58,
+          "end": 25.96,
+          "char": 67,
+          "len": 8
+        },
+        {
+          "start": 26.13,
+          "end": 26.24,
+          "char": 76,
+          "len": 7
+        },
+        {
+          "start": 26.24,
+          "end": 26.44,
+          "char": 84,
+          "len": 2
+        },
+        {
+          "start": 26.44,
+          "end": 26.52,
+          "char": 87,
+          "len": 3
+        },
+        {
+          "start": 26.6,
+          "end": 26.78,
+          "char": 91,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "from": 27.38,
+      "to": 33.72,
+      "heading": "Huygens",
+      "text": "In 2005 the Huygens probe landed here, the farthest landing any spacecraft has ever made.",
+      "source": "Huygens (spacecraft), Wikipedia",
+      "show": {
+        "file": "File:Drainage channels and shoreline on Titan, by Huygens probe.jpg",
+        "caption": "Channels seen by Huygens, 2005",
+        "src": "images/titan-lakes/5.jpg",
+        "credit": "ESA/NASA/University of Arizona · Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Drainage_channels_and_shoreline_on_Titan,_by_Huygens_probe.jpg"
+      },
+      "words": [
+        {
+          "start": 27.59,
+          "end": 27.68,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 27.68,
+          "end": 28.24,
+          "char": 3,
+          "len": 4
+        },
+        {
+          "start": 28.65,
+          "end": 28.76,
+          "char": 8,
+          "len": 3
+        },
+        {
+          "start": 28.76,
+          "end": 29.14,
+          "char": 12,
+          "len": 7
+        },
+        {
+          "start": 29.28,
+          "end": 29.38,
+          "char": 20,
+          "len": 5
+        },
+        {
+          "start": 29.38,
+          "end": 29.68,
+          "char": 26,
+          "len": 6
+        },
+        {
+          "start": 29.68,
+          "end": 29.82,
+          "char": 33,
+          "len": 4
+        },
+        {
+          "start": 29.82,
+          "end": 29.87,
+          "char": 39,
+          "len": 3
+        },
+        {
+          "start": 30.45,
+          "end": 30.96,
+          "char": 43,
+          "len": 8
+        },
+        {
+          "start": 30.96,
+          "end": 31.2,
+          "char": 52,
+          "len": 7
+        },
+        {
+          "start": 31.5,
+          "end": 31.58,
+          "char": 60,
+          "len": 3
+        },
+        {
+          "start": 31.58,
+          "end": 32.04,
+          "char": 64,
+          "len": 10
+        },
+        {
+          "start": 32.04,
+          "end": 32.52,
+          "char": 75,
+          "len": 3
+        },
+        {
+          "start": 32.68,
+          "end": 32.78,
+          "char": 79,
+          "len": 4
+        },
+        {
+          "start": 32.78,
+          "end": 33.12,
+          "char": 84,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "from": 33.72,
+      "to": 38.55,
+      "heading": "Before you swim",
+      "text": "Before you swim: the surface is about minus one hundred and seventy-nine degrees.",
+      "source": "Titan (moon), Wikipedia",
+      "beats": [
+        {
+          "word": "seventy-nine",
+          "kind": "warning",
+          "value": "−179 °C"
+        }
+      ],
+      "words": [
+        {
+          "start": 33.93,
+          "end": 34.23,
+          "char": 0,
+          "len": 6
+        },
+        {
+          "start": 34.23,
+          "end": 34.39,
+          "char": 7,
+          "len": 3
+        },
+        {
+          "start": 34.39,
+          "end": 34.59,
+          "char": 11,
+          "len": 4
+        },
+        {
+          "start": 34.95,
+          "end": 35.07,
+          "char": 17,
+          "len": 3
+        },
+        {
+          "start": 35.07,
+          "end": 35.37,
+          "char": 21,
+          "len": 7
+        },
+        {
+          "start": 35.37,
+          "end": 35.63,
+          "char": 29,
+          "len": 2
+        },
+        {
+          "start": 35.63,
+          "end": 35.81,
+          "char": 32,
+          "len": 5
+        },
+        {
+          "start": 35.94,
+          "end": 36.21,
+          "char": 38,
+          "len": 5
+        },
+        {
+          "start": 36.21,
+          "end": 36.37,
+          "char": 44,
+          "len": 3
+        },
+        {
+          "start": 36.37,
+          "end": 36.69,
+          "char": 48,
+          "len": 7
+        },
+        {
+          "start": 36.69,
+          "end": 36.85,
+          "char": 56,
+          "len": 3
+        },
+        {
+          "start": 36.85,
+          "end": 37.37,
+          "char": 60,
+          "len": 12
+        },
+        {
+          "start": 37.37,
+          "end": 37.95,
+          "char": 73,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "from": 38.55,
+      "to": 44.89,
+      "heading": "The twist",
+      "text": "The twist? The air is so thick, and gravity so weak, that you could strap on wings and fly.",
+      "source": "Colonization of Titan, Wikipedia",
+      "beats": [
+        {
+          "word": "wings",
+          "kind": "stamp",
+          "value": "STRAP ON WINGS"
+        }
+      ],
+      "words": [
+        {
+          "start": 38.76,
+          "end": 38.87,
+          "char": 0,
+          "len": 3
+        },
+        {
+          "start": 38.95,
+          "end": 39.07,
+          "char": 4,
+          "len": 5
+        },
+        {
+          "start": 39.6,
+          "end": 39.73,
+          "char": 11,
+          "len": 3
+        },
+        {
+          "start": 39.83,
+          "end": 39.97,
+          "char": 15,
+          "len": 3
+        },
+        {
+          "start": 39.97,
+          "end": 40.17,
+          "char": 19,
+          "len": 2
+        },
+        {
+          "start": 40.17,
+          "end": 40.43,
+          "char": 22,
+          "len": 2
+        },
+        {
+          "start": 40.65,
+          "end": 40.81,
+          "char": 25,
+          "len": 5
+        },
+        {
+          "start": 40.84,
+          "end": 41.05,
+          "char": 32,
+          "len": 3
+        },
+        {
+          "start": 41.05,
+          "end": 41.33,
+          "char": 36,
+          "len": 7
+        },
+        {
+          "start": 41.33,
+          "end": 41.67,
+          "char": 44,
+          "len": 2
+        },
+        {
+          "start": 41.67,
+          "end": 41.99,
+          "char": 47,
+          "len": 4
+        },
+        {
+          "start": 42.04,
+          "end": 42.45,
+          "char": 53,
+          "len": 4
+        },
+        {
+          "start": 42.45,
+          "end": 42.63,
+          "char": 58,
+          "len": 3
+        },
+        {
+          "start": 42.63,
+          "end": 42.77,
+          "char": 62,
+          "len": 5
+        },
+        {
+          "start": 42.77,
+          "end": 43.05,
+          "char": 68,
+          "len": 5
+        },
+        {
+          "start": 43.24,
+          "end": 43.33,
+          "char": 74,
+          "len": 2
+        },
+        {
+          "start": 43.33,
+          "end": 43.55,
+          "char": 77,
+          "len": 5
+        },
+        {
+          "start": 43.93,
+          "end": 43.99,
+          "char": 83,
+          "len": 3
+        },
+        {
+          "start": 43.99,
+          "end": 44.29,
+          "char": 87,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "from": 44.89,
+      "to": 50.26,
+      "heading": "Your call",
+      "text": "So would you rather swim in a methane sea, or flap your way over one?",
+      "words": [
+        {
+          "start": 45.1,
+          "end": 45.18,
+          "char": 0,
+          "len": 2
+        },
+        {
+          "start": 45.18,
+          "end": 45.4,
+          "char": 3,
+          "len": 5
+        },
+        {
+          "start": 45.4,
+          "end": 45.5,
+          "char": 9,
+          "len": 3
+        },
+        {
+          "start": 45.5,
+          "end": 45.68,
+          "char": 13,
+          "len": 6
+        },
+        {
+          "start": 45.68,
+          "end": 46.02,
+          "char": 20,
+          "len": 4
+        },
+        {
+          "start": 46.02,
+          "end": 46.24,
+          "char": 25,
+          "len": 2
+        },
+        {
+          "start": 46.24,
+          "end": 46.32,
+          "char": 28,
+          "len": 1
+        },
+        {
+          "start": 46.32,
+          "end": 46.5,
+          "char": 30,
+          "len": 7
+        },
+        {
+          "start": 46.55,
+          "end": 46.88,
+          "char": 38,
+          "len": 3
+        },
+        {
+          "start": 47.08,
+          "end": 47.42,
+          "char": 43,
+          "len": 2
+        },
+        {
+          "start": 47.42,
+          "end": 47.64,
+          "char": 46,
+          "len": 4
+        },
+        {
+          "start": 47.64,
+          "end": 47.88,
+          "char": 51,
+          "len": 4
+        },
+        {
+          "start": 47.88,
+          "end": 48.04,
+          "char": 56,
+          "len": 3
+        },
+        {
+          "start": 48.04,
+          "end": 48.28,
+          "char": 60,
+          "len": 4
+        },
+        {
+          "start": 48.28,
+          "end": 48.46,
+          "char": 65,
+          "len": 3
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "need": "station_beep",
+      "at": 0.652
+    },
+    {
+      "need": "whoosh",
+      "at": 12.162,
+      "align": "peak"
+    },
+    {
+      "need": "sonar_ping",
+      "at": 23.142
+    },
+    {
+      "need": "whoosh",
+      "at": 28.965,
+      "align": "peak"
+    },
+    {
+      "need": "whoosh",
+      "at": 40.135,
+      "align": "peak"
+    }
+  ],
+  "skit": {
+    "text": "Strap on wings and fly? I can't even strap on a phone case.",
+    "mood": "shrug",
+    "action": "*flaps sadly*",
+    "from": 50.26,
+    "to": 57.04,
+    "words": [
+      {
+        "start": 50.82,
+        "end": 51.13,
+        "char": 0,
+        "len": 5
+      },
+      {
+        "start": 51.24,
+        "end": 51.41,
+        "char": 6,
+        "len": 2
+      },
+      {
+        "start": 51.41,
+        "end": 51.73,
+        "char": 9,
+        "len": 5
+      },
+      {
+        "start": 52.12,
+        "end": 52.21,
+        "char": 15,
+        "len": 3
+      },
+      {
+        "start": 52.21,
+        "end": 52.51,
+        "char": 19,
+        "len": 3
+      },
+      {
+        "start": 53.25,
+        "end": 53.31,
+        "char": 24,
+        "len": 1
+      },
+      {
+        "start": 53.44,
+        "end": 53.73,
+        "char": 26,
+        "len": 5
+      },
+      {
+        "start": 53.8,
+        "end": 53.99,
+        "char": 32,
+        "len": 4
+      },
+      {
+        "start": 53.99,
+        "end": 54.31,
+        "char": 37,
+        "len": 5
+      },
+      {
+        "start": 54.47,
+        "end": 54.65,
+        "char": 43,
+        "len": 2
+      },
+      {
+        "start": 54.8,
+        "end": 54.87,
+        "char": 46,
+        "len": 1
+      },
+      {
+        "start": 54.87,
+        "end": 55.13,
+        "char": 48,
+        "len": 5
+      },
+      {
+        "start": 55.13,
+        "end": 55.49,
+        "char": 54,
+        "len": 4
+      }
+    ]
+  },
+  "series": "Planet scale",
+  "youtube": {
+    "titles": [
+      "What if you went for a swim on Saturn's moon Titan?",
+      "Titan has seas of liquid methane"
+    ],
+    "description": "A tour of Saturn's moon Titan: the methane seas Kraken Mare and Ligeia Mare, the Huygens landing site, and why its thick air would let you fly with strap-on wings.",
+    "tags": [
+      "titan",
+      "saturn",
+      "kraken mare",
+      "ligeia mare",
+      "huygens",
+      "space",
+      "science shorts"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Titan is the only known object besides Earth with stable bodies of surface liquid; it has a dense atmosphere, denser than Earth's; its surface temperature is about 94 K (−179 °C)",
+      "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+    },
+    {
+      "claim": "Kraken Mare, at 68° N 310° W, is the largest known hydrocarbon sea on Titan, about 1,170 km in its longest dimension and slightly bigger than the Caspian Sea",
+      "url": "https://en.wikipedia.org/wiki/Kraken_Mare"
+    },
+    {
+      "claim": "Ligeia Mare, at 79° N 248° W, about 500 km long, is Titan's second-largest body of liquid, larger than Lake Superior and mostly liquid methane; 2013 Cassini radar showed parts are 170 m deep, with the signal passing right through",
+      "url": "https://en.wikipedia.org/wiki/Ligeia_Mare"
+    },
+    {
+      "claim": "Huygens landed on Titan on 14 January 2005 at 10.573° S 192.335° W, the first landing on Titan and the farthest landing from Earth a spacecraft has ever made",
+      "url": "https://en.wikipedia.org/wiki/Huygens_(spacecraft)"
+    },
+    {
+      "claim": "The high ratio of atmospheric density to surface gravity on Titan means a human could strap on wings and fly through its atmosphere",
+      "url": "https://en.wikipedia.org/wiki/Colonization_of_Titan"
+    }
+  ],
+  "seed": "titan-lakes",
+  "voiceover": "audio/titan-lakes.mp3",
+  "music": "audio/titan-lakes_bed.mp3"
+}

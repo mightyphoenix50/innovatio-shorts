@@ -1329,5 +1329,31 @@
     "video_id": "swLdOjtKQwc",
     "youtube_url": "https://youtube.com/shorts/swLdOjtKQwc",
     "updated_at": 1796406190.2326686
+  },
+  "auto-titan-lakes-1796492890": {
+    "episode": "titan-lakes",
+    "video_path": "output/drafts/titan-lakes.mp4",
+    "titles": [
+      "What if you went for a swim on Saturn's moon Titan?",
+      "Titan has seas of liquid methane"
+    ],
+    "description": "A tour of Saturn's moon Titan: the methane seas Kraken Mare and Ligeia Mare, the Huygens landing site, and why its thick air would let you fly with strap-on wings.\n\nSources:\n- Titan is the only known object besides Earth with stable bodies of surface liquid; it has a dense atmosphere, denser than Earth's; its surface temperature is about 94 K (−179 °C): https://en.wikipedia.org/wiki/Titan_(moon)\n- Kraken Mare, at 68° N 310° W, is the largest known hydrocarbon sea on Titan, about 1,170 km in its longest dimension and slightly bigger than the Caspian Sea: https://en.wikipedia.org/wiki/Kraken_Mare\n- Ligeia Mare, at 79° N 248° W, about 500 km long, is Titan's second-largest body of liquid, larger than Lake Superior and mostly liquid methane; 2013 Cassini radar showed parts are 170 m deep, with the signal passing right through: https://en.wikipedia.org/wiki/Ligeia_Mare\n- Huygens landed on Titan on 14 January 2005 at 10.573° S 192.335° W, the first landing on Titan and the farthest landing from Earth a spacecraft has ever made: https://en.wikipedia.org/wiki/Huygens_(spacecraft)\n- The high ratio of atmospheric density to surface gravity on Titan means a human could strap on wings and fly through its atmosphere: https://en.wikipedia.org/wiki/Colonization_of_Titan\n\nSound effects:\nMusic: original, made for this channel.\n\nImages (Wikimedia Commons):\n- Kraken Mare, by Cassini's radar: NASA / JPL-Caltech / Agenzia Spaziale Italiana / USGS · Public domain, https://commons.wikimedia.org/wiki/File:PIA17655_Kraken_Mare_crop_no_labels.jpg\n- Ligeia Mare, false colour: NASA/JPL-Caltech/ASI/Cornell · Public domain, https://commons.wikimedia.org/wiki/File:Ligeia_Mare_in_false_color_(PIA17031).jpg\n- Channels seen by Huygens, 2005: ESA/NASA/University of Arizona · Public domain, https://commons.wikimedia.org/wiki/File:Drainage_channels_and_shoreline_on_Titan,_by_Huygens_probe.jpg\n\nMade with code-driven animation and a synthetic narrator voice. #shorts #science",
+    "tags": [
+      "titan",
+      "saturn",
+      "kraken mare",
+      "ligeia mare",
+      "huygens",
+      "space",
+      "science shorts"
+    ],
+    "contains_synthetic_media": false,
+    "status": "SCHEDULED",
+    "scheduled_at": "2026-12-06T16:00:00Z",
+    "created_at": 1796492890.8972101,
+    "title_used": "What if you went for a swim on Saturn's moon Titan?",
+    "video_id": "QFs8J50fyKA",
+    "youtube_url": "https://youtube.com/shorts/QFs8J50fyKA",
+    "updated_at": 1796492896.1148522
   }
 }
