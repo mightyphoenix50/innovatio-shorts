@@ -347,7 +347,8 @@
       "title": "What if you went for a swim on Titan?",
       "format": "Orbit",
       "angle": "Tour Saturn's moon Titan, from its methane seas to the Huygens landing site; the twist is that you could fly there by flapping wings.",
-      "status": "next"
+      "status": "queued",
+      "queued_on": "2026-12-05"
     },
     {
       "slug": "fly-a-plane-to-the-edge",
